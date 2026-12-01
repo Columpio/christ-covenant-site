@@ -242,7 +242,7 @@ body.plain main::before{display:none}
 @media(max-width:900px){.hero{grid-template-columns:1fr}.scene,.rays{display:none}}
 @media(max-width:1180px){main.wide{border-inline-width:.5rem;padding-inline:1.25rem}}
 @media(max-width:640px){
-.video-dock{width:100%;margin-left:0;transform:none;margin-bottom:1.4rem;padding:.65rem;border-radius:.55rem}.video-dock.is-floating{left:.5rem;right:.5rem;bottom:calc(4.4rem + env(safe-area-inset-bottom));width:auto}.video-tab,.video-part{font-size:.78rem;padding:.38rem .55rem}
+.video-dock{width:100%;margin-left:0;transform:none;margin-bottom:1.4rem;padding:.65rem;border-radius:.55rem}.video-dock.is-floating{left:.5rem;right:.5rem;bottom:calc(4.4rem + env(safe-area-inset-bottom));width:auto}.video-dock.is-floating.is-collapsed{left:auto;right:.5rem}.video-tab,.video-part{font-size:.78rem;padding:.38rem .55rem}
 body{font-size:1.12rem}
 :root{--px:1.1rem;--py:1.4rem}
 main:not(.wide){margin:0 auto 5rem;border-radius:0}
