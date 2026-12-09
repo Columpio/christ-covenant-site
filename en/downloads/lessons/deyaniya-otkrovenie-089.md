@@ -50,7 +50,7 @@
 
 #### (e) The importance of understanding the Lordship of God, the right priorities of life, and an understanding of accountability to God for every person on earth (bosses and employees)
 
-## 2) Eph. 6:10-17, - the importance of fulfilling the destiny of the people of God, learning and transmitting the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization, spiritual warfare, understanding the full armor of God
+## 2) Eph. 6:10-17, - the importance of fulfilling the destiny of the people of God, the knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization, spiritual warfare, understanding the full armor of God
 > Finally, my brethren, be strong in the Lord, and in the power of his might. Put on the whole armour of God, that ye may be able to stand against the wiles of the devil. For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places. Wherefore take unto you the whole armour of God, that ye may be able to withstand in the evil day, and having done all, to stand. Stand therefore, having your loins girt about with truth, and having on the breastplate of righteousness; And your feet shod with the preparation of the gospel of peace; Above all, taking the shield of faith, wherewith ye shall be able to quench all the fiery darts of the wicked. And take the helmet of salvation, and the sword of the Spirit, which is the word of God: (Eph. 6:10-17, KJV)
 
 ### (1) The Belt of Truth is Christ. John 14:6

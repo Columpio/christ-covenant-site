@@ -71,7 +71,7 @@
 #### (b) The ministry of the prophet Isaiah, the confirmation of the Word of God, the Covenant, Christ, the defeat of the Assyrians by the Angel of God 2 Kgs. 19:32-37 (2 Chr. 32)
 > Therefore thus saith the LORD concerning the king of Assyria, He shall not come into this city, nor shoot an arrow there, nor come before it with shield, nor cast a bank against it. By the way that he came, by the same shall he return, and shall not come into this city, saith the LORD. For I will defend this city, to save it, for mine own sake, and for my servant David’s sake. And it came to pass that night, that the angel of the LORD went out, and smote in the camp of the Assyrians an hundred fourscore and five thousand: and when they arose early in the morning, behold, they were all dead corpses. So Sennacherib king of Assyria departed, and went and returned, and dwelt at Nineveh. And it came to pass, as he was worshipping in the house of Nisroch his god, that Adrammelech and Sharezer his sons smote him with the sword: and they escaped into the land of Armenia. And Esar-haddon his son reigned in his stead. (2 Kgs. 19:32-37, KJV)
 
-#### (c) The importance of understanding God's sovereignty and control, the importance of understanding and fulfilling destiny. 2 Kgs. 20
+#### (c) The importance of understanding God's sovereignty and control, the importance of understanding and fulfilling the purpose of 2 Kgs. 20
 
 ### (5) Zedekiah (597-586 B.C., 20th king of Judah)
 

@@ -1,6 +1,6 @@
-# 34. Matt. 24: Last week, understanding the future
+# 34. Matt. 24: Last Week, understanding the future
 
-## 1) Matt. 24:1-2, - rejection of the Word of God, the Covenant, Christ, loss of destiny
+## 1) Matt. 24:1-2, - rejection of the Word of God, the Covenant, Christ, loss of purpose
 > And Jesus went out, and departed from the temple: and his disciples came to him for to shew him the buildings of the temple. And Jesus said unto them, See ye not all these things? verily I say unto you, There shall not be left here one stone upon another, that shall not be thrown down. (Matt. 24:1-2, KJV)
 
 ### (1) The importance of understanding the destiny of the people of God – the knowledge and transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, the coming of Christ Gen. 1:27; 2:7, 17 (Gen. 3:1-7, - Rom. 5:12; 6:23,Eph. 2:2), - Gen. 3:15, 21. (Adam – Seth – Noah – Abraham – Moses – David – Solomon, etc.)

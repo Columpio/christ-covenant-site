@@ -83,7 +83,7 @@
 ### (3) 1 Sam. 11:14-15, - the importance of Worship and Sacrifice
 > Then said Samuel to the people, Come, and let us go to Gilgal, and renew the kingdom there. And all the people went to Gilgal; and there they made Saul king before the LORD in Gilgal; and there they sacrificed sacrifices of peace offerings before the LORD; and there Saul and all the men of Israel rejoiced greatly. (1 Sam. 11:14-15, KJV)
 
-#### (a) Understanding the reason for the victory of God's people – the preparation of the coming of Christ, the importance of understanding and fulfilling the predestined
+#### (a) Understanding the reason for the victory of the people of God – arranging the coming of Christ, the importance of understanding and fulfilling the purpose
 
 #### (b) Understanding the reason for peace with God – the coming Christ and His Sacrifice, the importance of understanding the meaning of a peaceful sacrifice
 

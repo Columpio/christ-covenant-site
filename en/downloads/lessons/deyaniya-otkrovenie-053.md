@@ -8,7 +8,7 @@
 ### (2) 1 Cor. 2:3, - fulfillment of destiny, Paul's condition. (Human. infirmity is complete dependence on God, fear of God is the correct transmission of the Word of God, the Covenant, and Christ, great trembling is an accurate understanding of God's work, and the fulfillment of Worldwide Evangelization)
 > And I was with you in weakness, and in fear, and in much trembling. (1 Cor. 2:3, KJV)
 
-### (3) 1 Cor. 2:4-5, - the importance of conveying the Word of God, the Covenant, Christ, intended. (Relying not on human wisdom and logic, but on the action of God's grace in the revelation and understanding of Christ's Sacrifice)
+### (3) 1 Cor. 2:4-5, - the importance of conveying the Word of God, the Covenant, Christ, and destiny (Relying not on human wisdom and logic, but on the action of God's grace in revelation and understanding of Christ's Sacrifice)
 > And my speech and my preaching was not with enticing words of man’s wisdom, but in demonstration of the Spirit and of power: That your faith should not stand in the wisdom of men, but in the power of God. (1 Cor. 2:4-5, KJV)
 
 ### (4) 1 Cor. 2:6-8, - the importance of the spiritual growth of the people of God, the importance of a deep knowledge of the Word of God, the Covenant, Christ, the importance of knowing the wisdom of God, the will of God for the people of God

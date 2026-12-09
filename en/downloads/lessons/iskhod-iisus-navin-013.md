@@ -11,7 +11,7 @@
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)
 > Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them. (Gen. 3:21, KJV)
 
-### (1) Leviticus is God's servant, understanding Sacrifice and destiny.
+### (1) Leviticus is God's servant, understanding Sacrifice and purpose
 
 ### (2) The five kinds of sacrifices in the Tabernacle are an understanding of Christ's work. (Burnt offering, grain offering, peace offering, sin offering, trespass offering)
 

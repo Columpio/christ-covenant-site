@@ -22,7 +22,7 @@
 
 #### (b) The transmission of the Word of God, the Covenant, of Christ is entrusted to the husband – responsibility. (Function. the primacy of the husband, the equality of men and women)
 
-#### (c) The meaning of life and marriage (intended) is the service and glorification of God, the importance of a common ideology and worldview of the family. (Knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization)
+#### (c) The meaning of life and marriage (purpose) is the service and glorification of God, the importance of a common ideology and worldview of the family. (Knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization)
 
 #### (d) Children – the multiplication of God's children, eternal life with God, the eternal continuation of God's creation
 
@@ -47,7 +47,7 @@
 
 ### (2) Rejection of the Word of God, the Covenant, Christ (sin) – the collapse of life, marriage, family
 
-### (3) Loss of purpose. – there is no knowledge and transmission of the Word of God, the Covenant, Christ (Loss of the true meaning and purpose of life – emptiness and suffering)
+### (3) Loss of purpose – there is no knowledge and transmission of the Word of God, the Covenant, Christ (Loss of the true meaning and purpose of life – emptiness and suffering)
 
 ### (4) Spouse, children and mammon – as the purpose and meaning of life (idols)
 

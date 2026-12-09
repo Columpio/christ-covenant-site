@@ -1,4 +1,4 @@
-# 39. John 15: The Lord's Supper, a statement of purpose
+# 39. John 15: The Lord's Supper, affirmation of destiny
 
 ## 1) John 15:1-8, - the importance of understanding the Word of God, the Covenant, and Christ
 > I am the true vine, and my Father is the husbandman. Every branch in me that beareth not fruit he taketh away: and every branch that beareth fruit, he purgeth it, that it may bring forth more fruit. Now ye are clean through the word which I have spoken unto you. Abide in me, and I in you. As the branch cannot bear fruit of itself, except it abide in the vine; no more can ye, except ye abide in me. I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing. If a man abide not in me, he is cast forth as a branch, and is withered; and men gather them, and cast them into the fire, and they are burned. If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you. Herein is my Father glorified, that ye bear much fruit; so shall ye be my disciples. (John 15:1-8, KJV)
@@ -20,7 +20,7 @@
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)
 > Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them. (Gen. 3:21, KJV)
 
-### (3) John 15:2, - understanding of the fruit (acceptance, knowledge and transmission of the Word of God, the Covenant, Christ, salvation and education of God's people – intended.) 1 Tim. 2:4, - Matt. 28:19-20,2 Tim. 2:2
+### (3) John 15:2, - understanding the fruit (acceptance, knowledge and transmission of the Word of God, the Covenant, Christ, salvation and education of God's people – purpose) 1 Tim. 2:4, - Matt. 28:19-20,2 Tim. 2:2
 > Every branch in me that beareth not fruit he taketh away: and every branch that beareth fruit, he purgeth it, that it may bring forth more fruit. (John 15:2, KJV)
 > Who will have all men to be saved, and to come unto the knowledge of the truth. (1 Tim. 2:4, KJV)
 > Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen. (Matt. 28:19-20, KJV)

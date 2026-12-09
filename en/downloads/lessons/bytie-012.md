@@ -109,7 +109,7 @@
 
 #### (e) Circumstances – God's plan, man's establishment in God's Word, Covenant, Christ
 
-#### (f) Awareness of the intended – preservation and transmission of the Word of God, the Covenant, and Christ
+#### (f) Awareness of destiny – the preservation and transmission of the Word of God, the Covenant, and Christ
 
 #### (g) The practice (training) of transmitting the Word of God, the Covenant, Christ's Resistance – other teachings, idols
 

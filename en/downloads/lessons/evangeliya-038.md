@@ -1,4 +1,4 @@
-# 33. Matt. 23: Last Week, understanding religion
+# 33. Matt. 23: Last Week, Understanding Religion
 
 ## 1) Matt. 23:1-2, - rejection of the Word of God, the Covenant, Christ, religion
 > Then spake Jesus to the multitude, and to his disciples, Saying, The scribes and the Pharisees sit in Moses’ seat: (Matt. 23:1-2, KJV)

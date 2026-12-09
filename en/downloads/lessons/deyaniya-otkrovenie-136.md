@@ -160,11 +160,11 @@
 
 ## Conclusion:
 
-### (1) The importance of the return of man to his original form through the acceptance of the Word of God, the Covenant, Christ – salvation, Emmanuel. (God's priority of healing is spirit, soul, body). Matt. 16:28
+### (1) The importance of returning man to his original form through the acceptance of the Word of God, the Covenant, Christ – salvation, Emmanuel. (God's priority of healing is spirit, soul, body). Matt. 16:28
 > Verily I say unto you, There be some standing here, which shall not taste of death, till they see the Son of man coming in his kingdom. (Matt. 16:28, KJV)
 
 ### (2) A distorted understanding of healing is only a visible response
 
 ### (3) The constant action of Satan is annihilation, distortion. The Words of God, the Covenant, and Christ
 
-### (4) Understanding the purpose of the Church – Bringing God's healing, Worldwide Evangelization
+### (4) Understanding the purpose of Ts. – Bringing God's healing, Worldwide Evangelization

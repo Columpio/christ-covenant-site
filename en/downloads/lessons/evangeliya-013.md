@@ -71,7 +71,7 @@
 ### (1) Matt. 8:23-24, - God's sovereignty, a test of faith
 > And when he was entered into a ship, his disciples followed him. And, behold, there arose a great tempest in the sea, insomuch that the ship was covered with the waves: but he was asleep. (Matt. 8:23-24, KJV)
 
-### (2) Matt. 8:25-26, - misunderstanding of the Word of God, the Covenant, and Christ (intended. Of Christ)
+### (2) Matt. 8:25-26, - misunderstanding of the Word of God, the Covenant, Christ (the purpose of Christ)
 > And his disciples came to him, and awoke him, saying, Lord, save us: we perish. And he saith unto them, Why are ye fearful, O ye of little faith? Then he arose, and rebuked the winds and the sea; and there was a great calm. (Matt. 8:25-26, KJV)
 
 ### (3) Matt. 8:27, - God's sovereignty, authority, and dominion

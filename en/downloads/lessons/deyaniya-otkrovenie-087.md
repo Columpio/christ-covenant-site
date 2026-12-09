@@ -97,7 +97,7 @@
 ### (6) Eph. 4:12-13, - the importance of understanding the purpose of the gifts of service
 > For the perfecting of the saints, for the work of the ministry, for the edifying of the body of Christ: Till we all come in the unity of the faith, and of the knowledge of the Son of God, unto a perfect man, unto the measure of the stature of the fulness of Christ: (Eph. 4:12-13, KJV)
 
-#### (a) The consecration of saints (sanctification, fulfillment of purpose) – the knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, and Worldwide Evangelization
+#### (a) The consecration of saints (sanctification, fulfillment of destiny) – the knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, and Worldwide Evangelization
 
 #### (b) The work of ministry (human salvation) – knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization, preparation of the coming of Christ
 

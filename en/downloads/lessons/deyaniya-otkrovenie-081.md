@@ -82,7 +82,7 @@
 > For the flesh lusteth against the Spirit, and the Spirit against the flesh: and these are contrary the one to the other: so that ye cannot do the things that ye would. (Gal. 5:17, KJV)
 > For the good that I would I do not: but the evil which I would not, that I do. Now if I do that I would not, it is no more I that do it, but sin that dwelleth in me. I find then a law, that, when I would do good, evil is present with me. For I delight in the law of God after the inward man: But I see another law in my members, warring against the law of my mind, and bringing me into captivity to the law of sin which is in my members. O wretched man that I am! who shall deliver me from the body of this death? I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin. (Rom. 7:19-25, KJV)
 
-#### (d) The importance of accepting the Word of God, the Covenant, Christ, spiritual guidance, fulfilling the destiny of God's people. Rom. 8:2
+#### (d) The importance of accepting the Word of God, the Covenant, Christ, spiritual guidance, and fulfilling the destiny of God's people. Rom. 8:2
 > For the law of the Spirit of life in Christ Jesus hath made me free from the law of sin and death. (Rom. 8:2, KJV)
 
 #### (e) Gal. 5:18-21, - works of the flesh (purpose, meaning and ideology of human life), rejection of the Word of God, the Covenant, Christ, rejection of destiny

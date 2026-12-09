@@ -162,9 +162,9 @@
 
 ## Conclusion:
 
-### (1) The importance of understanding the family, the importance of fulfilling the intended purpose. (Knowledge and transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, the coming of Christ)
+### (1) The importance of understanding the family, the importance of fulfilling the purpose (Knowledge and transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, the coming of Christ)
 
-### (2) The importance of the right life of God's people,
+### (2) The importance of the right life of God's people, the purpose of
 
 ### (3) The importance of the confession of God's people, the purpose of
 

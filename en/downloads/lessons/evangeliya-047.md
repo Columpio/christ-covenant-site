@@ -1,4 +1,4 @@
-# 42. John 17: The Lord's Supper, the prayer of Jesus Christ
+# 42. John 17: The Lord's Supper, the Prayer of Jesus Christ
 
 ## 1) John 17:1-10, - affirmation of the Word of God, the Covenant, Christ, the importance of properly understanding the true glorification of God
 > These words spake Jesus, and lifted up his eyes to heaven, and said, Father, the hour is come; glorify thy Son, that thy Son also may glorify thee: As thou hast given him power over all flesh, that he should give eternal life to as many as thou hast given him. And this is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent. I have glorified thee on the earth: I have finished the work which thou gavest me to do. And now, O Father, glorify thou me with thine own self with the glory which I had with thee before the world was. I have manifested thy name unto the men which thou gavest me out of the world: thine they were, and thou gavest them me; and they have kept thy word. Now they have known that all things whatsoever thou hast given me are of thee. For I have given unto them the words which thou gavest me; and they have received them, and have known surely that I came out from thee, and they have believed that thou didst send me. I pray for them: I pray not for the world, but for them which thou hast given me; for they are thine. And all mine are thine, and thine are mine; and I am glorified in them. (John 17:1-10, KJV)
@@ -12,7 +12,7 @@
 
 #### (c) The glorification of Christ and God – the knowledge of Christ and God, the understanding of God's will, the Sacrifice and the Feat of Christ
 
-### (2) John 17:2-3, - the importance of understanding and fulfilling the purpose. (The essence of man's eternal life is the knowledge and glorification of God) Gen. 1:27; 2:7, 17 (Gen. 3:1-7, - Rom. 5:12; 6:23,Eph. 2:2), - Gen. 3:15, 21
+### (2) John 17:2-3, - the importance of understanding and fulfilling destiny (The essence of man's eternal life is the knowledge and glorification of God) Gen. 1:27; 2:7, 17 (Gen. 3:1-7, - Rom. 5:12; 6:23,Eph. 2:2), - Gen. 3:15, 21
 > As thou hast given him power over all flesh, that he should give eternal life to as many as thou hast given him. And this is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent. (John 17:2-3, KJV)
 > So God created man in his own image, in the image of God created he him; male and female created he them. (Gen. 1:27, KJV)
 > And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul. (Gen. 2:7, KJV)
@@ -37,7 +37,7 @@
 > Whose are the fathers, and of whom as concerning the flesh Christ came, who is over all, God blessed for ever. Amen. (Rom. 9:5, KJV)
 > Looking for that blessed hope, and the glorious appearing of the great God and our Saviour Jesus Christ; (Titus 2:13, KJV)
 
-### (3) John 17:4, - the affirmation of the Word of God, the Covenant, of Christ, the fulfillment of the predestined
+### (3) John 17:4, - affirmation of the Word of God, the Covenant, Christ, fulfillment of destiny
 > I have glorified thee on the earth: I have finished the work which thou gavest me to do. (John 17:4, KJV)
 
 #### (a) The affirmation and transmission of the Word of God, the Covenant, Christ, the Disciples, and Worldwide Evangelization
@@ -120,7 +120,7 @@
 
 #### (b) Sanctification is only through the knowledge of the truth of the Word of God, the importance of knowing and transmitting the Word of God, the Covenant, and Christ to the people of God
 
-#### (c) The importance of understanding and fulfilling the purpose. the people of God are those sent into the world by Christ for the proclamation of the Word of God, the Covenant, and Christ
+#### (c) The importance of understanding and fulfilling the destiny of God's people, who were sent into the world by Christ to proclaim the Word of God, the Covenant, and Christ
 
 #### (d) The death of Christ is a legitimate right to salvation and sanctification
 

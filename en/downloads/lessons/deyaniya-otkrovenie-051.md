@@ -169,7 +169,7 @@
 
 ## 15) Rom. 15, - the importance of fulfilling the purpose
 
-### (1) Rom. 15:1, - the importance of understanding and fulfilling destiny, serving people, God's blessings
+### (1) Rom. 15:1, - the importance of understanding and fulfilling destiny, serving people, and God's blessings
 > We then that are strong ought to bear the infirmities of the weak, and not to please ourselves. (Rom. 15:1, KJV)
 
 ### (2) Rom. 15:24-25, - the importance of fulfilling destiny, the example of the Apostle Paul
@@ -197,4 +197,4 @@
 
 ### (9) The importance of understanding secular Authority, God's Sovereignty
 
-### (10) The importance of God's people, the disciples, and the fulfillment of destiny
+### (10) The importance of God's people, disciples, fulfillment of destiny

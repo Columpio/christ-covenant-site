@@ -138,6 +138,6 @@
 
 ### (2) The importance of understanding the resurrection from the dead and the life of the next age (understanding the past, present, and future)
 
-### (3) The importance of understanding the solution of all human problems through the Sacrifice of Jesus Christ (the power of sin, death and hell, Satan)
+### (3) The importance of understanding the solution to all human problems through the Sacrifice of Jesus Christ (the power of sin, death and hell, Satan)
 
 ### (4) The importance of understanding and fulfilling purpose

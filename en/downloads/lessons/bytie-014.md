@@ -141,7 +141,7 @@
 > Verily, verily, I say unto you, He that heareth my word, and believeth on him that sent me, hath everlasting life, and shall not come into condemnation; but is passed from death unto life. (John 5:24, KJV)
 > He that rejecteth me, and receiveth not my words, hath one that judgeth him: the word that I have spoken, the same shall judge him in the last day. (John 12:48, KJV)
 
-### (4) The kingdom of heaven, the judgment of God concerning man's reward (Knowledge and transmission of the Word of God, the Covenant, Christ, salvation of men, predestination) Heb. 9:27, - Rom. 14:10,2 Cor. 5:10
+### (4) The kingdom of heaven, the judgment of God in relation to man's reward (Knowledge and transmission of the Word of God, the Covenant, Christ, salvation of people, destiny) Heb. 9:27, - Rom. 14:10,2 Cor. 5:10
 > And as it is appointed unto men once to die, but after this the judgment: (Heb. 9:27, KJV)
 > But why dost thou judge thy brother? or why dost thou set at nought thy brother? for we shall all stand before the judgment seat of Christ. (Rom. 14:10, KJV)
 > For we must all appear before the judgment seat of Christ; that every one may receive the things done in his body, according to that he hath done, whether it be good or bad. (2 Cor. 5:10, KJV)

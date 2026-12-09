@@ -105,4 +105,4 @@
 
 ### (3) The importance of understanding and fulfilling purpose
 
-### (4) The importance of understanding God's sovereignty and control
+### (4) The importance of understanding God's Sovereignty and Control

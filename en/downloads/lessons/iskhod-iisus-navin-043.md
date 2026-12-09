@@ -50,7 +50,7 @@
 
 ### (7) The salvation of Rahab and her family is God's non–acceptance, God's love and mercy for every human being, the importance of accepting the Word of God (the kind of Covenant, Christ)
 
-### (8) The importance of understanding the curse – acting from the outside, the importance of living a good life, the importance of fulfilling a destiny
+### (8) The importance of understanding the curse – action from the outside, the importance of living a proper life, the importance of fulfilling a destiny
 
 ### (9) The importance of understanding the operation of God's Law, blessing or curse for a person, and the right to choose. (Sacrifice, Christ – full fulfillment of the Law instead of man)
 

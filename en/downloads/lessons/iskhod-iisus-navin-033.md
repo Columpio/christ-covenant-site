@@ -13,7 +13,7 @@
 
 ## 2) Deut. 6, - the importance of knowing and transmitting the Word of God, the Covenant, Christ (Love of God, descendants, the importance of purity of teaching)
 
-### (1) Deut. 6:1-3, - the importance of the Word of God, the Covenant, and Christ for man, a right and good life, and service to God (intended)
+### (1) Deut. 6:1-3, - the importance of the Word of God, the Covenant, Christ for man, a right and good life, serving God (purpose)
 > Now these are the commandments, the statutes, and the judgments, which the LORD your God commanded to teach you, that ye might do them in the land whither ye go to possess it: That thou mightest fear the LORD thy God, to keep all his statutes and his commandments, which I command thee, thou, and thy son, and thy son’s son, all the days of thy life; and that thy days may be prolonged. Hear therefore, O Israel, and observe to do it; that it may be well with thee, and that ye may increase mightily, as the LORD God of thy fathers hath promised thee, in the land that floweth with milk and honey. (Deut. 6:1-3, KJV)
 
 ### (2) Deut. 6:4-9, - the importance of loving God (knowledge and transmission of the Word of God, the Covenant, Christ), fulfilling the will of God, the importance of descendants

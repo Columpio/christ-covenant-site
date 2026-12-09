@@ -1,4 +1,4 @@
-# 3. Matt. 26–28: Mary, understanding God's election
+# 3. Matt. 1, 26: Mary, understanding God's election
 
 ## 1) The purpose of the Israeli people is to preserve and transmit the Word of God, the Covenant, Christ, Canaan - World Evangelization (Church) Rom. 3:2 Gen. 1:27; 2:7, 17 (Gen. 3:1-7, - Rom. 5:12; 6:23,Eph. 2:2), - Gen. 3:15, 21
 > Much every way: chiefly, because that unto them were committed the oracles of God. (Rom. 3:2, KJV)

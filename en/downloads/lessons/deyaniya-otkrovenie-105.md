@@ -2,7 +2,7 @@
 
 ## 1) Titus 1, - the importance of knowing and transmitting the Word of God, the Covenant, and Christ
 
-### (1) Titus 1:1, - the importance of understanding God's foreknowledge and election (Paul is a servant of God, chosen by God by faith), the importance of knowing the truth of God's Word related to piety. (God in the flesh, eternal life with God, intended.) 1 Tim. 3:16 Gen. 1:27; 2:7, 9, 16-17, - Gen. 3:1-7 (Rom. 5:12; 6:23,Eph. 2:2), -Gen. 3:15, 21,Matt. 16:16 (1 Tim. 3:16), John 19:30, - Rom. 10:9
+### (1) Titus 1:1, - the importance of understanding God's foreknowledge and election (Paul is a servant of God, chosen by God by faith), the importance of knowing the truth of God's Word related to piety. (God in the flesh, eternal life with God, destiny) 1 Tim. 3:16 Gen. 1:27; 2:7, 9, 16-17, - Gen. 3:1-7 (Rom. 5:12; 6:23,Eph. 2:2), -Gen. 3:15, 21,Matt. 16:16 (1 Tim. 3:16), John 19:30, - Rom. 10:9
 > Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of God’s elect, and the acknowledging of the truth which is after godliness; (Titus 1:1, KJV)
 > And without controversy great is the mystery of godliness: God was manifest in the flesh, justified in the Spirit, seen of angels, preached unto the Gentiles, believed on in the world, received up into glory. (1 Tim. 3:16, KJV)
 > So God created man in his own image, in the image of God created he him; male and female created he them. (Gen. 1:27, KJV)

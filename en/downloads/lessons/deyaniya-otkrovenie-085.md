@@ -139,7 +139,7 @@
 #### (c) Eph. 2:21, - the importance of the Church, the importance of knowing and transmitting the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization (purpose)
 > In whom all the building fitly framed together groweth unto an holy temple in the Lord: (Eph. 2:21, KJV)
 
-#### (d) Eph. 2:22, - the importance of being established in the Word of God, the Covenant, Christ (the organization of the Church), the importance of knowing the Word of God, the Covenant, Christ, the importance of fulfilling the purpose (the action of the Holy Spirit)
+#### (d) Eph. 2:22, - the importance of establishing oneself in the Word of God, the Covenant, and Christ (the organization of the Church), the importance of knowing the Word of God, the Covenant, and Christ, and the importance of fulfilling one's destiny (the action of the Holy Spirit)
 > In whom ye also are builded together for an habitation of God through the Spirit. (Eph. 2:22, KJV)
 
 ## Conclusion:

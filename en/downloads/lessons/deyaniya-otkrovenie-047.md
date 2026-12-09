@@ -72,7 +72,7 @@
 ### (10) Rom. 12:15, - the importance of participating in other people's lives (caring), the importance of communicating the Word of God, the Covenant, and Christ
 > Rejoice with them that do rejoice, and weep with them that weep. (Rom. 12:15, KJV)
 
-### (11) Rom. 12:16, - the importance of the unity of mind of the people of God (knowledge and transmission of the Word of God, Covenant, Xp, fulfillment of purpose.)
+### (11) Rom. 12:16, - the importance of the unity of the people of God (knowledge and transmission of the Word of God, Covenant, Xp, fulfillment of destiny)
 > Be of the same mind one toward another. Mind not high things, but condescend to men of low estate. Be not wise in your own conceits. (Rom. 12:16, KJV)
 
 ### (12) Rom. 12:17-21, - the importance of understanding spiritual reality (understanding the causes of evil and conflict), the importance of fulfilling the destiny of God's people (defeating evil with good)

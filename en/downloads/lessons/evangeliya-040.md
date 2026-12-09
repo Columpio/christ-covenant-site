@@ -1,4 +1,4 @@
-# 35. Matt. 25: Last week, understanding of the future, parables of Jesus Christ about His Second Coming
+# 35. Matt. 24-25: The Last Week, understanding the future, the parables of Jesus Christ about His Second Coming
 
 ## 1) Matt. 24:45-51, - about faithful and unfaithful slaves
 > Who then is a faithful and wise servant, whom his lord hath made ruler over his household, to give them meat in due season? Blessed is that servant, whom his lord when he cometh shall find so doing. Verily I say unto you, That he shall make him ruler over all his goods. But and if that evil servant shall say in his heart, My lord delayeth his coming; And shall begin to smite his fellowservants, and to eat and drink with the drunken; The lord of that servant shall come in a day when he looketh not for him, and in an hour that he is not aware of, And shall cut him asunder, and appoint him his portion with the hypocrites: there shall be weeping and gnashing of teeth. (Matt. 24:45-51, KJV)

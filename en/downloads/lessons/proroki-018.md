@@ -37,7 +37,7 @@
 
 #### (a) Fasting and prayer – understanding the problem, renouncing the Covenant, Christ
 
-#### (b) Understanding the decision – accepting the Word of God, the Covenant, Christ, destiny
+#### (b) Understanding the decision – accepting the Word of God, the Covenant, Christ, and destiny
 
 ### (2) Neh. 2, - the destiny of God's people, Worldwide Evangelization, the coming of Christ
 
@@ -96,7 +96,7 @@
 
 ### (3) The Altar and Sacrifice in N.Z. – the importance of understanding Jesus Christ and His Sacrifice on the Cross of Calvary, the importance of a proper understanding of the Word of God, the Covenant, and Christ for man
 
-### (4) The Temple and Jerusalem in N.Z. – the house of prayer, the local Churches, the central place of God's faith, the self-awareness of God's people, the importance of fulfilling the destiny
+### (4) The Temple and Jerusalem in N.Z. – the house of prayer, local Churches, the central place of God's faith, the self-awareness of God's people, the importance of fulfilling their destiny
 
 ### (5) The Walls of Jerusalem in N.Z. – spiritual warfare, protection of the faith of God, the importance of proper Liturgy in N.Z. Acts 2:42
 > And they continued stedfastly in the apostles’ doctrine and fellowship, and in breaking of bread, and in prayers. (Acts 2:42, KJV)

@@ -118,7 +118,7 @@
 
 ### (3) 2 Kgs. 9-10, - God's sovereignty and control, fulfillment of the Word of God (Jehu - death of Jezebel and the house of Ahab, prophets of Baal, idols)
 
-### (4) 2 Kgs. 13:14, 21, - death of Elisha, fulfillment of destiny. (The true life in Elisha, the resurrection of man – the Word of God, the Covenant, Christ)
+### (4) 2 Kgs. 13:14, 21, - death of Elisha, fulfillment of destiny (True life in Elisha, resurrection of man – the Word of God, the Covenant, Christ)
 > Now Elisha was fallen sick of his sickness whereof he died. And Joash the king of Israel came down unto him, and wept over his face, and said, O my father, my father, the chariot of Israel, and the horsemen thereof. (2 Kgs. 13:14, KJV)
 > And it came to pass, as they were burying a man, that, behold, they spied a band of men; and they cast the man into the sepulchre of Elisha: and when the man was let down, and touched the bones of Elisha, he revived, and stood up on his feet. (2 Kgs. 13:21, KJV)
 

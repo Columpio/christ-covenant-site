@@ -61,14 +61,14 @@
 ### (1) 1 Sam. 21:1-9, - the importance of conveying the Word of God, the Covenant, and Christ
 > Then came David to Nob to Ahimelech the priest: and Ahimelech was afraid at the meeting of David, and said unto him, Why art thou alone, and no man with thee? And David said unto Ahimelech the priest, The king hath commanded me a business, and hath said unto me, Let no man know any thing of the business whereabout I send thee, and what I have commanded thee: and I have appointed my servants to such and such a place. Now therefore what is under thine hand? give me five loaves of bread in mine hand, or what there is present. And the priest answered David, and said, There is no common bread under mine hand, but there is hallowed bread; if the young men have kept themselves at least from women. And David answered the priest, and said unto him, Of a truth women have been kept from us about these three days, since I came out, and the vessels of the young men are holy, and the bread is in a manner common, yea, though it were sanctified this day in the vessel. So the priest gave him hallowed bread: for there was no bread there but the shewbread, that was taken from before the LORD, to put hot bread in the day when it was taken away. Now a certain man of the servants of Saul was there that day, detained before the LORD; and his name was Doeg, an Edomite, the chiefest of the herdmen that belonged to Saul. And David said unto Ahimelech, And is there not here under thine hand spear or sword? for I have neither brought my sword nor my weapons with me, because the king’s business required haste. And the priest said, The sword of Goliath the Philistine, whom thou slewest in the valley of Elah, behold, it is here wrapped in a cloth behind the ephod: if thou wilt take that, take it: for there is no other save that here. And David said, There is none like that; give it me. (1 Sam. 21:1-9, KJV)
 
-#### (a) God's guidance and control of David's life, intended
+#### (a) God's guidance and control of David's life, purpose
 
 #### (b) The priest Ahimelech and the son of Abiathar are David's supporters. (The bread of the offering, the sword of Goliath – the importance of fulfilling the destiny of God's people, the importance of God's Word for man)
 
 ### (2) 1 Sam. 21:10-15, - Understanding God's sovereignty and control
 > And David arose, and fled that day for fear of Saul, and went to Achish the king of Gath. And the servants of Achish said unto him, Is not this David the king of the land? did they not sing one to another of him in dances, saying, Saul hath slain his thousands, and David his ten thousands? And David laid up these words in his heart, and was sore afraid of Achish the king of Gath. And he changed his behaviour before them, and feigned himself mad in their hands, and scrabbled on the doors of the gate, and let his spittle fall down upon his beard. Then said Achish unto his servants, Lo, ye see the man is mad: wherefore then have ye brought him to me? Have I need of mad men, that ye have brought this fellow to play the mad man in my presence? shall this fellow come into my house? (1 Sam. 21:10-15, KJV)
 
-#### (a) God's guidance and control of David's life, intended
+#### (a) God's guidance and control of David's life, purpose
 
 #### (b) Remnants of David's sinful nature – fear, his own methods
 
@@ -77,7 +77,7 @@
 ### (1) 1 Sam. 22:1-5, - the importance of conveying the Word of God, the Covenant, and Christ
 > David therefore departed thence, and escaped to the cave Adullam: and when his brethren and all his father’s house heard it, they went down thither to him. And every one that was in distress, and every one that was in debt, and every one that was discontented, gathered themselves unto him; and he became a captain over them: and there were with him about four hundred men. And David went thence to Mizpeh of Moab: and he said unto the king of Moab, Let my father and my mother, I pray thee, come forth, and be with you, till I know what God will do for me. And he brought them before the king of Moab: and they dwelt with him all the while that David was in the hold. And the prophet Gad said unto David, Abide not in the hold; depart, and get thee into the land of Judah. Then David departed, and came into the forest of Hareth. (1 Sam. 22:1-5, KJV)
 
-#### (a) God's guidance and control of David's life, intended
+#### (a) God's guidance and control of David's life, purpose
 
 #### (b) God's love and care are David's parents. Heb. 13:5
 > Let your conversation be without covetousness; and be content with such things as ye have: for he hath said, I will never leave thee, nor forsake thee. (Heb. 13:5, KJV)

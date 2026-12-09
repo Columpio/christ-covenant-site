@@ -136,7 +136,7 @@
 ### (5) Gal. 4:27-31, - the importance of accepting the Word of God, the Covenant, and Christ
 > For it is written, Rejoice, thou barren that bearest not; break forth and cry, thou that travailest not: for the desolate hath many more children than she which hath an husband. Now we, brethren, as Isaac was, are the children of promise. But as then he that was born after the flesh persecuted him that was born after the Spirit, even so it is now. Nevertheless what saith the scripture? Cast out the bondwoman and her son: for the son of the bondwoman shall not be heir with the son of the freewoman. So then, brethren, we are not children of the bondwoman, but of the free. (Gal. 4:27-31, KJV)
 
-#### (a) Gal. 4:27-28, - the importance of accepting the Word of God, the Covenant, Christ, predestination, (children of the promised land), foreknowledge of God
+#### (a) Gal. 4:27-28, - the importance of accepting the Word of God, the Covenant, Christ, destiny, (children of the promised land), foreknowledge of God
 > For it is written, Rejoice, thou barren that bearest not; break forth and cry, thou that travailest not: for the desolate hath many more children than she which hath an husband. Now we, brethren, as Isaac was, are the children of promise. (Gal. 4:27-28, KJV)
 
 #### (b) Gal. 4:29, - the constant conflict of Religion and the Gospel

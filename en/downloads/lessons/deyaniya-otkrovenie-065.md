@@ -49,7 +49,7 @@
 
 ### (1) Divisions and differences of opinion – the importance of learning, the importance of knowing the fullness of the Scriptures, a systematic approach to learning
 
-### (2) The Importance of the Disciples (the skillful ones) – the importance of correctly communicating the fullness of the Scriptures, the importance of fulfilling the purpose
+### (2) The Importance of the disciples (the skillful ones) – the importance of correctly communicating the fullness of the Scriptures, the importance of fulfilling the purpose
 
 ## 4) 1 Cor. 11:20-26, - the importance of understanding the Sacrament
 > When ye come together therefore into one place, this is not to eat the Lord’s supper. For in eating every one taketh before other his own supper: and one is hungry, and another is drunken. What? have ye not houses to eat and to drink in? or despise ye the church of God, and shame them that have not? What shall I say to you? shall I praise you in this? I praise you not. For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread: And when he had given thanks, he brake it, and said, Take, eat: this is my body, which is broken for you: this do in remembrance of me. After the same manner also he took the cup, when he had supped, saying, This cup is the new testament in my blood: this do ye, as oft as ye drink it, in remembrance of me. For as often as ye eat this bread, and drink this cup, ye do shew the Lord’s death till he come. (1 Cor. 11:20-26, KJV)

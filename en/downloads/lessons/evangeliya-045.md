@@ -1,4 +1,4 @@
-# 40. John 15: The Lord's Supper, affirmation of destiny, understanding of persecution, understanding the work of the Holy Spirit
+# 40. John 15: The Lord's Supper, affirmation of destiny, understanding persecution, understanding the work of the Holy Spirit
 
 ## 1) John 15:14-15, - God’s desire for man (friendship) Gen. 1:27; 2:7, 17 (Gen. 3:1-7, - Rom. 5:12; 6:23,Eph. 2:2), - Gen. 3:15, 21
 > Ye are my friends, if ye do whatsoever I command you. Henceforth I call you not servants; for the servant knoweth not what his lord doeth: but I have called you friends; for all things that I have heard of my Father I have made known unto you. (John 15:14-15, KJV)
@@ -34,7 +34,7 @@
 ### (2) The purpose of the election is Emmanuel, the knowledge and transmission of the Covenant, Christ, the fulfillment of destiny, and the salvation of mankind. 1 Tim. 2:4
 > Who will have all men to be saved, and to come unto the knowledge of the truth. (1 Tim. 2:4, KJV)
 
-### (3) The Stay of the Fetus – the Disciple of Christ, intended. 2 Tim. 2:2
+### (3) The Fruit's stay is a disciple of Christ, the purpose of 2 Tim. 2:2
 > And the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also. (2 Tim. 2:2, KJV)
 
 ### (4) Fulfillment of destiny – all the answers for man Matt. 6:33

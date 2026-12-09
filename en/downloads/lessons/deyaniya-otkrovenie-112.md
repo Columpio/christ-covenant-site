@@ -116,7 +116,7 @@
 #### (e) Heb. 10:29, - rejection, rejection of the Word of God, the Covenant, Christ (sin to death), trampling (insult) The Son of God and His Sacrifice, disregard for the Blood of Christ (Blood of the Covenant), insult to the Holy Spirit
 > Of how much sorer punishment, suppose ye, shall he be thought worthy, who hath trodden under foot the Son of God, and hath counted the blood of the covenant, wherewith he was sanctified, an unholy thing, and hath done despite unto the Spirit of grace? (Heb. 10:29, KJV)
 
-#### (g) Heb. 10:30-31, - the importance of understanding the judgment of God, the importance of accepting and preserving the Word of God, the Covenant, Christ, the fulfillment of predestined
+#### (g) Heb. 10:30-31, - the importance of understanding the judgment of God, the importance of accepting and preserving the Word of God, the Covenant, Christ, the fulfillment of destiny
 > For we know him that hath said, Vengeance belongeth unto me, I will recompense, saith the Lord. And again, The Lord shall judge his people. It is a fearful thing to fall into the hands of the living God. (Heb. 10:30-31, KJV)
 
 ### (4) Heb. 10:32-39, - the importance of fulfilling the purpose

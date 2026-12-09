@@ -33,7 +33,7 @@
 > For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord. (Rom. 6:23, KJV)
 > For as many as are of the works of the law are under the curse: for it is written, Cursed is every one that continueth not in all things which are written in the book of the law to do them. (Gal. 3:10, KJV)
 
-### (2) Rom. 10:3, - misunderstanding of intended use. The Law (the Tabernacle Law)
+### (2) Rom. 10:3, - misunderstanding of the purpose of the law (Tabernacle Law)
 > For they being ignorant of God’s righteousness, and going about to establish their own righteousness, have not submitted themselves unto the righteousness of God. (Rom. 10:3, KJV)
 
 ### (3) The emergence of religion – the choice of the Day (I will be like God myself) 1 John 3:8, - Ezek. 28:12-17,Isa. 14:12-14

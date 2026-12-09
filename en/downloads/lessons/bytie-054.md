@@ -26,7 +26,7 @@
 ## 2) Gen. 38:1-6, - knowledge, but non-acceptance of the Word of God, the Covenant, Christ
 > And it came to pass at that time, that Judah went down from his brethren, and turned in to a certain Adullamite, whose name was Hirah. And Judah saw there a daughter of a certain Canaanite, whose name was Shuah; and he took her, and went in unto her. And she conceived, and bare a son; and he called his name Er. And she conceived again, and bare a son; and she called his name Onan. And she yet again conceived, and bare a son; and called his name Shelah: and he was at Chezib, when she bare him. And Judah took a wife for Er his firstborn, whose name was Tamar. (Gen. 38:1-6, KJV)
 
-### (1) Friend Hira has left the brothers (Pagan) – renunciation of his destiny
+### (1) Abandoned the brothers, friend Hira (Pagan) – renunciation of destiny
 
 ### (2) The Canaanite wife is the daughter of the Canaanite Shua
 

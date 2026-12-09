@@ -95,7 +95,7 @@
 > And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses; (Col. 2:13, KJV)
 > Even as David also describeth the blessedness of the man, unto whom God imputeth righteousness without works, Saying, Blessed are they whose iniquities are forgiven, and whose sins are covered. Blessed is the man to whom the Lord will not impute sin. (Rom. 4:6-8, KJV)
 
-#### (b) The monopoly of human Confession – religion, human control (The importance of recognizing Christ as the Only and Eternal High Priest and Intercessor of God's people, confession before man – revelation and invocation of the Holy Spirit)
+#### (b) The Monopoly of Human Confession – religion, human control (The importance of recognizing Christ as the Only and Eternal High Priest and Intercessor of God's people, confession before man – revelation and invocation of the Holy Spirit)
 
 ## Conclusion:
 

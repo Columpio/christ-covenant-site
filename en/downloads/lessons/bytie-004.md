@@ -237,7 +237,7 @@
 
 ### (1) The importance of understanding Creation – the triune man, the image and likeness of God (God's plan)
 
-### (2) The importance of understanding the Fall – the image of Adam (a complete distortion of man)
+### (2) The importance of understanding the Fall – Adam's image (a complete distortion of man)
 
 ### (3) The importance of understanding Restoration – the return of man to the image and likeness of God (understanding God's plan)
 

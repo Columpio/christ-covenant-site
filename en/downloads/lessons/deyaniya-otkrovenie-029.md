@@ -34,7 +34,7 @@
 #### (c) The importance of changing a person's thoughts, desires and actions, (knowledge and transmission of the Word of God, the Covenant, Christ, teaching and sanctification), the fulfillment of God's love in man, Emmanuel. John 15:8
 > Herein is my Father glorified, that ye bear much fruit; so shall ye be my disciples. (John 15:8, KJV)
 
-### (3) 1 John 2:7-11, - the importance of conveying the Word of God, the Covenant, Christ, the predestined
+### (3) 1 John 2:7-11, - the importance of conveying the Word of God, the Covenant, Christ, and destiny
 > Brethren, I write no new commandment unto you, but an old commandment which ye had from the beginning. The old commandment is the word which ye have heard from the beginning. Again, a new commandment I write unto you, which thing is true in him and in you: because the darkness is past, and the true light now shineth. He that saith he is in the light, and hateth his brother, is in darkness even until now. He that loveth his brother abideth in the light, and there is none occasion of stumbling in him. But he that hateth his brother is in darkness, and walketh in darkness, and knoweth not whither he goeth, because that darkness hath blinded his eyes. (1 John 2:7-11, KJV)
 
 #### (a) The importance of understanding the Ancient Commandment from the beginning - the Word of God, the choice and attitude of man towards the Word of God. (A person’s choice regarding eternity – Where? and with Whom?)
@@ -81,7 +81,7 @@
 
 #### (a) Understanding the Word of God, the Covenant, and Christ is the work of the Holy Spirit, the work of God's grace
 
-#### (b) The importance of knowing the Truth – the importance of knowing and transmitting the Word of God, the Covenant, Christ, and the importance of fulfilling a destiny
+#### (b) The importance of knowing the Truth– the importance of knowing and transmitting the Word of God, the Covenant, Christ, and the importance of fulfilling a destiny
 
 ### (3) 1 John 2:22-26, - rejection of the Word of God, the Covenant, Christ, the action of Satan
 > Who is a liar but he that denieth that Jesus is the Christ? He is antichrist, that denieth the Father and the Son. Whosoever denieth the Son, the same hath not the Father: but he that acknowledgeth the Son hath the Father also. Let that therefore abide in you, which ye have heard from the beginning. If that which ye have heard from the beginning shall remain in you, ye also shall continue in the Son, and in the Father. And this is the promise that he hath promised us, even eternal life. These things have I written unto you concerning them that seduce you. (1 John 2:22-26, KJV)

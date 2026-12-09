@@ -1,4 +1,4 @@
-# 43. John 18–19: The Garden of Gethsemane, the trial and death of Christ
+# 43. John 18: The Garden of Gethsemane, the judgment and death of Christ
 
 ## 1) Matt. 26:30-35, is the affirmation of the Word of God, the Covenant, and Christ
 > And when they had sung an hymn, they went out into the mount of Olives. Then saith Jesus unto them, All ye shall be offended because of me this night: for it is written, I will smite the shepherd, and the sheep of the flock shall be scattered abroad. But after I am risen again, I will go before you into Galilee. Peter answered and said unto him, Though all men shall be offended because of thee, yet will I never be offended. Jesus said unto him, Verily I say unto thee, That this night, before the cock crow, thou shalt deny me thrice. Peter said unto him, Though I should die with thee, yet will I not deny thee. Likewise also said all the disciples. (Matt. 26:30-35, KJV)

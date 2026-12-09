@@ -8,7 +8,7 @@
 
 ### (3) 1st half of the Last Week, the Rapture of C. Rev. 6-12
 
-## 2) The importance of understanding God's sovereignty, God's plan, the importance of understanding the First and Second Coming of Christ
+## 2) The importance of understanding God's sovereignty, God's plan, and the importance of understanding the First and Second Coming of Christ
 
 ### (1) The First Coming of Christ – the fulfillment of the Word of God, God's plan, the Sacrifice of Christ, the salvation of mankind Gen. 1:27; 2:7, 9, 16-17, - Gen. 3:1-7 (Rom. 5:12; 6:23,Eph. 2:2), -Gen. 3:15, 21,Matt. 16:16 (1 Tim. 3:16), John 19:30, - Rom. 10:9
 > So God created man in his own image, in the image of God created he him; male and female created he them. (Gen. 1:27, KJV)

@@ -34,7 +34,7 @@
 #### (b) Understanding the permissible will of God - God's acceptance of the right to choose God's creation. Deut. 30:19
 > I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live: (Deut. 30:19, KJV)
 
-### (3) The importance of understanding the dependence of earthly power on spiritual power in a country, and the right of every person to choose. (The importance of accepting the Word of God, the Covenant, Christ, and fulfilling destiny.)
+### (3) The importance of understanding the dependence of earthly power on spiritual power in a country, and the right of every person to choose. (The importance of accepting the Word of God, the Covenant, Christ, fulfilling destiny)
 
 #### (a) Rom. 13:1-3, is God's institution, earthly and spiritual authority, God's sovereignty and control. 1 Tim. 6:13-16,Rev. 19:16
 > Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God. Whosoever therefore resisteth the power, resisteth the ordinance of God: and they that resist shall receive to themselves damnation. For rulers are not a terror to good works, but to the evil. Wilt thou then not be afraid of the power? do that which is good, and thou shalt have praise of the same: (Rom. 13:1-3, KJV)

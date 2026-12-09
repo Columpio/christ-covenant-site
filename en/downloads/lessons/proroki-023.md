@@ -153,4 +153,4 @@
 ### (1) Rejection of the Word of God, the Covenant, Christ, rejection of destiny, neglect of birthright (participation in the Father's work), worldly insignificant things, idols, "modern Esau", death Heb. 12:16,Ps. 73
 > Lest there be any fornicator, or profane person, as Esau, who for one morsel of meat sold his birthright. (Heb. 12:16, KJV)
 
-### (2) The importance of accepting the Word of God, the Covenant, Christ, and fulfilling destiny. (Knowledge, transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, disciples, the coming of Christ)
+### (2) The importance of accepting the Word of God, the Covenant, Christ, fulfilling the purpose (Knowledge, transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, disciples, the coming of Christ)

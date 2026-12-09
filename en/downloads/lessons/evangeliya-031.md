@@ -26,7 +26,7 @@
 
 #### (d) Natural causes, fulfillment of the Word of God
 
-### (3) John 11:5-10, - the importance of understanding and executing the intended
+### (3) John 11:5-10, - the importance of understanding and fulfilling the purpose
 > Now Jesus loved Martha, and her sister, and Lazarus. When he had heard therefore that he was sick, he abode two days still in the same place where he was. Then after that saith he to his disciples, Let us go into Judæa again. His disciples say unto him, Master, the Jews of late sought to stone thee; and goest thou thither again? Jesus answered, Are there not twelve hours in the day? If any man walk in the day, he stumbleth not, because he seeth the light of this world. But if a man walk in the night, he stumbleth, because there is no light in him. (John 11:5-10, KJV)
 
 ### (4) John 11:11-15, - The Divinity of Christ, the Omniscience of God
@@ -81,7 +81,7 @@
 
 ### (2) The solution and absence of absolutely all human problems. (The importance of understanding the principle of creation is human happiness)
 
-### (3) The importance of preserving and fulfilling the purpose. on the ground. (God's desire for the salvation of all mankind). Rev. 22:11
+### (3) The importance of preserving and fulfilling a purpose on earth. (God's desire for the salvation of all mankind). Rev. 22:11
 > He that is unjust, let him be unjust still: and he which is filthy, let him be filthy still: and he that is righteous, let him be righteous still: and he that is holy, let him be holy still. (Rev. 22:11, KJV)
 
 ### (4) The importance of preserving the purity of the Word of God, the Covenant, and Christ Rev. 22:18-19. (The importance of understanding the only way of salvation – Christ)

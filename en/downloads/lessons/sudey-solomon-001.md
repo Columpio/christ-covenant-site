@@ -50,7 +50,7 @@
 ### (1) Judg. 2:1-5, - chastisement by the Lord, violation of the Word of God, the Covenant, of Christ
 > And an angel of the LORD came up from Gilgal to Bochim, and said, I made you to go up out of Egypt, and have brought you unto the land which I sware unto your fathers; and I said, I will never break my covenant with you. And ye shall make no league with the inhabitants of this land; ye shall throw down their altars: but ye have not obeyed my voice: why have ye done this? Wherefore I also said, I will not drive them out from before you; but they shall be as thorns in your sides, and their gods shall be a snare unto you. And it came to pass, when the angel of the LORD spake these words unto all the children of Israel, that the people lifted up their voice, and wept. And they called the name of that place Bochim: and they sacrificed there unto the LORD. (Judg. 2:1-5, KJV)
 
-#### (a) Mixing with the Canaanites, idols, no fulfillment.
+#### (a) Mixing with the Canaanites, idols, no fulfillment of destiny
 
 #### (b) Satan's action is God's permission, man's right to choose
 

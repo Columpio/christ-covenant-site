@@ -179,4 +179,4 @@
 
 ### (1) The importance of learning is the knowledge and transmission of the Word of God, the Covenant, and Christ
 
-### (2) The importance of understanding and fulfilling the purpose. (ideology)
+### (2) The importance of understanding and fulfilling purpose (ideology)

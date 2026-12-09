@@ -124,7 +124,7 @@
 
 ### (1) The importance of understanding Christ (the difference between God and man)
 
-### (2) The importance of accepting the Word of God, the Covenant, Christ, and fulfilling destiny
+### (2) The importance of accepting the Word of God, the Covenant, Christ, and fulfilling Destiny
 
 ### (3) The importance of understanding the possibility of falling away from God
 

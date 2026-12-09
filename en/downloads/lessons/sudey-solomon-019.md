@@ -136,7 +136,7 @@
 
 #### (c) 2 Sam. 24 (1 Chr. 21), - self-reliance, vanity
 
-### (3) Execution of the intended purpose. – preservation and transmission of the Covenant, of Christ
+### (3) Fulfillment of destiny – the preservation and transmission of the Covenant, of Christ
 
 #### (a) The extermination of giants – the importance of the Word of God, the Covenant, and Christ
 

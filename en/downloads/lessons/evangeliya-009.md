@@ -79,7 +79,7 @@
 
 #### (b) Understanding God's judgment is the inevitable fulfillment of God's Word
 
-#### (c) The importance of transmitting the Word of God, the Covenant, Christ, and Worldwide Evangelization.
+#### (c) The importance of transmitting the Word of God, the Covenant, Christ, and Worldwide Evangelization is the purpose of the Church.
 - The consequence is God's control, mercy, care, and nurture
 
 ### (6) Matt. 5:8, - pure in heart (salvation, right motives)

@@ -56,10 +56,10 @@
 ### (3) Phil. 2:13, - the importance of understanding God's sovereignty and control, the importance of Emmanuel and doing God's will
 > For it is God which worketh in you both to will and to do of his good pleasure. (Phil. 2:13, KJV)
 
-### (4) Phil. 2:14-16, - the importance of fulfilling the destiny of being children of God, containing the Word of Life. (Knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization)
+### (4) Phil. 2:14-16, - the importance of fulfilling the destiny of being children of God by keeping the Word of Life. (Knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization)
 > Do all things without murmurings and disputings: That ye may be blameless and harmless, the sons of God, without rebuke, in the midst of a crooked and perverse nation, among whom ye shine as lights in the world; Holding forth the word of life; that I may rejoice in the day of Christ, that I have not run in vain, neither laboured in vain. (Phil. 2:14-16, KJV)
 
-### (5) Phil. 2:17, - the importance of fulfilling one's destiny, the example of the Apostle Paul (sacrificing oneself to serve God), understanding the right reason for joy for God's children
+### (5) Phil. 2:17, - the importance of fulfilling one's destiny, the example of the Apostle Paul (to sacrifice oneself to serve God), understanding the right reason for joy for God's children
 > Yea, and if I be offered upon the sacrifice and service of your faith, I joy, and rejoice with you all. (Phil. 2:17, KJV)
 
 ## 3) Phil. 2:19-30, - the importance of knowing and communicating the Word of God

@@ -24,7 +24,7 @@
 ### (2) Acts 18:24-28, - God's foreknowledge and election, disciples
 > And a certain Jew named Apollos, born at Alexandria, an eloquent man, and mighty in the scriptures, came to Ephesus. This man was instructed in the way of the Lord; and being fervent in the spirit, he spake and taught diligently the things of the Lord, knowing only the baptism of John. And he began to speak boldly in the synagogue: whom when Aquila and Priscilla had heard, they took him unto them, and expounded unto him the way of God more perfectly. And when he was disposed to pass into Achaia, the brethren wrote, exhorting the disciples to receive him: who, when he was come, helped them much which had believed through grace: For he mightily convinced the Jews, and that publickly, shewing by the scriptures that Jesus was Christ. (Acts 18:24-28, KJV)
 
-#### (a) The Disciple Apollos – preaching, fulfilling the purpose
+#### (a) Disciple Apollos – preaching, fulfillment of destiny
 
 #### (b) Aquila and Priscilla – disciples of the Apostle Paul, God's action
 
@@ -159,6 +159,6 @@
 
 ### (1) The accomplishment of Worldwide Evangelization, the disciples – God's sovereignty and control
 
-### (2) The importance of learners and learning – fulfilling the purpose
+### (2) The importance of students and learning – fulfilling a purpose
 
 ### (3) The importance of the correct method of Worldwide Evangelization – believers, knowledge and transmission of the Word of God, the Covenant, Christ, the disciples

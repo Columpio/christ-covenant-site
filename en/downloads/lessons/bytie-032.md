@@ -83,7 +83,7 @@
 
 #### (d) The multiplication of God's people – the knowledge and transmission of God's Word
 
-### (3) The importance of understanding God's conditions for receiving Abraham's blessings
+### (3) The importance of understanding God's conditions for receiving Abraham's Blessings
 
 #### (a) Faith in Christ (God in the flesh)
 

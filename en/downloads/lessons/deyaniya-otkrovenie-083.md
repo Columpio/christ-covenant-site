@@ -55,7 +55,7 @@
 
 ### (7) Meekness – the knowledge and transmission of the Word of God, the Covenant, Christ, the recognition of God's sovereignty and control of human life, the meekness and humility of man before God and His Word, the right relationship with people (fulfillment of purpose)
 
-### (8) Abstinence – the knowledge and transmission of the Word of God, the Covenant, Christ, abstaining from wrong things through the grace of God, the importance of fulfilling a purpose
+### (8) Abstinence – knowledge and transmission of the Word of God, the Covenant, Christ, abstinence from wrong things through the grace of God, the importance of fulfilling the purpose
 
 ## Conclusion:
 
@@ -88,7 +88,7 @@
 
 #### (b) The importance of understanding the Word of God, the Covenant, Christ, the Sacrifice and Struggle of Christ, the forgiveness of all sins, God's love and mercy
 
-#### (c) The importance of constant personal analysis of life, the affirmation of the Word of God, the Covenant, Christ, the right life and service to God,
+#### (c) The importance of constant personal analysis of life, the affirmation of the Word of God, the Covenant, Christ, the right life and service to God, destiny
 
 ### (2) Gal. 6:2, - the importance of the help and support of the people of God, the importance of understanding and fulfilling the purpose. (Knowledge and transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, the coming of Christ)
 > Bear ye one another’s burdens, and so fulfil the law of Christ. (Gal. 6:2, KJV)
@@ -108,7 +108,7 @@
 ### (6) Gal. 6:6, - the importance of financial service to the people of God, the importance of understanding and fulfilling the purpose. (Knowledge and transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, the coming of Christ)
 > Let him that is taught in the word communicate unto him that teacheth in all good things. (Gal. 6:6, KJV)
 
-### (7) Gal. 6:7-8, - the importance of understanding the law of sowing and reaping, the special importance of understanding the right to choose, the consequences and responsibility of man in relation to life and eternity. (The importance of the Word of God, the Covenant, Christ, the importance of fulfilling destiny.)
+### (7) Gal. 6:7-8, - the importance of understanding the law of sowing and reaping, the special importance of understanding the right to choose, the consequences and responsibility of man in relation to life and eternity. (The importance of the Word of God, the Covenant, Christ, the importance of fulfilling destiny)
 > Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap. For he that soweth to his flesh shall of the flesh reap corruption; but he that soweth to the Spirit shall of the Spirit reap life everlasting. (Gal. 6:7-8, KJV)
 
 ### (8) Gal. 6:9-10, - the importance of living the right life, spiritual and physical help to every person, the importance of understanding the priority of God's people, fulfilling their destiny

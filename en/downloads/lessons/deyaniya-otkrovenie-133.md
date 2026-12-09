@@ -69,7 +69,7 @@
 ### (2) 1 Sam. 7:1-6, is the fast of repentance and fulfillment of God's will. (Knowledge, transmission of the Word of God, the Covenant, Christ, the destiny of God's people)
 > And the men of Kirjath-jearim came, and fetched up the ark of the LORD, and brought it into the house of Abinadab in the hill, and sanctified Eleazar his son to keep the ark of the LORD. And it came to pass, while the ark abode in Kirjath-jearim, that the time was long; for it was twenty years: and all the house of Israel lamented after the LORD. And Samuel spake unto all the house of Israel, saying, If ye do return unto the LORD with all your hearts, then put away the strange gods and Ashtaroth from among you, and prepare your hearts unto the LORD, and serve him only: and he will deliver you out of the hand of the Philistines. Then the children of Israel did put away Baalim and Ashtaroth, and served the LORD only. And Samuel said, Gather all Israel to Mizpeh, and I will pray for you unto the LORD. And they gathered together to Mizpeh, and drew water, and poured it out before the LORD, and fasted on that day, and said there, We have sinned against the LORD. And Samuel judged the children of Israel in Mizpeh. (1 Sam. 7:1-6, KJV)
 
-### (3) 1 Sam. 31:12-13,2 Sam. 1:12, - the fast of seeking and fulfilling God's will in order to fulfill his destiny. The people of God (death of Saul)
+### (3) 1 Sam. 31:12-13,2 Sam. 1:12, - the fast of seeking and fulfilling the will of God in order to fulfill the destiny of God's people (death of Saul)
 > All the valiant men arose, and went all night, and took the body of Saul and the bodies of his sons from the wall of Beth-shan, and came to Jabesh, and burnt them there. And they took their bones, and buried them under a tree at Jabesh, and fasted seven days. (1 Sam. 31:12-13, KJV)
 > And they mourned, and wept, and fasted until even, for Saul, and for Jonathan his son, and for the people of the LORD, and for the house of Israel; because they were fallen by the sword. (2 Sam. 1:12, KJV)
 
@@ -96,7 +96,7 @@
 ### (11) Joel 2:12-13, is the fast of seeking and fulfilling the will of God in order to further fulfill the destiny of God's people. (The importance of Worldwide Evangelization, disciples, preparation for the coming of Christ)
 > Therefore also now, saith the LORD, turn ye even to me with all your heart, and with fasting, and with weeping, and with mourning: And rend your heart, and not your garments, and turn unto the LORD your God: for he is gracious and merciful, slow to anger, and of great kindness, and repenteth him of the evil. (Joel 2:12-13, KJV)
 
-### (12) Matt. 4:2, is the fast of seeking and fulfilling the will of God. (Knowledge and transmission of the Word of God, the Covenant, Christ, the establishment of N.Z., the fulfillment of destiny. the people of God, the disciples, the accomplishment of Worldwide Evangelization)
+### (12) Matt. 4:2, is the fast of seeking and fulfilling the will of God. (The knowledge and transmission of the Word of God, the Covenant, Christ, the establishment of N.Z., the fulfillment of the destiny of God's people, the disciples, the accomplishment of Worldwide Evangelization)
 > And when he had fasted forty days and forty nights, he was afterward an hungred. (Matt. 4:2, KJV)
 
 ### (13) Acts 10:30, is the fast of seeking and fulfilling the will of God in order to further fulfill the destiny of God's people. (The importance of knowing and transmitting the Word of God, the Covenant, Christ, the Disciples, and Worldwide Evangelization)

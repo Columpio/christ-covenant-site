@@ -33,7 +33,7 @@
 
 #### (b) Participation in idolatry is the affirmation of other people in wrong things (weak people, sin to death)
 
-## 2) 1 Cor. 9, - the importance of understanding and executing the purpose
+## 2) 1 Cor. 9, - the importance of understanding and fulfilling the purpose
 
 ### (1) 1 Cor. 9:1-3, - condemnation, rejection of Paul as an apostle of God
 > Am I not an apostle? am I not free? have I not seen Jesus Christ our Lord? are not ye my work in the Lord? If I be not an apostle unto others, yet doubtless I am to you: for the seal of mine apostleship are ye in the Lord. Mine answer to them that do examine me is this, (1 Cor. 9:1-3, KJV)

@@ -96,7 +96,7 @@
 > Ephraim feedeth on wind, and followeth after the east wind: he daily increaseth lies and desolation; and they do make a covenant with the Assyrians, and oil is carried into Egypt. (Hos. 12:1, KJV)
 > Thus saith the LORD; Cursed be the man that trusteth in man, and maketh flesh his arm, and whose heart departeth from the LORD. (Jer. 17:5, KJV)
 
-#### (d) Hos. 12:2-5, - the problem of understanding and executing the assignment
+#### (d) Hos. 12:2-5, - the problem of understanding and fulfilling the purpose
 > The LORD hath also a controversy with Judah, and will punish Jacob according to his ways; according to his doings will he recompense him. He took his brother by the heel in the womb, and by his strength he had power with God: Yea, he had power over the angel, and prevailed: he wept, and made supplication unto him: he found him in Beth-el, and there he spake with us; Even the LORD God of hosts; the LORD is his memorial. (Hos. 12:2-5, KJV)
 
 - The Kingdom of Judah, partial loyalty to God

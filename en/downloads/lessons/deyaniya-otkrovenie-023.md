@@ -68,7 +68,7 @@
 ### (5) 1 Pet. 2:21-24, - understanding the example of Christ, the importance of doing God's will for God's people
 > For even hereunto were ye called: because Christ also suffered for us, leaving us an example, that ye should follow his steps: Who did no sin, neither was guile found in his mouth: Who, when he was reviled, reviled not again; when he suffered, he threatened not; but committed himself to him that judgeth righteously: Who his own self bare our sins in his own body on the tree, that we, being dead to sins, should live unto righteousness: by whose stripes ye were healed. (1 Pet. 2:21-24, KJV)
 
-### (6) 1 Pet. 2:24, - the importance of understanding the Sacrifice of Christ, the importance of understanding the legitimate right to partial healing in earthly life (fulfillment by the body of the sentence of the Word of God), and full healing in new bodies (resurrection from the dead). Gen. 3:19
+### (6) 1 Pet. 2:24, - the importance of understanding the Sacrifice of Christ, the importance of understanding the legitimate right to partial healing in earthly life (fulfillment by the body of the sentence of the Word of God), and complete healing in new bodies (resurrection from the dead). Gen. 3:19
 > Who his own self bare our sins in his own body on the tree, that we, being dead to sins, should live unto righteousness: by whose stripes ye were healed. (1 Pet. 2:24, KJV)
 > In the sweat of thy face shalt thou eat bread, till thou return unto the ground; for out of it wast thou taken: for dust thou art, and unto dust shalt thou return. (Gen. 3:19, KJV)
 

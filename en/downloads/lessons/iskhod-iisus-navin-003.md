@@ -130,7 +130,7 @@
 
 #### (c) God's justification is the presentation of the Covenant, Christ, and the forgiveness of all sins
 
-#### (d) God's glorification – introducing a person to the glory of God (intended)
+#### (d) God's glorification – introducing a person to the glory of God (purpose)
 
 ## Conclusion:
 

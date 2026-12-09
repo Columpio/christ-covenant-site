@@ -58,7 +58,7 @@
 #### (d) 2 Cor. 1:23-24, - problems of the Corinthian Church, inaccurate understanding of the Word of God, the Covenant, Christ, the importance of the 1st epistle to Corinth, the importance of chastisement and correction of the people of God
 > Moreover I call God for a record upon my soul, that to spare you I came not as yet unto Corinth. Not for that we have dominion over your faith, but are helpers of your joy: for by faith ye stand. (2 Cor. 1:23-24, KJV)
 
-## 2) 2 Cor. 2, - the importance of understanding and executing the purpose
+## 2) 2 Cor. 2, - the importance of understanding and fulfilling the purpose
 
 ### (1) 2 Cor. 2:1-4, - problems of the Corinthian Church, inaccurate understanding of the Word of God, the Covenant, Christ, the importance of the 1st epistle to Corinth, the importance of chastisement and correction of the people of God
 > But I determined this with myself, that I would not come again to you in heaviness. For if I make you sorry, who is he then that maketh me glad, but the same which is made sorry by me? And I wrote this same unto you, lest, when I came, I should have sorrow from them of whom I ought to rejoice; having confidence in you all, that my joy is the joy of you all. For out of much affliction and anguish of heart I wrote unto you with many tears; not that ye should be grieved, but that ye might know the love which I have more abundantly unto you. (2 Cor. 2:1-4, KJV)

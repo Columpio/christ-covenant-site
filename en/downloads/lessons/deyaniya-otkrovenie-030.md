@@ -101,7 +101,7 @@
 
 #### (b) Understanding Satan is hatred of God and God's people
 
-### (3) 1 John 3:14-15, - understanding and fulfilling the will of God (intended)
+### (3) 1 John 3:14-15, - understanding and fulfilling the will of God (purpose)
 > We know that we have passed from death unto life, because we love the brethren. He that loveth not his brother abideth in death. Whosoever hateth his brother is a murderer: and ye know that no murderer hath eternal life abiding in him. (1 John 3:14-15, KJV)
 
 #### (a) The importance of confidence in salvation (from death to life)

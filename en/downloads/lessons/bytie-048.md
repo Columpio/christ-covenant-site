@@ -21,7 +21,7 @@
 
 ### (1) Leah is a descendant of Nahor and Milcah, acceptance of the Word of God, the Covenant, Christ, a child of God, purity of teaching, absence of idolatry
 
-### (2) Circumstances (Jacob's deception), God's permission (God's concern for God's children, Laban's apostasy) – moving to Canaan, the importance of fulfilling the purpose (Jacob's wife)
+### (2) Circumstances (Jacob's deception), God's permission (God's concern for God's children, Laban's apostasy) – moving to Canaan, the importance of fulfilling the destiny (Jacob's wife)
 
 ## 3) Gen. 29:31-35; 30:1-24, - God's sovereignty and control, the wives of Jacob, the 12 tribes of Israel, the coming of Christ, God's plan
 > And when the LORD saw that Leah was hated, he opened her womb: but Rachel was barren. And Leah conceived, and bare a son, and she called his name Reuben: for she said, Surely the LORD hath looked upon my affliction; now therefore my husband will love me. And she conceived again, and bare a son; and said, Because the LORD hath heard that I was hated, he hath therefore given me this son also: and she called his name Simeon. And she conceived again, and bare a son; and said, Now this time will my husband be joined unto me, because I have born him three sons: therefore was his name called Levi. And she conceived again, and bare a son: and she said, Now will I praise the LORD: therefore she called his name Judah; and left bearing. (Gen. 29:31-35, KJV)

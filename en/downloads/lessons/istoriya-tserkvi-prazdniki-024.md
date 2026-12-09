@@ -68,6 +68,6 @@
 
 ### (5) Num. 31, - the importance of understanding God's judgment (acceptance of the Covenant, Christ)
 
-### (6) Num. 32-35, - the importance of Canaan to God's people (intended)
+### (6) Num. 32-35, - the importance of Canaan for God's people (purpose)
 
 ### (7) Num. 36 (27), - the importance of preserving God's people, understanding and fulfilling their destiny (faith of the Salpaadov daughters)

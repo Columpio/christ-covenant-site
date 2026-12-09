@@ -25,7 +25,7 @@
 > Know ye therefore that they which are of faith, the same are the children of Abraham. (Gal. 3:7, KJV)
 > And if ye be Christ’s, then are ye Abraham’s seed, and heirs according to the promise. (Gal. 3:29, KJV)
 
-### (2) Rom. 3:3-8, - rejection of the Word of God, the Covenant, Christ, destiny. (Jews)
+### (2) Rom. 3:3-8, - rejection of the Word of God, the Covenant, Christ, and destiny (Jews)
 > For what if some did not believe? shall their unbelief make the faith of God without effect? God forbid: yea, let God be true, but every man a liar; as it is written, That thou mightest be justified in thy sayings, and mightest overcome when thou art judged. But if our unrighteousness commend the righteousness of God, what shall we say? Is God unrighteous who taketh vengeance? (I speak as a man) God forbid: for then how shall God judge the world? For if the truth of God hath more abounded through my lie unto his glory; why yet am I also judged as a sinner? And not rather, (as we be slanderously reported, and as some affirm that we say,) Let us do evil, that good may come? whose damnation is just. (Rom. 3:3-8, KJV)
 
 #### (a) Rom. 3:3, - the unfaithfulness of the Jews, the rejection of Jesus of Nazareth as Christ, the Messiah, the rejection of the destiny of the people of God

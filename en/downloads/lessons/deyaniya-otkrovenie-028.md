@@ -67,7 +67,7 @@
 
 ## Conclusion:
 
-### (1) The importance of understanding the Divinity of Jesus Christ
+### (1) The Importance of Understanding the Divinity of Jesus Christ
 
 ### (2) The importance of understanding the problem of sin (spiritual problem)
 

@@ -52,7 +52,7 @@
 
 #### (c) God's gift of faith, hearing the Word of God, the Covenant, Christ
 
-### (5) 2 Thess. 2:15-17, - the importance of Christian life, the importance of fulfilling the purpose of God's people
+### (5) 2 Thess. 2:15-17, - the importance of the Christian life, the importance of fulfilling the destiny of God's people
 > Therefore, brethren, stand fast, and hold the traditions which ye have been taught, whether by word, or our epistle. Now our Lord Jesus Christ himself, and God, even our Father, which hath loved us, and hath given us everlasting consolation and good hope through grace, Comfort your hearts, and stablish you in every good word and work. (2 Thess. 2:15-17, KJV)
 
 #### (a) Tradition is the oral proclamation of the Word of God, which was later recorded in the books of Holy Scripture (the canon of the Bible)

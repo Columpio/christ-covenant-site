@@ -48,7 +48,7 @@
 
 #### (b) The death of Naomi's sons is the rejection of the Word of God, the Covenant, and Christ
 
-## 3) Ruth 1:6-22, - an inaccurate understanding of the Word of God, the Covenant, Chr.
+## 3) Ruth 1:6-22, - inaccurate understanding of the Word of God, the Covenant, Chr (purpose)
 
 ### (1) Idols of Naomi – husband, family
 

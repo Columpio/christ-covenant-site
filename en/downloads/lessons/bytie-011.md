@@ -113,7 +113,7 @@
 
 ## Conclusion:
 
-### (1) The importance of accepting the Word of God, the Covenant, Christ, and fulfilling destiny
+### (1) The importance of accepting the Word of God, the Covenant, Christ, and fulfilling Destiny
 
 ### (2) The importance of the invisible (the deceptiveness of the visible)
 

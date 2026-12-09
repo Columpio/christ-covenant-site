@@ -112,7 +112,7 @@
 ### (4) Matt. 21:37-39, - non-acceptance, murder of Christ
 > But last of all he sent unto them his son, saying, They will reverence my son. But when the husbandmen saw the son, they said among themselves, This is the heir; come, let us kill him, and let us seize on his inheritance. And they caught him, and cast him out of the vineyard, and slew him. (Matt. 21:37-39, KJV)
 
-### (5) Matt. 21:40-41, - understanding of God's judgment, non-fulfillment of destiny
+### (5) Matt. 21:40-41, - understanding of God's judgment, failure to fulfill destiny
 > When the lord therefore of the vineyard cometh, what will he do unto those husbandmen? They say unto him, He will miserably destroy those wicked men, and will let out his vineyard unto other husbandmen, which shall render him the fruits in their seasons. (Matt. 21:40-41, KJV)
 
 ### (6) Matt. 21:42, 44, - rejection of Christ, death

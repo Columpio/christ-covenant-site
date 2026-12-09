@@ -13,11 +13,11 @@
 
 #### (b) Adam's focus on the Word of God, the Covenant, Christ, serving God (The importance of understanding priorities - God, spouse, children)
 
-#### (c) The meaning of life and marriage (intended) – service, glorification of God (Knowledge and transmission of the Word of God, the Covenant, Christ, disciples, Worldwide Evangelization)
+#### (c) The meaning of life and marriage (purpose) – service, glorification of God (Knowledge and transmission of the Word of God, the Covenant, Christ, disciples, Worldwide Evangelization)
 
 #### (d) Children – the multiplication of God's children, eternal life with God, the eternal continuation of God's creation
 
-### (2) Gen. 3:1-7 (Rom. 5:12; 6:23,Eph. 2:2), - loss of value. human
+### (2) Gen. 3:1-7 (Rom. 5:12; 6:23,Eph. 2:2), - loss of human purpose
 > Now the serpent was more subtil than any beast of the field which the LORD God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of every tree of the garden? And the woman said unto the serpent, We may eat of the fruit of the trees of the garden: But of the fruit of the tree which is in the midst of the garden, God hath said, Ye shall not eat of it, neither shall ye touch it, lest ye die. And the serpent said unto the woman, Ye shall not surely die: For God doth know that in the day ye eat thereof, then your eyes shall be opened, and ye shall be as gods, knowing good and evil. And when the woman saw that the tree was good for food, and that it was pleasant to the eyes, and a tree to be desired to make one wise, she took of the fruit thereof, and did eat, and gave also unto her husband with her; and he did eat. And the eyes of them both were opened, and they knew that they were naked; and they sewed fig leaves together, and made themselves aprons. (Gen. 3:1-7, KJV)
 > Wherefore, as by one man sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned: (Rom. 5:12, KJV)
 > For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord. (Rom. 6:23, KJV)
@@ -27,7 +27,7 @@
 
 #### (b) Rejection of the Word of God, the Covenant, Christ (sin) – the collapse of life, marriage, family
 
-#### (c) Loss of purpose. – there is no knowledge and transmission of the Word of God, the Covenant, Christ (Loss of the true meaning and purpose of life – emptiness and suffering)
+#### (c) Loss of purpose – there is no knowledge and transmission of the Word of God, the Covenant, Christ (Loss of the true meaning and purpose of life – emptiness and suffering)
 
 #### (d) Spouse, children and Mammon – as the purpose and meaning of life (idols)
 

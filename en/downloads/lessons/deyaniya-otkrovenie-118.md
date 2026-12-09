@@ -84,7 +84,7 @@
 
 #### (d) God's punishment is illness, death (God's Omniscience and Justice)
 
-#### (e) The importance of preserving the purity of the Word of God, the Covenant, Christ, and destiny.
+#### (e) The importance of preserving the purity of God's Word, Covenant, Christ, and purpose
 
 #### (g) God's reward is the transmission of the Word of God, the Covenant, and Christ to the Gentiles, and a deep relationship with Christ. Rev. 22:16. (The importance of hearing and fulfilling the Word of God for the people of God)
 > I Jesus have sent mine angel to testify unto you these things in the churches. I am the root and the offspring of David, and the bright and morning star. (Rev. 22:16, KJV)

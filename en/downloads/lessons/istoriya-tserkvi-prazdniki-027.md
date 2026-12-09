@@ -50,7 +50,7 @@
 
 ### (5) Joshua, Judges, Ruth – the entry and conquest of Canaan, the beginning of Worldwide Evangelization (city scale)
 
-#### (a) The importance of understanding the purpose. – Canaan, the coming of Christ Sun. Ev, the proclamation of the Word of God, the salvation of predestined people. John 8:47
+#### (a) The importance of understanding destiny – Canaan, the coming of Christ in the Sun. Ev, the proclamation of the Word of God, the salvation of predestined people. John 8:47
 > He that is of God heareth God’s words: ye therefore hear them not, because ye are not of God. (John 8:47, KJV)
 
 #### (b) The importance of an accurate understanding and transmission of the Word of God, the Covenant, and Christ, and the special importance of the purity of teaching (the Book of Judges is the problem of the influence of idols and other teachings). Josh. 1:1-9,Gal. 1:8

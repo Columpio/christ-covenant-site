@@ -86,7 +86,7 @@
 > Wherefore let them that suffer according to the will of God commit the keeping of their souls to him in well doing, as unto a faithful Creator. (1 Pet. 4:19, KJV)
 > Who will have all men to be saved, and to come unto the knowledge of the truth. (1 Tim. 2:4, KJV)
 
-## 4) 1 Pet. 5, - knowledge and transmission of the Word of God, the Covenant, and Christ (intended)
+## 4) 1 Pet. 5, - knowledge and transmission of the Word of God, the Covenant, Christ (purpose)
 
 ### (1) 1 Pet. 5:1-4, - Understanding pastoral ministry
 > The elders which are among you I exhort, who am also an elder, and a witness of the sufferings of Christ, and also a partaker of the glory that shall be revealed: Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind; Neither as being lords over God’s heritage, but being ensamples to the flock. And when the chief Shepherd shall appear, ye shall receive a crown of glory that fadeth not away. (1 Pet. 5:1-4, KJV)

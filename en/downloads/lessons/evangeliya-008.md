@@ -89,4 +89,4 @@
 
 ### (1) The importance of accepting the Word of God, the Covenant, and Christ for man
 
-### (2) The importance of understanding the inevitable fulfillment of God's Word, God's sovereignty and control (Samaritans)
+### (2) The importance of understanding the inevitable fulfillment of God's Word, God's sovereignty and Control (Samaritans)

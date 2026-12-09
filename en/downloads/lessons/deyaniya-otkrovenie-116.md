@@ -22,7 +22,7 @@
 
 #### (b) The importance of accepting Christ's Sacrifice, the importance of sanctifying God's people (the importance of trusting in the forgiveness of all sins and salvation, the importance of trust in God's guidance and victory), the importance of God's faith and the right life for God's children (to cast off every burden and sin that besets us)
 
-#### (c) The importance of knowing and transmitting the Word of God, the Covenant, Christ, fulfilling the purpose, the right purpose and meaning of life
+#### (c) The importance of knowing and transmitting the Word of God, the Covenant, Christ, fulfilling destiny, the right purpose and meaning of life
 - ("to pass the field before us with patience")
 
 ### (2) Heb. 12:2, - the importance of understanding Christ
@@ -78,7 +78,7 @@
 
 #### (a) The importance of legal holiness is the preservation of the Word of God, the Covenant, Christ, the preservation of the faith of God and the salvation of man
 
-#### (b) The importance of actual holiness – the correct life and actions of the people of God, the possibility of fulfilling the predestined
+#### (b) The importance of actual holiness – the right life and actions of God's people, the possibility of fulfilling their destiny
 
 ### (3) Heb. 12:15-16, - the importance of preserving the Word of God, the Covenant, and Christ
 > Looking diligently lest any man fail of the grace of God; lest any root of bitterness springing up trouble you, and thereby many be defiled; Lest there be any fornicator, or profane person, as Esau, who for one morsel of meat sold his birthright. (Heb. 12:15-16, KJV)

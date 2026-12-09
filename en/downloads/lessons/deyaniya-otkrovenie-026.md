@@ -51,7 +51,7 @@
 #### (a) 2 Pet. 1:9-11, - the importance of fulfilling the destiny of God's people, the importance of faith, sanctification, and doing God's will, and the importance of understanding Satan's work
 > But he that lacketh these things is blind, and cannot see afar off, and hath forgotten that he was purged from his old sins. Wherefore the rather, brethren, give diligence to make your calling and election sure: for if ye do these things, ye shall never fall: For so an entrance shall be ministered unto you abundantly into the everlasting kingdom of our Lord and Saviour Jesus Christ. (2 Pet. 1:9-11, KJV)
 
-#### (b) 2 Pet. 1:12-13, - the importance of conveying the Word of God, the Covenant, Christ, the predestination
+#### (b) 2 Pet. 1:12-13, - the importance of conveying the Word of God, the Covenant, Christ, and destiny
 > Wherefore I will not be negligent to put you always in remembrance of these things, though ye know them, and be established in the present truth. Yea, I think it meet, as long as I am in this tabernacle, to stir you up by putting you in remembrance; (2 Pet. 1:12-13, KJV)
 
 #### (c) 2 Pet. 1:14, - understanding of the Covenant, of Christ (assurance of salvation)
@@ -102,7 +102,7 @@
 
 ## Conclusion:
 
-### (1) The importance of knowing and communicating the Word of God, the Covenant, and Christ (intended)
+### (1) The importance of knowing and communicating the Word of God, the Covenant, and Christ (purpose)
 
 ### (2) The importance of sanctification and spiritual growth of man
 

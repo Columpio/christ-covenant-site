@@ -52,9 +52,9 @@
 ### (2) 2 Chr. 1:7-13, - the importance of understanding the Word of God, the Covenant, and Christ
 > In that night did God appear unto Solomon, and said unto him, Ask what I shall give thee. And Solomon said unto God, Thou hast shewed great mercy unto David my father, and hast made me to reign in his stead. Now, O LORD God, let thy promise unto David my father be established: for thou hast made me king over a people like the dust of the earth in multitude. Give me now wisdom and knowledge, that I may go out and come in before this people: for who can judge this thy people, that is so great? And God said to Solomon, Because this was in thine heart, and thou hast not asked riches, wealth, or honour, nor the life of thine enemies, neither yet hast asked long life; but hast asked wisdom and knowledge for thyself, that thou mayest judge my people, over whom I have made thee king: Wisdom and knowledge is granted unto thee; and I will give thee riches, and wealth, and honour, such as none of the kings have had that have been before thee, neither shall there any after thee have the like. Then Solomon came from his journey to the high place that was at Gibeon to Jerusalem, from before the tabernacle of the congregation, and reigned over Israel. (2 Chr. 1:7-13, KJV)
 
-#### (a) The importance of proper prayer is the fulfillment of purpose
+#### (a) The importance of proper prayer is the fulfillment of destiny
 
-#### (b) Serving God, fulfilling His destiny. – all the answers. Matt. 6:33
+#### (b) Serving God, fulfilling destiny – all the answers. Matt. 6:33
 > But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you. (Matt. 6:33, KJV)
 
 ### (3) 2 Chr. 2-6, - understanding and fulfilling the Word of God, the Covenant, and Christ
@@ -77,7 +77,7 @@
 
 #### (b) Accepting the Word of God, the Covenant, and Christ is the solution to all human problems.
 
-### (5) 2 Chr. 7, - the importance of understanding and executing pre-tasks
+### (5) 2 Chr. 7, - the importance of understanding and fulfilling the purpose
 
 #### (a) The Consecration of the Temple – Sacrifice, Christ, World Evangelization 2 Chr. 7:5
 > And king Solomon offered a sacrifice of twenty and two thousand oxen, and an hundred and twenty thousand sheep: so the king and all the people dedicated the house of God. (2 Chr. 7:5, KJV)

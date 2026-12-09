@@ -115,7 +115,7 @@
 ### (1) Decalogue (God's Standard, awareness of sin)
 - N.Z. – hardened by Christ, necessary and important for man
 
-### (2) Social and legal law (preservation of the people, intended)
+### (2) Social and legal law (preservation of the people, purpose)
 - N.Z. – the social and legal law of the country has been abolished. Rom. 13
 
 ### (3) The Liturgical Law (understanding the Word of God, the Covenant, Christ)

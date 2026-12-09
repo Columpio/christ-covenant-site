@@ -81,7 +81,7 @@
 ### (4) 1 Tim. 6:9-10, - misunderstanding of the Word of God, the Covenant, Christ, idols, deviation from the faith of God, life visible (tribulation)
 > But they that will be rich fall into temptation and a snare, and into many foolish and hurtful lusts, which drown men in destruction and perdition. For the love of money is the root of all evil: which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows. (1 Tim. 6:9-10, KJV)
 
-### (5) 1 Tim. 6:11-12, - the importance of the Word of God. The Covenant, Christ, the importance of fulfilling a destiny, the importance of confession in front of many witnesses
+### (5) 1 Tim. 6:11-12, - the importance of the Word of God. The Covenant, Christ, the importance of fulfilling the destiny, the importance of confession in front of many witnesses
 > But thou, O man of God, flee these things; and follow after righteousness, godliness, faith, love, patience, meekness. Fight the good fight of faith, lay hold on eternal life, where unto thou art also called, and hast professed a good profession before many witnesses. (1 Tim. 6:11-12, KJV)
 
 ### (6) 1 Tim. 6:13-14, - the importance of keeping the Commandment of the Covenant until the Second Coming of Jesus Christ. (The Divinity of Christ and the Sufficiency of His Sacrifice)

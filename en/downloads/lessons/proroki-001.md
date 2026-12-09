@@ -154,7 +154,7 @@
 
 ## Conclusion:
 
-### (1) The importance of understanding the purpose of God's people – knowledge, transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization, the coming of Christ
+### (1) The importance of understanding the destiny of God's people – knowledge, transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization, the coming of Christ
 
 ### (2) Empire – opposition and rejection of the Word of God, the Covenant, and Christ (False hope, purpose and meaning of life – visible, power and mammon, the result – death). Eccl. 2,Rom. 6:23
 > For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord. (Rom. 6:23, KJV)

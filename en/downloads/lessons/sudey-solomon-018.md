@@ -57,7 +57,7 @@
 
 ### (2) Loyalty to Uriah the Hittite, fulfillment of destiny
 
-#### (a) Refusal to enter his house and his wife, the importance of fulfilling the destiny of God's people (dedication to Uriah)
+#### (a) The refusal to enter his home and his wife, the importance of fulfilling the destiny of God's people (dedication to Uriah)
 
 #### (b) The meanness of David – he personally handed the letter (death sentence) to Uriah the Hittite
 

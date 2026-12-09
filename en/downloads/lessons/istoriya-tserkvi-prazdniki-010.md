@@ -179,7 +179,7 @@
 
 ### (3) The importance of the same understanding of salvation. (We'll lie about the problems. Arminianism – the "mixed gospel")
 
-### (4) The importance of support and mutual understanding between each other in relation to the fulfillment of the task. (disputes about the secondary)
+### (4) The importance of support and mutual understanding between each other regarding the fulfillment of a mission (disputes about secondary matters)
 - R.S. Interesting statements and facts of Calvinism
 
 ### (1) The recognition of man's free will and right to choose before the Fall (man's synergy with God), and then the complete denial of man's free will and right to choose after the Restoration – there is no choice after the fall, the power of Satan (Jean Calvin. Instruction in the Christian faith. Book 1. Chapter 15.)

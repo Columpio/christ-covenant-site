@@ -135,7 +135,7 @@
 
 ## Conclusion:
 
-### (1) The importance of knowing and communicating the Word of God, the Covenant, and Christ (intended)
+### (1) The importance of knowing and communicating the Word of God, the Covenant, and Christ (purpose)
 
 ### (2) The importance of sanctification and spiritual growth of man
 

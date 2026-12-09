@@ -46,7 +46,7 @@
 
 ### (1) Divisions and focus on the person (the leaders) rather than on Jesus Christ, misunderstanding of purpose
 
-### (2) The importance of following Jesus Christ rather than following a human being, of understanding destiny. – knowledge and transmission of the Word of God, the Covenant, Christ, training and education of disciples, Worldwide Evangelization, the 2nd parish of Christ
+### (2) The importance of following Jesus Christ, and not for man, of understanding the purpose – the knowledge and transmission of the Word of God, the Covenant, Christ, the preparation and education of disciples, Worldwide Evangelization, the 2nd coming of Christ
 
 ## 3) 1 Cor. 5, - the sinful essence of man (incest)
 
@@ -56,7 +56,7 @@
 
 ### (3) God's love and mercy – human education
 
-## 4) 1 Cor. 6, - inaccurate understanding of the Word of God, the Covenant, Christ (intended)
+## 4) 1 Cor. 6, - inaccurate understanding of the Word of God, the Covenant, Christ (purpose)
 
 #### (a) The cause of conflicts in the Church is idolatry
 
@@ -68,7 +68,7 @@
 
 ### (1) The importance of family and marriage is God's institution, man's preservation
 
-### (2) Acceptance of the Word of God, the Covenant, Christ, destiny. – the right marriage
+### (2) Accepting the Word of God, the Covenant, Christ, and destiny is the right marriage.
 
 ### (3) Understanding the legal and illegal dissolution of marriage
 

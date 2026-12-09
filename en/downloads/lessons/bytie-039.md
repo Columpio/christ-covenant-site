@@ -72,7 +72,7 @@
 
 ### (1) Philistines, King Abimelech, Phicol (descendants), acceptance of the Word of God, the Covenant, Christ (God's love and mercy)
 
-### (2) Wells are sources of living water (the Word of God, the Covenant, Christ), life for people, and the importance of fulfilling a purpose. (Knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization)
+### (2) Wells are sources of living water (the Word of God, the Covenant, Christ), life for people, and the importance of fulfilling one's destiny. (Knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization)
 
 #### (a) Abraham, the child of God – the appearance of living water
 

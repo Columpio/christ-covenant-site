@@ -36,7 +36,7 @@
 #### (a) Gen. 34:5-7, - lawlessness of the pagans, violence against Dina, holding her hostage, violation of all laws
 > And Jacob heard that he had defiled Dinah his daughter: now his sons were with his cattle in the field: and Jacob held his peace until they were come. And Hamor the father of Shechem went out unto Jacob to commune with him. And the sons of Jacob came out of the field when they heard it: and the men were grieved, and they were very wroth, because he had wrought folly in Israel in lying with Jacob’s daughter; which thing ought not to be done. (Gen. 34:5-7, KJV)
 
-#### (b) Gen. 34:8-12, - Immor's suggestion, mixing of God's people with pagans, violation of God's Word (descendants, intended)
+#### (b) Gen. 34:8-12, - Immor's suggestion, mixing of God's people with pagans, violation of God's Word (descendants, purpose)
 > And Hamor communed with them, saying, The soul of my son Shechem longeth for your daughter: I pray you give her him to wife. And make ye marriages with us, and give your daughters unto us, and take our daughters unto you. And ye shall dwell with us: and the land shall be before you; dwell and trade ye therein, and get you possessions therein. And Shechem said unto her father and unto her brethren, Let me find grace in your eyes, and what ye shall say unto me I will give. Ask me never so much dowry and gift, and I will give according as ye shall say unto me: but give me the damsel to wife. (Gen. 34:8-12, KJV)
 
 #### (c) Gen. 34:13-17, - God's love and mercy, the offer of circumcision (visible evidence of a Covenant with God), the possibility of salvation and entry into the people of God for every person

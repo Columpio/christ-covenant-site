@@ -159,7 +159,7 @@
 > For in many things we offend all. If any man offend not in word, the same is a perfect man, and able also to bridle the whole body. (Jas. 3:2, KJV)
 > For whosoever shall keep the whole law, and yet offend in one point, he is guilty of all. (Jas. 2:10, KJV)
 
-#### (b) The importance of knowing and transmitting the Word of God, the Covenant, and Christ (intended) – God's method for changing and living the right life of God's people (Changing the worldview, ideology, and value system) John 8:31-32,1 Tim. 4:16
+#### (b) The importance of knowing and transmitting the Word of God, the Covenant, and Christ (purpose) – God's method for changing and living the right life of God's people (Changing the worldview, ideology, and value system) John 8:31-32,1 Tim. 4:16
 > Then said Jesus to those Jews which believed on him, If ye continue in my word, then are ye my disciples indeed; And ye shall know the truth, and the truth shall make you free. (John 8:31-32, KJV)
 > Take heed unto thyself, and unto the doctrine; continue in them: for in doing this thou shalt both save thyself, and them that hear thee. (1 Tim. 4:16, KJV)
 

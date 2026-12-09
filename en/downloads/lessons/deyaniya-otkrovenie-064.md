@@ -53,11 +53,11 @@
 > Neither let us commit fornication, as some of them committed, and fell in one day three and twenty thousand. (1 Cor. 10:8, KJV)
 > And Israel abode in Shittim, and the people began to commit whoredom with the daughters of Moab. And they called the people unto the sacrifices of their gods: and the people did eat, and bowed down to their gods. And Israel joined himself unto Baal-peor: and the anger of the LORD was kindled against Israel. And the LORD said unto Moses, Take all the heads of the people, and hang them up before the LORD against the sun, that the fierce anger of the LORD may be turned away from Israel. And Moses said unto the judges of Israel, Slay ye every one his men that were joined unto Baal-peor. And, behold, one of the children of Israel came and brought unto his brethren a Midianitish woman in the sight of Moses, and in the sight of all the congregation of the children of Israel, who were weeping before the door of the tabernacle of the congregation. And when Phinehas, the son of Eleazar, the son of Aaron the priest, saw it, he rose up from among the congregation, and took a javelin in his hand; And he went after the man of Israel into the tent, and thrust both of them through, the man of Israel, and the woman through her belly. So the plague was stayed from the children of Israel. And those that died in the plague were twenty and four thousand. (Num. 25:1-9, KJV)
 
-### (3) 1 Cor. 10:9 (Num. 21:5-6), - disclaimer, visible
+### (3) 1 Cor. 10:9 (Num. 21:5-6), - abandonment of purpose, visible
 > Neither let us tempt Christ, as some of them also tempted, and were destroyed of serpents. (1 Cor. 10:9, KJV)
 > And the people spake against God, and against Moses, Wherefore have ye brought us up out of Egypt to die in the wilderness? for there is no bread, neither is there any water; and our soul loatheth this light bread. And the LORD sent fiery serpents among the people, and they bit the people; and much people of Israel died. (Num. 21:5-6, KJV)
 
-### (4) 1 Cor. 10:10 (Num. 14:36), - abandonment of purpose, spies
+### (4) 1 Cor. 10:10 (Num. 14:36), - renunciation of destiny, spies
 > Neither murmur ye, as some of them also murmured, and were destroyed of the destroyer. (1 Cor. 10:10, KJV)
 > And the men, which Moses sent to search the land, who returned, and made all the congregation to murmur against him, by bringing up a slander upon the land, (Num. 14:36, KJV)
 

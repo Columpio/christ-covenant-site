@@ -104,7 +104,7 @@
 
 #### (d) Giving thanks to God the Father in the name of Jesus Christ – the importance of giving thanks to God, the fulfillment of destiny
 
-#### (e) To obey one another in the fear of God is the importance of fulfilling the purpose, understanding the order of the Church
+#### (e) To obey each other in the fear of God – the importance of fulfilling the purpose, understanding the order of the Church
 
 ## 3) Eph. 5:22-33, - the importance of accepting the Word of God, the Covenant, and Christ
 > Wives, submit yourselves unto your own husbands, as unto the Lord. For the husband is the head of the wife, even as Christ is the head of the church: and he is the saviour of the body. Therefore as the church is subject unto Christ, so let the wives be to their own husbands in every thing. Husbands, love your wives, even as Christ also loved the church, and gave himself for it; That he might sanctify and cleanse it with the washing of water by the word, That he might present it to himself a glorious church, not having spot, or wrinkle, or any such thing; but that it should be holy and without blemish. So ought men to love their wives as their own bodies. He that loveth his wife loveth himself. For no man ever yet hated his own flesh; but nourisheth and cherisheth it, even as the Lord the church: For we are members of his body, of his flesh, and of his bones. For this cause shall a man leave his father and mother, and shall be joined unto his wife, and they two shall be one flesh. This is a great mystery: but I speak concerning Christ and the church. Nevertheless let every one of you in particular so love his wife even as himself; and the wife see that she reverence her husband. (Eph. 5:22-33, KJV)
@@ -114,7 +114,7 @@
 
 #### (a) Wives' obedience – a believing husband, a correct understanding of the Word of God, the Covenant, Christ, fulfillment of purpose, compliance with the requirements of the husband with the Word of God (legitimate requirements)
 
-#### (b) The husband's rejection of the Word of God, the Covenant, Christ, and the fulfillment of destiny. – the importance of affirming the Word of God, the Covenant, Christ, the correct position of the wife, rejecting the illegal demands of her husband
+#### (b) The husband's rejection of the Word of God, the Covenant, Christ, the fulfillment of destiny – the importance of affirming the Word of God, the Covenant, Christ, the correct position of the wife, rejecting the illegal demands of her husband
 
 #### (c) The stubbornness of her husband, the rejection of the Word of God. Of the Covenant, of Christ – the legal right of divorce, the importance of fulfilling one's destiny
 
@@ -145,7 +145,7 @@
 
 ### (1) The importance of accepting the Word of God, the Covenant, and Christ for man
 
-### (2) The importance of the right life of God's people, purpose. – knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization
+### (2) The importance of the right life of God's people, the purpose of which is to know and transmit the Word of God, the Covenant, Christ, the disciples, and Worldwide Evangelization
 
 ### (3) The importance of God's order in the families of God's people
 

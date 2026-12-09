@@ -27,7 +27,7 @@
 
 #### (a) The importance of Emmanuel is the solution of all problems and the complete restoration of man (God's plan)
 
-#### (b) The importance of knowing and communicating the Word of God, the Covenant, Christ, and destiny. (The divinity of Christ and the All–sufficiency of His Sacrifice) – understanding the purpose and meaning of human life in time (Where is the choice regarding eternity? And with Whom?)
+#### (b) The importance of knowing and transmitting the Word of God, the Covenant, Christ, and destiny (the Divinity of Christ and the All–sufficiency of His Sacrifice) - understanding the purpose and meaning of human life in time (the choice regarding eternity – Where? And with Whom?)
 
 ## 2) Understanding religion
 

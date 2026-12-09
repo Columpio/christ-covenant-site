@@ -109,7 +109,7 @@
 ### (5) Luke 19:16-19, - fulfillment of destiny, fruits, God's reward
 > Then came the first, saying, Lord, thy pound hath gained ten pounds. And he said unto him, Well, thou good servant: because thou hast been faithful in a very little, have thou authority over ten cities. And the second came, saying, Lord, thy pound hath gained five pounds. And he said likewise to him, Be thou also over five cities. (Luke 19:16-19, KJV)
 
-### (6) The importance of knowing and transmitting the Word of God, the Covenant, and Christ, the importance of fulfilling a purpose, and understanding human options
+### (6) The importance of knowing and transmitting the Word of God, the Covenant, and Christ, the importance of fulfilling one's destiny, and understanding human options
 
 #### (a) Luke 19:20-26, - there is no fulfillment of destiny, there is no fruit, the condemnation of God, but saved as if from fire (Lot, Saul) 1 Cor. 3:10-15
 > And another came, saying, Lord, behold, here is thy pound, which I have kept laid up in a napkin: For I feared thee, because thou art an austere man: thou takest up that thou layedst not down, and reapest that thou didst not sow. And he saith unto him, Out of thine own mouth will I judge thee, thou wicked servant. Thou knewest that I was an austere man, taking up that I laid not down, and reaping that I did not sow: Wherefore then gavest not thou my money into the bank, that at my coming I might have required mine own with usury? And he said unto them that stood by, Take from him the pound, and give it to him that hath ten pounds. (And they said unto him, Lord, he hath ten pounds.) For I say unto you, That unto every one which hath shall be given; and from him that hath not, even that he hath shall be taken away from him. (Luke 19:20-26, KJV)
@@ -128,6 +128,6 @@
 
 ### (1) Parables – understanding the Word of God, the Covenant, Christ, God's Sovereignty
 
-### (2) The importance of understanding the meaning of life and eternity (intended)
+### (2) The importance of understanding the meaning of life and eternity (purpose)
 
 ### (3) The importance of properly understanding and fulfilling the Word of God

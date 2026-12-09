@@ -35,7 +35,7 @@
 #### (c) 1 Sam. 15:20-21, is a sworn sacrifice, a violation of the Word of God
 > And Saul said unto Samuel, Yea, I have obeyed the voice of the LORD, and have gone the way which the LORD sent me, and have brought Agag the king of Amalek, and have utterly destroyed the Amalekites. But the people took of the spoil, sheep and oxen, the chief of the things which should have been utterly destroyed, to sacrifice unto the LORD thy God in Gilgal. (1 Sam. 15:20-21, KJV)
 
-#### (d) 1 Sam. 15:22-23, - disobedience to the Word of God is resisting God (Serving a king, not a priest is an understanding of destiny.)
+#### (d) 1 Sam. 15:22-23, - disobedience to the Word of God is resisting God (Serving a king, not a priest – understanding the purpose)
 > And Samuel said, Hath the LORD as great delight in burnt offerings and sacrifices, as in obeying the voice of the LORD? Behold, to obey is better than sacrifice, and to hearken than the fat of rams. For rebellion is as the sin of witchcraft, and stubbornness is as iniquity and idolatry. Because thou hast rejected the word of the LORD, he hath also rejected thee from being king. (1 Sam. 15:22-23, KJV)
 
 ### (3) 1 Sam. 15:24-31, is the sinful essence of man

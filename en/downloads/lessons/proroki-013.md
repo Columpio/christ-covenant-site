@@ -70,7 +70,7 @@
 ## 4) Dan. 6, - transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization 1 Tim. 2:4
 > Who will have all men to be saved, and to come unto the knowledge of the truth. (1 Tim. 2:4, KJV)
 
-### (1) Dan. 6:1-3, - God's sovereignty and control, the importance of proclaiming the Word of God, the Covenant, and Christ in the Persian kingdom. (Daniel, Ezekiel are God's prophets, the fulfillment of destiny.)
+### (1) Dan. 6:1-3, - God's sovereignty and control, the importance of proclaiming the Word of God, the Covenant, and Christ in the Persian kingdom. (Daniel, Ezekiel – God's prophets, fulfillment of destiny)
 > It pleased Darius to set over the kingdom an hundred and twenty princes, which should be over the whole kingdom; And over these three presidents; of whom Daniel was first: that the princes might give accounts unto them, and the king should have no damage. Then this Daniel was preferred above the presidents and princes, because an excellent spirit was in him; and the king thought to set him over the whole realm. (Dan. 6:1-3, KJV)
 
 ### (2) Dan. 6:4-17, - the action of Satan, to stop the transmission of the Word of God, the Covenant, Christ

@@ -51,13 +51,13 @@
 
 #### (d) Healing the sick – the spiritual and physical meaning, the action of God
 
-## 3) Matt. 28:16-20, - the importance of understanding and executing the intended
+## 3) Matt. 28:16-20, - the importance of understanding and fulfilling the purpose
 > Then the eleven disciples went away into Galilee, into a mountain where Jesus had appointed them. And when they saw him, they worshipped him: but some doubted. And Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth. Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen. (Matt. 28:16-20, KJV)
 
 ### (1) Matt. 28:16-17, - unbelief, rejection of the Word of God, the Covenant, Christ
 > Then the eleven disciples went away into Galilee, into a mountain where Jesus had appointed them. And when they saw him, they worshipped him: but some doubted. (Matt. 28:16-17, KJV)
 
-### (2) Matt. 28:18-20, - the importance of doing God's will (intended)
+### (2) Matt. 28:18-20, - the importance of fulfilling God's will (purpose)
 > And Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth. Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen. (Matt. 28:18-20, KJV)
 
 #### (a) Go ahead – the importance of Worldwide Evangelization

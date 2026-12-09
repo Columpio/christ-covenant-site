@@ -152,7 +152,7 @@
 
 #### (a) Miracles and signs cannot be the basis of God's faith and human salvation, the importance of understanding God's actions
 
-#### (b) The importance of the affirmation of the Word of God, the Covenant, Christ, the action of the Holy Spirit, the essence and meaning of the ministry of the people of God. Acts 19:4
+#### (b) The importance of affirming the Word of God, the Covenant, Christ, the action of the Holy Spirit, the essence and meaning of the ministry of the people of God. Acts 19:4
 > Then said Paul, John verily baptized with the baptism of repentance, saying unto the people, that they should believe on him which should come after him, that is, on Christ Jesus. (Acts 19:4, KJV)
 
 ## Conclusion:

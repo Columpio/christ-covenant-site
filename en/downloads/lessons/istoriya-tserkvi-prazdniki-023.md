@@ -17,7 +17,7 @@
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)
 > Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them. (Gen. 3:21, KJV)
 
-### (3) The importance of preparing God's people to fulfill their destiny. (Systematic and continuous study of the Word of God, the Covenant, and Christ) John 5:39,1 Tim. 4:16,2 Tim. 2:2, - Hos. 4:6; 6:6
+### (3) The importance of preparing God's people for the fulfillment of their destiny (Systematic and constant study of the Word of God, the Covenant, and Christ) John 5:39,1 Tim. 4:16,2 Tim. 2:2, - Hos. 4:6; 6:6
 > Search the scriptures; for in them ye think ye have eternal life: and they are they which testify of me. (John 5:39, KJV)
 > Take heed unto thyself, and unto the doctrine; continue in them: for in doing this thou shalt both save thyself, and them that hear thee. (1 Tim. 4:16, KJV)
 > And the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also. (2 Tim. 2:2, KJV)
@@ -67,7 +67,7 @@
 
 ### (2) The solution is reasoning over the Word of God, understanding the Sacrifice of Christ
 
-## 7) Lev. 16, - the importance of understanding the Word of God, the Covenant, Christ (the day of purification.)
+## 7) Lev. 16, - the importance of understanding the Word of God, the Covenant, and Christ (the day of purification.)
 
 ### (1) The High Priest, the prototype of Christ, is the only Mediator and Intercessor of God's people who is constantly in the presence of God.
 

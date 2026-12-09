@@ -79,7 +79,7 @@
 
 #### (a) Non–believers - spiritual, the possibility of accepting the Word of God
 
-#### (b) Believers – support of God's children, fulfillment of predestined
+#### (b) Believers – support of God's children, fulfillment of destiny
 
 ### (4) Heb. 13:17, - the importance of God's order in the Church of God, the importance of understanding the responsibilities of ministers, the importance of fulfilling the destiny of God's people
 > Obey them that have the rule over you, and submit yourselves: for they watch for your souls, as they that must give account, that they may do it with joy, and not with grief: for that is unprofitable for you. (Heb. 13:17, KJV)

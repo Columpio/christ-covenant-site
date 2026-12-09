@@ -23,7 +23,7 @@
 
 ## 2) Types of financial service of the people of God
 
-### (1) Tithing – participation in God's work, glorification and thanksgiving of God, confirmation of participation in God's Covenant, fulfillment of predestined
+### (1) Tithing – participation in God's work, glorification and thanksgiving of God, confirmation of participation in God's Covenant, fulfillment of destiny
 
 ### (2) Donation and Vows – participation in God's cause, man's decision
 
@@ -40,7 +40,7 @@
 #### (b) Gen. 28:22, - James, the action of the Holy Spirit
 > And this stone, which I have set for a pillar, shall be God’s house: and of all that thou shalt give me I will surely give the tenth unto thee. (Gen. 28:22, KJV)
 
-#### (c) The purpose of tithing is to glorify and thank God, to affirm participation in God's Covenant, and to fulfill the purpose of tithing.
+#### (c) The purpose of tithing is to glorify and thank God, to affirm participation in God's Covenant, and to fulfill His purpose.
 
 ### (2) Donations and vows before V.Z
 - The purpose of donations and vows before the Second World War is to participate in the cause of God (purpose), glorify and thank God, the importance of knowing and transmitting the Word of God, the Covenant, Christ, and Worldwide Evangelization
@@ -65,7 +65,7 @@
 #### (a) Num. 18:19-28 (21), - the first tithe (maaser rishon)
 > All the heave offerings of the holy things, which the children of Israel offer unto the LORD, have I given thee, and thy sons and thy daughters with thee, by a statute for ever: it is a covenant of salt for ever before the LORD unto thee and to thy seed with thee. And the LORD spake unto Aaron, Thou shalt have no inheritance in their land, neither shalt thou have any part among them: I am thy part and thine inheritance among the children of Israel. And, behold, I have given the children of Levi all the tenth in Israel for an inheritance, for their service which they serve, even the service of the tabernacle of the congregation. Neither must the children of Israel henceforth come nigh the tabernacle of the congregation, lest they bear sin, and die. But the Levites shall do the service of the tabernacle of the congregation, and they shall bear their iniquity: it shall be a statute for ever throughout your generations, that among the children of Israel they have no inheritance. But the tithes of the children of Israel, which they offer as an heave offering unto the LORD, I have given to the Levites to inherit: therefore I have said unto them, Among the children of Israel they shall have no inheritance. And the LORD spake unto Moses, saying, Thus speak unto the Levites, and say unto them, When ye take of the children of Israel the tithes which I have given you from them for your inheritance, then ye shall offer up an heave offering of it for the LORD, even a tenth part of the tithe. And this your heave offering shall be reckoned unto you, as though it were the corn of the threshingfloor, and as the fulness of the winepress. Thus ye also shall offer an heave offering unto the LORD of all your tithes, which ye receive of the children of Israel; and ye shall give thereof the LORD’s heave offering to Aaron the priest. (Num. 18:19-28, KJV)
 
-- The purpose of the first tithe is the maintenance of Levites and priests, the knowledge and transmission of the Word of God, the Covenant, and Christ, Worldwide Evangelization (Participation in the cause of God, the importance of fulfilling one's destiny, glorifying and thanking God, and affirming participation in God's Covenant)
+- The purpose of the first tithe is the maintenance of Levites and priests, the knowledge and transmission of the Word of God, the Covenant, and Christ, Worldwide Evangelization (Participation in God's work, the importance of fulfilling one's destiny, glorifying and thanking God, and affirming participation in God's Covenant)
 - Josh. 13-21
 - The place of offering is the Tabernacle, the Temple. Deut. 12:5-7. (The Statute of Salt, the Eternal Covenant – the importance of understanding the importance of knowing and transmitting the Word of God, the Covenant, Christ, the self-sufficiency of God's people)
 

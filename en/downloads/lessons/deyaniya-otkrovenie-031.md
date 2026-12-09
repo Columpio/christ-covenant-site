@@ -133,7 +133,7 @@
 
 ### (1) The importance of a deep understanding of the Word of God, the Covenant, and Christ
 
-### (2) The importance of the test of spirits, the confession of man
+### (2) The importance of testing spirits, the confession of man
 
 ### (3) The importance of understanding God's Love
 

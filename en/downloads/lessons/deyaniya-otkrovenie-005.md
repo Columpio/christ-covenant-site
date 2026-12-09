@@ -65,7 +65,7 @@
 
 #### (a) Saul, persecution is God's plan and control for Worldwide Evangelization
 
-#### (b) The Jerusalem Church is an inaccurate understanding of the purpose. (Worldwide Evangelization)
+#### (b) Jerusalem Church – an inaccurate understanding of destiny (World Evangelization)
 
 ### (2) Transmission of the Word of God, the Covenant, and Christ in Samaria (Philip, Peter, and James)
 
