@@ -32,7 +32,7 @@
 > Wherefore also it is contained in the scripture, Behold, I lay in Sion a chief corner stone, elect, precious: and he that believeth on him shall not be confounded. Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner, And a stone of stumbling, and a rock of offence, even to them which stumble at the word, being disobedient: whereunto also they were appointed. (1 Pet. 2:6-8, KJV)
 > I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live: (Deut. 30:19, KJV)
 
-## 2) 1 Pet. 2:9-10, - the importance of conveying the Word of God, the Covenant. Of Christ
+## 2) 1 Pet. 2:9-10, - the importance of conveying the Word of God, the Covenant, and Christ
 > But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light: Which in time past were not a people, but are now the people of God: which had not obtained mercy, but now have obtained mercy. (1 Pet. 2:9-10, KJV)
 
 ### (1) 1 Pet. 2:9 (John 1:12), - the "spiritual status" of God's people

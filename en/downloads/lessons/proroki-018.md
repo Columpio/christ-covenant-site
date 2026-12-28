@@ -49,7 +49,7 @@
 
 #### (d) Nehemiah– ruler of Judea (satrapy of Persia)
 
-#### (e) The act of Satan is to resist the Word of God, the Covenant, and Christ Dan. 9:25. (Sanavallat, Tobiah, Geshem – yazych. nations, rejection of the Word of God)
+#### (e) The act of Satan is to resist the Word of God, the Covenant, and Christ Dan. 9:25. (Sanavallat, Tobiah, Geshem – pagan peoples, rejection of the Word of God)
 > Know therefore and understand, that from the going forth of the commandment to restore and to build Jerusalem unto the Messiah the Prince shall be seven weeks, and threescore and two weeks: the street shall be built again, and the wall, even in troublous times. (Dan. 9:25, KJV)
 
 ### (3) Neh. 3, - God's sovereignty and control, the fulfillment of God's Word

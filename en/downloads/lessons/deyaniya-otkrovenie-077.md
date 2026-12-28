@@ -1,5 +1,5 @@
 # 2 Cor. 11–13
-## 5.1) 2 Cor. 11, - the importance of conveying the Word of God. Of the Covenant, of Christ
+## 5.1) 2 Cor. 11, - the importance of conveying the Word of God, the Covenant, and Christ
 
 ### (1) 2 Cor. 11:1-2, - importance of fulfilling destiny, knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization Gen. 1:27; 2:7, 9, 16-17, - Gen. 3:1-7 (Rom. 5:12; 6:23,Eph. 2:2), -Gen. 3:15, 21,Matt. 16:16,John 19:30, - Rom. 10:9
 > Would to God ye could bear with me a little in my folly: and indeed bear with me. For I am jealous over you with godly jealousy: for I have espoused you to one husband, that I may present you as a chaste virgin to Christ. (2 Cor. 11:1-2, KJV)
@@ -89,7 +89,7 @@
 ### (7) 2 Cor. 13:14, - the importance of understanding the Trinity of the Holy, True God (three eternal differences in the one being of God)
 > The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Ghost, be with you all. Amen. (2 Cor. 13:14, KJV)
 
-### (8) 2 Cor. 13:14, - the importance of properly understanding the grace, love, and fellowship of God. (Emmanuel, knowledge and transmission of the Word of God, the Covenant, the Disciples, Worldwide Evangelization)
+### (8) 2 Cor. 13:14, - the importance of properly understanding the grace, love, and fellowship of God. (Emmanuel, knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization)
 > The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Ghost, be with you all. Amen. (2 Cor. 13:14, KJV)
 
 ## Conclusion:

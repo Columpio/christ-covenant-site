@@ -40,7 +40,7 @@
 ### (3) Matt. 8:10, - the faith of God (correct understanding and fulfillment of the Word of God)
 > When Jesus heard it, he marvelled, and said to them that followed, Verily I say unto you, I have not found so great faith, no, not in Israel. (Matt. 8:10, KJV)
 
-### (4) Matt. 8:11-12, - the condition of salvation (faith of God, acceptance of Christ, paganism)
+### (4) Matt. 8:11-12, - the condition of salvation (faith of God, acceptance of Christ, pagans)
 > And I say unto you, That many shall come from the east and west, and shall sit down with Abraham, and Isaac, and Jacob, in the kingdom of heaven. But the children of the kingdom shall be cast out into outer darkness: there shall be weeping and gnashing of teeth. (Matt. 8:11-12, KJV)
 
 ### (5) Matt. 8:13-17, - God's power to heal and set man free
@@ -85,7 +85,7 @@
 > And they came over unto the other side of the sea, into the country of the Gadarenes. And when he was come out of the ship, immediately there met him out of the tombs a man with an unclean spirit, Who had his dwelling among the tombs; and no man could bind him, no, not with chains: Because that he had been often bound with fetters and chains, and the chains had been plucked asunder by him, and the fetters broken in pieces: neither could any man tame him. And always, night and day, he was in the mountains, and in the tombs, crying, and cutting himself with stones. But when he saw Jesus afar off, he ran and worshipped him, And cried with a loud voice, and said, What have I to do with thee, Jesus, thou Son of the most high God? I adjure thee by God, that thou torment me not. For he said unto him, Come out of the man, thou unclean spirit. And he asked him, What is thy name? And he answered, saying, My name is Legion: for we are many. (Mark 5:1-9, KJV)
 > And they arrived at the country of the Gadarenes, which is over against Galilee. And when he went forth to land, there met him out of the city a certain man, which had devils long time, and ware no clothes, neither abode in any house, but in the tombs. When he saw Jesus, he cried out, and fell down before him, and with a loud voice said, What have I to do with thee, Jesus, thou Son of God most high? I beseech thee, torment me not. (For he had commanded the unclean spirit to come out of the man. For oftentimes it had caught him: and he was kept bound with chains and in fetters; and he brake the bands, and was driven of the devil into the wilderness.) And Jesus asked him, saying, What is thy name? And he said, Legion: because many devils were entered into him. And they besought him that he would not command them to go out into the deep. And there was there an herd of many swine feeding on the mountain: and they besought him that he would suffer them to enter into them. And he suffered them. Then went the devils out of the man, and entered into the swine: and the herd ran violently down a steep place into the lake, and were choked. (Luke 8:26-33, KJV)
 
-### (2) Matt. 8:30-31, - an understanding of the action and authority of Christ (lk. of Satan)
+### (2) Matt. 8:30-31, - understanding the action and authority of Christ (the crushing of Satan)
 > And there was a good way off from them an herd of many swine feeding. So the devils besought him, saying, If thou cast us out, suffer us to go away into the herd of swine. (Matt. 8:30-31, KJV)
 
 ### (3) Matt. 8:32; 7:6 (7:6,Rom. 8:2), - understanding the legitimate basis of the Word of God (A herd of pigs is a prototype of unbelievers, complete destruction)

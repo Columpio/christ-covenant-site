@@ -138,7 +138,7 @@
 
 ## 4) The importance of understanding the work of Satan – proclaiming another word, "great preacher"
 
-### (1) Opposition and distortion of the Word of God, the Covenant, Christ – ideology
+### (1) Resisting and distorting the Word of God, the Covenant, and Christ – ideology
 
 #### (a) Mammon, power is visible. Matt. 16:26,Phil. 2:21
 > For what is a man profited, if he shall gain the whole world, and lose his own soul? or what shall a man give in exchange for his soul? (Matt. 16:26, KJV)
@@ -175,7 +175,7 @@
 
 ## 5) The importance of understanding the possibilities of Satan and demons
 
-### (1) C. And the demons can:
+### (1) Satan and demons can:
 
 #### (a) To know the fate and future of man, communion with God Job 1:6-12
 > Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them. And the LORD said unto Satan, Whence comest thou? Then Satan answered the LORD, and said, From going to and fro in the earth, and from walking up and down in it. And the LORD said unto Satan, Hast thou considered my servant Job, that there is none like him in the earth, a perfect and an upright man, one that feareth God, and escheweth evil? Then Satan answered the LORD, and said, Doth Job fear God for nought? Hast not thou made an hedge about him, and about his house, and about all that he hath on every side? thou hast blessed the work of his hands, and his substance is increased in the land. But put forth thine hand now, and touch all that he hath, and he will curse thee to thy face. And the LORD said unto Satan, Behold, all that he hath is in thy power; only upon himself put not forth thine hand. So Satan went forth from the presence of the LORD. (Job 1:6-12, KJV)
@@ -204,7 +204,7 @@
 #### (i) The ability to forge all the gifts of the Holy Spirit – the gifts of power and the gifts of service. 2 Cor. 11:13-15
 > For such are false apostles, deceitful workers, transforming themselves into the apostles of Christ. And no marvel; for Satan himself is transformed into an angel of light. Therefore it is no great thing if his ministers also be transformed as the ministers of righteousness; whose end shall be according to their works. (2 Cor. 11:13-15, KJV)
 
-### (2) S. And the demons cannot:
+### (2) Satan and the demons cannot:
 
 #### (a) They cannot do anything without the consent and permission of God – to give disease, kill a person, arrange wars or disasters, and the like, God's Dominion over everything Job 1:6-22; 2:1-10, - 2 Pet. 3:8 (a different flow of time and the speed of communication in the spiritual world – serve God with a minus sign and fulfill the will of God)
 > Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them. And the LORD said unto Satan, Whence comest thou? Then Satan answered the LORD, and said, From going to and fro in the earth, and from walking up and down in it. And the LORD said unto Satan, Hast thou considered my servant Job, that there is none like him in the earth, a perfect and an upright man, one that feareth God, and escheweth evil? Then Satan answered the LORD, and said, Doth Job fear God for nought? Hast not thou made an hedge about him, and about his house, and about all that he hath on every side? thou hast blessed the work of his hands, and his substance is increased in the land. But put forth thine hand now, and touch all that he hath, and he will curse thee to thy face. And the LORD said unto Satan, Behold, all that he hath is in thy power; only upon himself put not forth thine hand. So Satan went forth from the presence of the LORD. And there was a day when his sons and his daughters were eating and drinking wine in their eldest brother’s house: And there came a messenger unto Job, and said, The oxen were plowing, and the asses feeding beside them: And the Sabeans fell upon them, and took them away; yea, they have slain the servants with the edge of the sword; and I only am escaped alone to tell thee. While he was yet speaking, there came also another, and said, The fire of God is fallen from heaven, and hath burned up the sheep, and the servants, and consumed them; and I only am escaped alone to tell thee. While he was yet speaking, there came also another, and said, The Chaldeans made out three bands, and fell upon the camels, and have carried them away, yea, and slain the servants with the edge of the sword; and I only am escaped alone to tell thee. While he was yet speaking, there came also another, and said, Thy sons and thy daughters were eating and drinking wine in their eldest brother’s house: And, behold, there came a great wind from the wilderness, and smote the four corners of the house, and it fell upon the young men, and they are dead; and I only am escaped alone to tell thee. Then Job arose, and rent his mantle, and shaved his head, and fell down upon the ground, and worshipped, And said, Naked came I out of my mother’s womb, and naked shall I return thither: the LORD gave, and the LORD hath taken away; blessed be the name of the LORD. In all this Job sinned not, nor charged God foolishly. (Job 1:6-22, KJV)

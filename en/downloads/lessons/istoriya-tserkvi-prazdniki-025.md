@@ -15,14 +15,14 @@
 
 ### (2) Acceptance of the Word of God, the Covenant, and Christ (understanding Christ, the Good News)
 
-#### (a) The generation of the Covenant, of Christ, the children of God – the knowledge of the Word of God, of the Covenant, of Christ1 Pet. 1:11. (Adam – Seth –Noah– Abraham – Isaac–Jacob – the 12 tribes of Israel)
+#### (a) The family of the Covenant, of Christ, the children of God – the knowledge of the Word of God, of the Covenant, of Christ1 Pet. 1:11. (Adam – Seth –Noah – Abraham– Isaac–Jacob – the 12 tribes of Israel)
 > Searching what, or what manner of time the Spirit of Christ which was in them did signify, when it testified beforehand the sufferings of Christ, and the glory that should follow. (1 Pet. 1:11, KJV)
 
 #### (b) The importance of Canaan, Worldwide Evangelization – transmission of the Word of God, the Covenant, Christ (Egyptians, Amorites, Sodom and Gommorah, Philistines, Hittites, Job, Balaam, the whole world)
 
 ### (3) Rejection of the Word of God, the Covenant, Christ (no understanding of Christ, religion)
 
-#### (a) A kind of unbelief, children of the devil – there is no knowledge and transmission of the Word of God, the Covenant, Xp (Cain – Giants – Tower of Babel – Ishmael – Esau)
+#### (a) A kind of unbelief, children of the devil – there is no knowledge and transmission of the Word of God, the Covenant, Christ (Cain – Giants – Tower of Babel – Ishmael – Esau)
 
 #### (b) Opposition to God's people, judgment of God (Flood)
 

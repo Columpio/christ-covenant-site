@@ -77,7 +77,7 @@
 > Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen. (Matt. 28:19-20, KJV)
 > And the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also. (2 Tim. 2:2, KJV)
 
-#### (b) The faith of demons is resistance to the knowledge and transmission of the Word of God, the Covenant, of Christ
+#### (b) The faith of demons is resistance to the knowledge and transmission of the Word of God, the Covenant, and Christ
 
 #### (c) The faith of Abraham is the knowledge and transmission of the Word of God, the Covenant, and Christ Heb. 11:17-19
 > By faith Abraham, when he was tried, offered up Isaac: and he that had received the promises offered up his only begotten son, Of whom it was said, That in Isaac shall thy seed be called: Accounting that God was able to raise him up, even from the dead; from whence also he received him in a figure. (Heb. 11:17-19, KJV)

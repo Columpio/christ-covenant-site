@@ -27,7 +27,7 @@
 ### (1) John 16:5-6, - understanding the completion of Christ's mission on earth
 > But now I go my way to him that sent me; and none of you asketh me, Whither goest thou? But because I have said these things unto you, sorrow hath filled your heart. (John 16:5-6, KJV)
 
-#### (a) The importance of Christ's ascension, God's judgment for human sins
+#### (a) The importance of Christ's ascension, God's judgment for the sins of mankind
 
 #### (b) Understanding the ministry of Jesus Christ as the High Priest, the Only Mediator and Advocate of the people of God
 

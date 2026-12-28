@@ -28,7 +28,7 @@
 
 ### (3) Wisdom – a person's life and actions based on understanding and applying the Word of God, the Covenant, and Christ (physical and spiritual laws)
 
-### (4) Acquisition of wisdom – knowledge of the Word of God, the Covenant, Christ (teaching)
+### (4) Acquisition of wisdom – knowledge of the Word of God, the Covenant, and Christ (teaching)
 
 ### (5) The human problem is the rejection of the Word of God, the Covenant, and Christ (teaching)
 

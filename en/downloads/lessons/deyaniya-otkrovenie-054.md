@@ -103,7 +103,7 @@
 
 #### (a) The importance of building a proper ministry to God
 
-#### (b) The importance of fulfilling the destiny of the people of God, the knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, All. Ev, the coming of Christ, understanding the reward of God
+#### (b) The importance of fulfilling the destiny of God's people, learning and transmitting the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization, the coming of Christ, understanding God's reward
 
 ### (7) 1 Cor. 3:16-17, - the importance of understanding Emmanuel
 > Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you? If any man defile the temple of God, him shall God destroy; for the temple of God is holy, which temple ye are. (1 Cor. 3:16-17, KJV)

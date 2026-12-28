@@ -79,14 +79,14 @@
 
 ### (1) God's order of Worship V.Z. – God's sovereignty
 
-#### (a) The importance of Worship – knowledge, transmission of the Word of God, the Covenant, Christ
+#### (a) The importance of Worship is the knowledge and transmission of the Word of God, the Covenant, and Christ
 
 #### (b) The importance of sacrifice is the affirmation of God's Word, Covenant, and Christ
 
 ### (2) God's order of Worship N.Z. – God's sovereignty. Acts 2:42. (Teaching of the Apostles, communion, breaking bread, prayer)
 > And they continued stedfastly in the apostles’ doctrine and fellowship, and in breaking of bread, and in prayers. (Acts 2:42, KJV)
 
-#### (a) The importance of Worship – knowledge, transmission of the Word of God, the Covenant, Christ
+#### (a) The importance of Worship is the knowledge and transmission of the Word of God, the Covenant, and Christ
 
 #### (b) The importance of Communion is the affirmation of the Word of God, the Covenant, and Christ
 

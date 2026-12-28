@@ -106,5 +106,5 @@
 #### (e) Above the High Priest in the order of Aaron. (Num. 12:10-12)
 > And the cloud departed from off the tabernacle; and, behold, Miriam became leprous, white as snow: and Aaron looked upon Miriam, and, behold, she was leprous. And Aaron said unto Moses, Alas, my lord, I beseech thee, lay not the sin upon us, wherein we have done foolishly, and wherein we have sinned. Let her not be as one dead, of whom the flesh is half consumed when he cometh out of his mother’s womb. (Num. 12:10-12, KJV)
 
-#### (g) Appeared for the second time for confirmation. The Word of God, the Covenant, and Christ (Matt. 17:3)
+#### (g) Appeared a second time to establish the Word of God, the Covenant, and Christ (Matt. 17:3)
 > And, behold, there appeared unto them Moses and Elias talking with him. (Matt. 17:3, KJV)

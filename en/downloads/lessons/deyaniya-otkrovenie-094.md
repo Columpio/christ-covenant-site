@@ -56,7 +56,7 @@
 ### (3) Col. 2:13, - the importance of understanding the spiritual problem of man (dead in sins and uncircumcision of the flesh), the old man, the sinner, the legitimate and eternal separation from God
 > And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses; (Col. 2:13, KJV)
 
-### (4) Col. 2:13, - the importance of understanding the solution of a spiritual problem, the sacrifice of Christ, the forgiveness of all sins (past, present, future), being born again (the quickening of man, the action of God)
+### (4) Col. 2:13, - the importance of understanding the solution of the spiritual problem, the sacrifice of Christ, the forgiveness of all sins (past, present, future), being born again (the quickening of man, the action of God)
 > And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses; (Col. 2:13, KJV)
 
 ### (5) Col. 2:14, - the importance of fulfilling the Commandments of the Law of God (requirements, justice of the Law, testimony against us), fulfilling the sentence of the Word of God instead of man. Matt. 5:17,Rom. 10:4

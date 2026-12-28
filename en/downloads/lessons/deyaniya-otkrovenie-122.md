@@ -61,7 +61,7 @@
 > Dan shall be a serpent by the way, an adder in the path, that biteth the horse heels, so that his rider shall fall backward. I have waited for thy salvation, O LORD. (Gen. 49:17-18, KJV)
 > And the beast was taken, and with him the false prophet that wrought miracles before him, with which he deceived them that had received the mark of the beast, and them that worshipped his image. These both were cast alive into a lake of fire burning with brimstone. (Rev. 19:20, KJV)
 
-### (2) Rev. 13:2, - world leader, political and economic. power. (The power of empires - Babylon, Medo-Persians, Greece, Rome). Dan. 7
+### (2) Rev. 13:2, is a global leader, political and economic power. (The power of empires – Babylon, the Medo-Persians, Greece, Rome). Dan. 7
 > And the beast which I saw was like unto a leopard, and his feet were as the feet of a bear, and his mouth as the mouth of a lion: and the dragon gave him his power, and his seat, and great authority. (Rev. 13:2, KJV)
 
 #### (a) Dan. 7:1-4, - lion, eagle wings (Babylonian Kingdom)
@@ -79,7 +79,7 @@
 #### (e) Description of the beast in Rev. 13:1-2, - seven heads, ten horns, similar to a leopard, legs like a bear, mouth like a lion
 > And I stood upon the sand of the sea, and saw a beast rise up out of the sea, having seven heads and ten horns, and upon his horns ten crowns, and upon his heads the name of blasphemy. And the beast which I saw was like unto a leopard, and his feet were as the feet of a bear, and his mouth as the mouth of a lion: and the dragon gave him his power, and his seat, and great authority. (Rev. 13:1-2, KJV)
 
-### (3) Rev. 13:2, - the power of the beast (Antichrist) from the dragon (S.) (Understanding God's sovereignty and justice is a human choice)
+### (3) Rev. 13:2, - the power of the beast (Antichrist) from the dragon (Satan) (Understanding God's sovereignty and justice is a human choice)
 > And the beast which I saw was like unto a leopard, and his feet were as the feet of a bear, and his mouth as the mouth of a lion: and the dragon gave him his power, and his seat, and great authority. (Rev. 13:2, KJV)
 
 ### (4) Rev. 13:3-4, is an inaccurate understanding of God's Word, God's sovereignty. (The attempt on the Antichrist is a healed mortal wound)
@@ -122,7 +122,7 @@
 > Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the LORD: (Mal. 4:5, KJV)
 > And as they departed, Jesus began to say unto the multitudes concerning John, What went ye out into the wilderness to see? A reed shaken with the wind? But what went ye out for to see? A man clothed in soft raiment? behold, they that wear soft clothing are in kings’ houses. But what went ye out for to see? A prophet? yea, I say unto you, and more than a prophet. For this is he, of whom it is written, Behold, I send my messenger before thy face, which shall prepare thy way before thee. Verily I say unto you, Among them that are born of women there hath not risen a greater than John the Baptist: notwithstanding he that is least in the kingdom of heaven is greater than he. And from the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent take it by force. For all the prophets and the law prophesied until John. And if ye will receive it, this is Elias, which was for to come. He that hath ears to hear, let him hear. (Matt. 11:7-15, KJV)
 
-### (2) Rev. 13:11, - the dragon (S.), the Antichrist, the false prophet – the false prophet. (Forgery of the One True God – Father, Son, Holy Spirit)
+### (2) Rev. 13:11, - dragon (Satan), Antichrist, false prophet – false trinity. (Forgery of the One True God – Father, Son, Holy Spirit)
 > And I beheld another beast coming up out of the earth; and he had two horns like a lamb, and he spake as a dragon. (Rev. 13:11, KJV)
 
 ### (3) Rev. 13:12, - understanding the essence of the action of the false prophet. (Worship of the Antichrist, stop the transmission of the Word of God, the Covenant, Christ)

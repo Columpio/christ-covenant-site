@@ -21,7 +21,7 @@
 
 ### (2) The soul part (daily selection)
 
-#### (a) The creation of right thinking, the importance of the Word of God, the Covenant, Xp, the right to choose a person. (Ideology, value system – thoughts – desires – actions)
+#### (a) The creation of right thinking, the importance of the Word of God, the Covenant, Christ, the right to choose a person. (Ideology, value system – thoughts – desires – actions)
 
 #### (b) Relationships with people (family, friends, others) – the right motives for relationships (love)
 

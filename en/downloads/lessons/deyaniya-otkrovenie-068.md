@@ -65,7 +65,7 @@
 > That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved. (Rom. 10:9, KJV)
 > To him give all the prophets witness, that through his name whosoever believeth in him shall receive remission of sins. (Acts 10:43, KJV)
 
-### (4) The importance of fully conforming the prophecy to the Word of God, the Covenant, of Christ
+### (4) The importance of fully conforming prophecy to the Word of God, the Covenant, and Christ
 
 ### (5) The ministry of the Prophet – the framework of the Word of God, the Covenant, Christ Matt. 18:15
 > Moreover if thy brother shall trespass against thee, go and tell him his fault between thee and him alone: if he shall hear thee, thou hast gained thy brother. (Matt. 18:15, KJV)

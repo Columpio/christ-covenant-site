@@ -2,7 +2,7 @@
 
 ## 1) Gen. 27, - the importance of conveying the Word of God, the Covenant, and Christ
 
-### (1) Gen. 27:1-4, - Isaac's mistake (the desire to bless Esau), resisting the Word of God, the influence of the remnants of sin. the essences of God's children
+### (1) Gen. 27:1-4, - Isaac's mistake (the desire to bless Esau), resisting the Word of God, the influence of the remnants of the sinful essence of God's children
 > And it came to pass, that when Isaac was old, and his eyes were dim, so that he could not see, he called Esau his eldest son, and said unto him, My son: and he said unto him, Behold, here am I. And he said, Behold now, I am old, I know not the day of my death: Now therefore take, I pray thee, thy weapons, thy quiver and thy bow, and go out to the field, and take me some venison; And make me savoury meat, such as I love, and bring it to me, that I may eat; that my soul may bless thee before I die. (Gen. 27:1-4, KJV)
 
 #### (a) God's sovereignty, God's foreknowledge and election of Jacob, God's plan for the coming of Christ. Gen. 25:22-23, - Rom. 8:29,1 Pet. 1:1
@@ -97,7 +97,7 @@
 
 ## Conclusion:
 
-### (1) The importance of understanding the blessing of God – accepting, knowing, and transmitting the Word of God, the Covenant, and Christ
+### (1) The importance of understanding the blessing of God– accepting, knowing, and communicating the Word of God, the Covenant, and Christ
 
 ### (2) The importance of proper prayer is all the answers for a person
 

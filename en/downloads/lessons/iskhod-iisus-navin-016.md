@@ -21,7 +21,7 @@
 
 ### (3) The importance of understanding V.Z. – The Law, the Tabernacle, the Feasts
 
-#### (a) The law is an explanation of the problem (Adam's sin, man's "sin")
+#### (a) The law is an explanation of the problem (Adam's sin, man's "sinful essence")
 
 #### (b) The Tabernacle – explanation of the decision (Covenant, Christ)
 
@@ -48,7 +48,7 @@
 
 #### (a) Understanding Adam's sin and man's sinful nature
 
-#### (b) The inability to fully control the remnants of sin. human Rom. 5:12; 7:19
+#### (b) The inability to fully control the remnants of a person's sinful nature Rom. 5:12; 7:19
 > Wherefore, as by one man sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned: (Rom. 5:12, KJV)
 > For the good that I would I do not: but the evil which I would not, that I do. (Rom. 7:19, KJV)
 
@@ -56,7 +56,7 @@
 
 #### (a) The importance of understanding and explaining a person's spiritual problem
 
-#### (b) The importance of the resurrection, the liberation of man from sin.
+#### (b) The importance of the resurrection, the liberation of man from his sinful nature
 
 ### (3) The end of purification – The Tabernacle, the Priest, the Sacrifice (Covenant, Christ)
 

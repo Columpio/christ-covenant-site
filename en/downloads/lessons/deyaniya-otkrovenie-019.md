@@ -49,7 +49,7 @@
 > Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen. (Matt. 28:19-20, KJV)
 > And the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also. (2 Tim. 2:2, KJV)
 
-#### (b) The faith of demons is resistance to the knowledge and transmission of the Word of God, the Covenant, of Christ
+#### (b) The faith of demons is resistance to the knowledge and transmission of the Word of God, the Covenant, and Christ
 
 #### (c) The faith of Abraham is the knowledge and transmission of the Word of God, the Covenant, and Christ Heb. 11:17-19
 > By faith Abraham, when he was tried, offered up Isaac: and he that had received the promises offered up his only begotten son, Of whom it was said, That in Isaac shall thy seed be called: Accounting that God was able to raise him up, even from the dead; from whence also he received him in a figure. (Heb. 11:17-19, KJV)
@@ -90,7 +90,7 @@
 > Wherefore the law is holy, and the commandment holy, and just, and good. (Rom. 7:12, KJV)
 > But we know that the law is good, if a man use it lawfully; (1 Tim. 1:8, KJV)
 
-### (1) The wrong motivation is salvation through fulfillment. The law of Gal. 3:10-14; 5:4; 2:16, 21,Rom. 3:20-28; 9:30-33 (Matt. 5:17)
+### (1) Wrong motivation – salvation through the fulfillment of the Law Gal. 3:10-14; 5:4; 2:16, 21,Rom. 3:20-28; 9:30-33 (Matt. 5:17)
 > For as many as are of the works of the law are under the curse: for it is written, Cursed is every one that continueth not in all things which are written in the book of the law to do them. But that no man is justified by the law in the sight of God, it is evident: for, The just shall live by faith. And the law is not of faith: but, The man that doeth them shall live in them. Christ hath redeemed us from the curse of the law, being made a curse for us: for it is written, Cursed is every one that hangeth on a tree: That the blessing of Abraham might come on the Gentiles through Jesus Christ; that we might receive the promise of the Spirit through faith. (Gal. 3:10-14, KJV)
 > Christ is become of no effect unto you, whosoever of you are justified by the law; ye are fallen from grace. (Gal. 5:4, KJV)
 > Knowing that a man is not justified by the works of the law, but by the faith of Jesus Christ, even we have believed in Jesus Christ, that we might be justified by the faith of Christ, and not by the works of the law: for by the works of the law shall no flesh be justified. (Gal. 2:16, KJV)

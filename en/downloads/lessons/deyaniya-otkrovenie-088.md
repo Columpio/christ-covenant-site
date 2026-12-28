@@ -1,5 +1,5 @@
 # Eph. 5
-## 5.1) Eph. 5:1-14, - the importance of understanding the Word of God. Of the Covenant, of Christ
+## 5.1) Eph. 5:1-14, - the importance of understanding the Word of God, the Covenant, and Christ
 > Be ye therefore followers of God, as dear children; And walk in love, as Christ also hath loved us, and hath given himself for us an offering and a sacrifice to God for a sweetsmelling savour. But fornication, and all uncleanness, or covetousness, let it not be once named among you, as becometh saints; Neither filthiness, nor foolish talking, nor jesting, which are not convenient: but rather giving of thanks. For this ye know, that no whoremonger, nor unclean person, nor covetous man, who is an idolater, hath any inheritance in the kingdom of Christ and of God. Let no man deceive you with vain words: for because of these things cometh the wrath of God upon the children of disobedience. Be not ye therefore partakers with them. For ye were sometimes darkness, but now are ye light in the Lord: walk as children of light: (For the fruit of the Spirit is in all goodness and righteousness and truth;) Proving what is acceptable unto the Lord. And have no fellowship with the unfruitful works of darkness, but rather reprove them. For it is a shame even to speak of those things which are done of them in secret. But all things that are reproved are made manifest by the light: for whatsoever doth make manifest is light. Wherefore he saith, Awake thou that sleepest, and arise from the dead, and Christ shall give thee light. (Eph. 5:1-14, KJV)
 
 ### (1) Eph. 5:1-2, - the importance of knowing and transmitting the Word of God, the Covenant, and Christ
@@ -116,7 +116,7 @@
 
 #### (b) The husband's rejection of the Word of God, the Covenant, Christ, the fulfillment of destiny – the importance of affirming the Word of God, the Covenant, Christ, the correct position of the wife, rejecting the illegal demands of her husband
 
-#### (c) The stubbornness of her husband, the rejection of the Word of God. Of the Covenant, of Christ – the legal right of divorce, the importance of fulfilling one's destiny
+#### (c) The husband's stubbornness, rejection of the Word of God, the Covenant, and Christ – the legal right to divorce, the importance of fulfilling a destiny
 
 #### (d) Christ is the Head and Savior of the Church, the legitimate demands of Christ on his Bride, full compliance with the Word of God (Understanding the importance of the legitimate demands of husbands on wives)
 

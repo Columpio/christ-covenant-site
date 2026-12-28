@@ -21,7 +21,7 @@
 
 #### (b) We don't want to get rid of it, but to put it on – we don't just want to die, but to rise again in a glorified body (understanding the process of salvation, restoring a person to his original form)
 
-### (2) 2 Cor. 5:6-9, - the importance of knowing and transmitting the Word of God, the Covenant, Xp
+### (2) 2 Cor. 5:6-9, - the importance of knowing and transmitting the Word of God, the Covenant, and Christ
 > Therefore we are always confident, knowing that, whilst we are at home in the body, we are absent from the Lord: (For we walk by faith, not by sight:) We are confident, I say, and willing rather to be absent from the body, and to be present with the Lord. Wherefore we labour, that, whether present or absent, we may be accepted of him. (2 Cor. 5:6-9, KJV)
 
 #### (a) 2 Cor. 5:6, - the importance of understanding a spiritual problem

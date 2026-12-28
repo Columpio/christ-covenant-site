@@ -53,7 +53,7 @@
 
 #### (a) Christ resisted temptation as a man, not as a God
 
-#### (b) Human inadequacy, sin. (Adam's exam)
+#### (b) Human inadequacy, sinful nature (Adam's exam)
 
 #### (c) The importance of death and resurrection from the dead for God's people
 

@@ -38,11 +38,11 @@
 
 #### (a) The uniqueness of Christ for humanity (one Lord)
 
-#### (b) The uniqueness of God's faith for humanity. (Correct understanding, correct fulfillment of the Word of God, Covenant, Xp)
+#### (b) The uniqueness of God's faith for humanity. (Correct understanding, correct fulfillment of the Word of God, the Covenant, and Christ)
 
-#### (c) The uniqueness of God's institutions for mankind. (The importance of properly affirming the Word of God. Of the Covenant, of Christ)
+#### (c) The uniqueness of God's institutions for mankind. (The importance of correctly affirming the Word of God, the Covenant, and Christ)
 
-### (6) Eph. 4:6, - the importance of understanding the Word of God. Of the Covenant, of Christ
+### (6) Eph. 4:6, - the importance of understanding the Word of God, the Covenant, and Christ
 > One God and Father of all, who is above all, and through all, and in you all. (Eph. 4:6, KJV)
 
 #### (a) The importance of understanding the Trinity of God – One God
@@ -181,7 +181,7 @@
 
 ## Conclusion:
 
-### (1) The importance of a deep understanding of God's Word. Of the Covenant, of Christ
+### (1) The importance of a deep understanding of the Word of God, the Covenant, and Christ
 
 ### (2) The importance of understanding God's Gifts of Service
 

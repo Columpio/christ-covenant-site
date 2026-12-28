@@ -70,7 +70,7 @@
 ### (1) Rom. 1:18, - rejection of the Word of God, the Covenant, Christ, suppression of the truth
 > For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of men, who hold the truth in unrighteousness; (Rom. 1:18, KJV)
 
-### (2) Rom. 1:19-20, - understanding the existence of God, is natural. Rev. (The understanding of Christ and His Sacrifice is supernatural, rev.)
+### (2) Rom. 1:19-20, - understanding of the existence of God, a natural revelation (Understanding of Christ and His Sacrifice is a supernatural revelation)
 > Because that which may be known of God is manifest in them; for God hath shewed it unto them. For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse: (Rom. 1:19-20, KJV)
 
 ## 5) Rom. 1:21-23, - rejection of the Word of God, the Covenant, Christ (idols, lies)
@@ -90,7 +90,7 @@
 
 ### (2) A sinful life is a consequence of not accepting the Word of God, the Covenant, and Christ.
 
-## 7) Rom. 1:32, - the understanding of sin and the judgment of God, the natural revelation. (Understanding the solution to the problem of sin is supernatural. Rev.)
+## 7) Rom. 1:32, - understanding sin and God's judgment, natural revelation (Understanding the solution to the problem of sin is a supernatural revelation)
 > Who knowing the judgment of God, that they which commit such things are worthy of death, not only do the same, but have pleasure in them that do them. (Rom. 1:32, KJV)
 
 ## Conclusion:

@@ -114,7 +114,7 @@
 
 #### (a) All sinners – status (Adam's sin), life outside the Word of God, the Covenant, Christ
 
-#### (b) The presence of a sinful entity. human resistance to the Word of God 1 Cor. 2:14
+#### (b) The presence of man's sinful nature – resisting the Word of God 1 Cor. 2:14
 > But the natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned. (1 Cor. 2:14, KJV)
 
 #### (c) The presence of Adam's sin and man's personal transgressions – past, present, and future (thoughts, emotions, and deeds)

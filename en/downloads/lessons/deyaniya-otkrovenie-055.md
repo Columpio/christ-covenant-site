@@ -52,7 +52,7 @@
 #### (e) 1 Cor. 4:17, - the importance of prepared disciples, a deep understanding of the Word of God, the Covenant, Christ, and the opportunity to serve God's people
 > For this cause have I sent unto you Timotheus, who is my beloved son, and faithful in the Lord, who shall bring you into remembrance of my ways which be in Christ, as I teach every where in every church. (1 Cor. 4:17, KJV)
 
-#### (g) 1 Cor. 4:18-21, - the importance of understanding the power of God, the knowledge and transmission of the Word of God, the Covenant, Christ, the fulfillment of purpose, and not high reasoning and wisdom
+#### (g) 1 Cor. 4:18-21, - the importance of understanding the power of God, the knowledge and transmission of the Word of God, the Covenant, Christ, the fulfillment of destiny, and not high reasoning and wisdom
 > Now some are puffed up, as though I would not come to you. But I will come to you shortly, if the Lord will, and will know, not the speech of them which are puffed up, but the power. For the kingdom of God is not in word, but in power. What will ye? shall I come unto you with a rod, or in love, and in the spirit of meekness? (1 Cor. 4:18-21, KJV)
 
 ## 2) 1 Cor. 5, - the importance of accepting the Word of God, the Covenant, and Christ

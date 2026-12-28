@@ -54,7 +54,7 @@
 
 #### (a) The preservation and transmission of the Word of God, the Covenant, Christ the Judges, Ruth, 1 Sam
 
-#### (b) Disciple David (the collapse in children is God's choice, responsible. a person)
+#### (b) Disciple David (the collapse of children is God's choice, man's responsibility)
 
 #### (c) Samuel is the prototype of Christ (Prophet, Judge and Priest)
 

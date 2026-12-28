@@ -64,7 +64,7 @@
 
 #### (b) The method of achieving total collapse is learning a different word
 
-## 3) Gen. 3:15, 21,Matt. 16:16,John 19:30, - restored. success
+## 3) Gen. 3:15, 21,Matt. 16:16,John 19:30, - restore success
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)
 > Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them. (Gen. 3:21, KJV)
 > And Simon Peter answered and said, Thou art the Christ, the Son of the living God. (Matt. 16:16, KJV)
@@ -78,11 +78,11 @@
 
 ### (2) Spiritual success and human work
 
-#### (a) Communication, friendship, family (sin. – there is no completeness)
+#### (a) Communication, friendship, family (sinful essence – there is no completeness)
 
-#### (b) Knowledge of oneself, of life, of the universe (sin. is. – there is no completeness)
+#### (b) Knowledge of oneself, life, the universe (sinful essence – there is no completeness)
 
-#### (c) Perfect peace, joy, and peace (sin. is. – there is no completeness)
+#### (c) Perfect peace, joy, peace (sinful essence – there is no completeness)
 
 #### (d) The complete perfection of the soul – Ts.N
 

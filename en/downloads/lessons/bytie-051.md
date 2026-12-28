@@ -15,7 +15,7 @@
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)
 > Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them. (Gen. 3:21, KJV)
 
-### (2) The Preservation of God's people is God's plan and control, the fulfillment of God's Word (Adam– Seth–Noah– Abraham–Isaac–Jacob – The 12 Tribes of Israel)
+### (2) The Preservation of God's people – God's plan and control, the fulfillment of God's Word (Adam – Seth – Noah – Abraham – Isaac – Jacob – the 12 Tribes of Israel)
 
 ## 2) Gen. 35:1, - God's call, the special importance of the purity of the Word of God, the Covenant, Christ, the importance of fulfilling the destiny. (Knowledge and transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, the coming of Christ)
 > And God said unto Jacob, Arise, go up to Beth-el, and dwell there: and make there an altar unto God, that appeared unto thee when thou fleddest from the face of Esau thy brother. (Gen. 35:1, KJV)
@@ -53,7 +53,7 @@
 > And all the people that were in the gate, and the elders, said, We are witnesses. The LORD make the woman that is come into thine house like Rachel and like Leah, which two did build the house of Israel: and do thou worthily in Ephratah, and be famous in Beth-lehem: (Ruth 4:11, KJV)
 > In Rama was there a voice heard, lamentation, and weeping, and great mourning, Rachel weeping for her children, and would not be comforted, because they are not. (Matt. 2:18, KJV)
 
-### (2) God's plan for the future is the importance of Joseph's upbringing, understanding of the Word of God, the Covenant, Christ, and the importance of purity of teaching. (Joseph's upbringing by Jacob, the exact transmission of the Word of God, the Covenant, Chr.)
+### (2) God's plan for the future is the importance of Joseph's upbringing, understanding of the Word of God, the Covenant, Christ, and the importance of purity of teaching. (Joseph's upbringing by Jacob, accurate transmission of the Word of God, the Covenant, and Christ)
 
 ## 7) Gen. 35:21-22, - the act of Reuben, the influence of the remnants of the sinful essence of the people of God
 > And Israel journeyed, and spread his tent beyond the tower of Edar. And it came to pass, when Israel dwelt in that land, that Reuben went and lay with Bilhah his father’s concubine: and Israel heard it. Now the sons of Jacob were twelve: (Gen. 35:21-22, KJV)

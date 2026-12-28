@@ -5,7 +5,7 @@
 ### (1) 1 Cor. 2:1-2, - the importance of transmitting the Word of God, the Covenant, Christ, Worldwide Evangelization, and the importance of fulfilling the destiny of God's people. (The importance of understanding the Word of God, a systematic approach, incorrect reliance on oratorical talent or philosophical reasoning)
 > And I, brethren, when I came to you, came not with excellency of speech or of wisdom, declaring unto you the testimony of God. For I determined not to know any thing among you, save Jesus Christ, and him crucified. (1 Cor. 2:1-2, KJV)
 
-### (2) 1 Cor. 2:3, - fulfillment of destiny, Paul's condition. (Human. infirmity is complete dependence on God, fear of God is the correct transmission of the Word of God, the Covenant, and Christ, great trembling is an accurate understanding of God's work, and the fulfillment of Worldwide Evangelization)
+### (2) 1 Cor. 2:3, - fulfillment of destiny, Paul's condition. (Human weakness is complete dependence on God, fear of God is the correct transmission of the Word of God, the Covenant, Christ, great awe is the accurate understanding of God's action, the accomplishment of Worldwide Evangelization)
 > And I was with you in weakness, and in fear, and in much trembling. (1 Cor. 2:3, KJV)
 
 ### (3) 1 Cor. 2:4-5, - the importance of conveying the Word of God, the Covenant, Christ, and destiny (Relying not on human wisdom and logic, but on the action of God's grace in revelation and understanding of Christ's Sacrifice)
@@ -28,14 +28,14 @@
 
 ## 3) Classification of people
 
-### (1) Carnal, spiritual man (sin. essence) – there is no knowledge and transmission of the Word of God, the Covenant, of Christ (works of the flesh) 1 Cor. 2:14,Gal. 5:19
+### (1) Carnal, spiritual man (sinful essence) – there is no knowledge and transmission of the Word of God, the Covenant, Christ (the works of the flesh) 1 Cor. 2:14,Gal. 5:19
 > But the natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned. (1 Cor. 2:14, KJV)
 > Now the works of the flesh are manifest, which are these; Adultery, fornication, uncleanness, lasciviousness, (Gal. 5:19, KJV)
 
-### (2) Spiritual man, disciple (remnants of sin) – knowledge and transmission of the Word of God, the Covenant, Christ (the work of God, fruits of the Spirit) Rom. 8:5-8
+### (2) Spiritual man, disciple (remnants of sinful essence) – knowledge and transmission of the Word of God, the Covenant, Christ (the work of God, fruits of the Spirit) Rom. 8:5-8
 > For they that are after the flesh do mind the things of the flesh; but they that are after the Spirit the things of the Spirit. For to be carnally minded is death; but to be spiritually minded is life and peace. Because the carnal mind is enmity against God: for it is not subject to the law of God, neither indeed can be. So then they that are in the flesh cannot please God. (Rom. 8:5-8, KJV)
 
-### (3) Carnal believer (strong influence of the remnants of sin) – weak knowledge and transmission of the Word of God, the Covenant, Christ (visible)
+### (3) Carnal believer (strong influence of remnants of sinful essence) – weak knowledge and transmission of the Word of God, the Covenant, Christ (visible)
 
 ## Conclusion:
 

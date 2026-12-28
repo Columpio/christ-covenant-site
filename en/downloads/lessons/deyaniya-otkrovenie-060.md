@@ -126,7 +126,7 @@
 
 ### (2) Children's disbelief is a person's right to choose. (Understanding the choices of Cain, the children of Elijah and Samuel)
 
-### (3) The responsibility of parents is physical. and spiritual support for children
+### (3) The responsibility of parents is the physical and spiritual support of children
 
 #### (a) The importance of the firmness and actions of parents according to the Word of God
 

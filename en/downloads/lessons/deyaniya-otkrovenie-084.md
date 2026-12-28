@@ -96,7 +96,7 @@
 
 #### (a) The importance of the leading generations of God's people – service to God, trust in Christ, fulfillment of destiny
 
-#### (b) The importance of glorifying God (making Him known) is the knowledge and transmission of God's Word. The Covenant, Christ, the Disciples, Worldwide Evangelization
+#### (b) The importance of glorifying God (making Him known) – knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization
 
 ### (10) Eph. 1:13-14, - The importance of understanding God's sovereignty
 > In whom ye also trusted, after that ye heard the word of truth, the gospel of your salvation: in whom also after that ye believed, ye were sealed with that holy Spirit of promise, Which is the earnest of our inheritance until the redemption of the purchased possession, unto the praise of his glory. (Eph. 1:13-14, KJV)

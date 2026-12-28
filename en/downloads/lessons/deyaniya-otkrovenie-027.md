@@ -114,7 +114,7 @@
 #### (e) 2 Pet. 3:11, - the importance of knowledge, transmission of the Word of God, the Covenant, Christ, the importance of fulfilling the destiny of the people of God
 > Seeing then that all these things shall be dissolved, what manner of persons ought ye to be in all holy conversation and godliness, (2 Pet. 3:11, KJV)
 
-### (2) 2 Pet. 3:14-18, - the importance of saving. The purity of the Word of God, of the Covenant, of Christ
+### (2) 2 Pet. 3:14-18, - the importance of preserving the purity of the Word of God, the Covenant, and Christ
 > Wherefore, beloved, seeing that ye look for such things, be diligent that ye may be found of him in peace, without spot, and blameless. And account that the longsuffering of our Lord is salvation; even as our beloved brother Paul also according to the wisdom given unto him hath written unto you; As also in all his epistles, speaking in them of these things; in which are some things hard to be understood, which they that are unlearned and unstable wrest, as they do also the other scriptures, unto their own destruction. Ye therefore, beloved, seeing ye know these things before, beware lest ye also, being led away with the error of the wicked, fall from your own stedfastness. But grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ. To him be glory both now and for ever. Amen. (2 Pet. 3:14-18, KJV)
 
 #### (a) 2 Pet. 3:14, - the importance of living the right life (purpose)

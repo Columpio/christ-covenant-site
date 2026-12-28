@@ -38,7 +38,7 @@
 ### (2) 2 Tim. 4:2, - the importance of knowing and transmitting the Word of God, the Covenant, Christ, and the possibility of salvation for every person on earth
 > Preach the word; be instant in season, out of season; reprove, rebuke, exhort with all longsuffering and doctrine. (2 Tim. 4:2, KJV)
 
-### (3) 2 Tim. 4:3-4, - rejection of the Word of God. The Covenant, Christ, false teachings and fables, the action of Satan, the right to choose a person
+### (3) 2 Tim. 4:3-4, - rejection of the Word of God, the Covenant, Christ, false teachings and fables, the action of Satan, the right to choose a person
 > For the time will come when they will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears; And they shall turn away their ears from the truth, and shall be turned unto fables. (2 Tim. 4:3-4, KJV)
 
 ### (4) 2 Tim. 4:5, - the importance of fulfilling the destiny of God's people in all circumstances and epochs of time

@@ -42,7 +42,7 @@
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)
 > Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them. (Gen. 3:21, KJV)
 
-### (1) The importance of understanding Creation, the Fall, and Restoration
+### (1) The importance of Understanding Creation, the Fall, and Restoration
 
 ### (2) The importance of understanding the essence and meaning of the Writings of V.Z. – Christ
 
@@ -71,7 +71,7 @@
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)
 > Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them. (Gen. 3:21, KJV)
 
-### (1) The impossibility of a solution "spirit. The problems of " man Ps. 49:7
+### (1) The impossibility of solving a person's "spiritual problem" Ps. 49:7
 > None of them can by any means redeem his brother, nor give to God a ransom for him: (Ps. 49:7, KJV)
 
 ### (2) The imperfection of angels, another kind of creation Job 4:18,Heb. 1:14
@@ -125,7 +125,7 @@
 
 #### (b) Frankincense is a true Priest (the power of sin, death and hell)
 
-#### (c) Smyrna is a true Prophet who must die, showing the way to God, explaining the past, present and future. (Myrrh is an incense used to care for the bodies of deceased people)
+#### (c) Smyrna is a true Prophet who must die, an indication of the way to God, an explanation of the past, present and future (Smyrna is an incense for caring for the bodies of deceased people)
 
 ### (3) The act of Satan is to resist the Word of God, the Covenant, and Christ
 

@@ -81,14 +81,14 @@
 ### (3) Rom. 6:23, - the importance of understanding the verdict of God's Word regarding sin and God's method of judgment
 > For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord. (Rom. 6:23, KJV)
 
-## 7) Rom. 7, - the importance of the Law, the remnants of sin. The people of God
+## 7) Rom. 7, - the importance of the Law, the remnants of the sinful essence of God's people
 
 ### (1) Rom. 7:7, 12, - understanding the importance of the Law for a person, the importance of the legitimate application of the Law. 1 Tim. 1:8. (Understanding the problem of sin and the impossibility of salvation by Oneself, God's Constitution for Humanity)
 > What shall we say then? Is the law sin? God forbid. Nay, I had not known sin, but by the law: for I had not known lust, except the law had said, Thou shalt not covet. (Rom. 7:7, KJV)
 > Wherefore the law is holy, and the commandment holy, and just, and good. (Rom. 7:12, KJV)
 > But we know that the law is good, if a man use it lawfully; (1 Tim. 1:8, KJV)
 
-### (2) Rom. 7:18-25, - understanding the influence of the remnants of sin. the impact on a person, the importance of fulfilling their destiny. (Knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization)
+### (2) Rom. 7:18-25, - understanding the influence of the remnants of the sinful essence on a person, the importance of fulfilling his destiny. (Knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization)
 > For I know that in me (that is, in my flesh,) dwelleth no good thing: for to will is present with me; but how to perform that which is good I find not. For the good that I would I do not: but the evil which I would not, that I do. Now if I do that I would not, it is no more I that do it, but sin that dwelleth in me. I find then a law, that, when I would do good, evil is present with me. For I delight in the law of God after the inward man: But I see another law in my members, warring against the law of my mind, and bringing me into captivity to the law of sin which is in my members. O wretched man that I am! who shall deliver me from the body of this death? I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin. (Rom. 7:18-25, KJV)
 
 ## 8) Rom. 8, - the importance of accepting the Word of God, the Covenant, and Christ

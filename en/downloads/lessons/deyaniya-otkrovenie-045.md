@@ -62,7 +62,7 @@
 
 ## 4) The importance of understanding V.Z. – The Law, the Tabernacle, the Feasts
 
-### (1) The law is an explanation of the problem (Adam's sin, man's "sin")
+### (1) The law is an explanation of the problem (Adam's sin, man's "sinful essence")
 
 ### (2) The Tabernacle – explanation of the decision (Covenant, Christ)
 
@@ -115,7 +115,7 @@
 
 ### (1) Human faith is a misunderstanding of the Word of God, the Covenant, and Christ
 
-### (2) The faith of God is the correct understanding and fulfillment of the Word of God, the Covenant, of Christ
+### (2) God's faith is the correct understanding and fulfillment of God's Word, Covenant, and Christ.
 
 ## Conclusion:
 

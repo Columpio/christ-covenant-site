@@ -34,7 +34,7 @@
 > For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord. (Rom. 6:23, KJV)
 > Wherein in time past ye walked according to the course of this world, according to the prince of the power of the air, the spirit that now worketh in the children of disobedience: (Eph. 2:2, KJV)
 
-#### (a) S. is a source of resistance to God's love
+#### (a) Satan is the source of God's love resistance
 
 #### (b) Non–acceptance of the Word of God, the Covenant, and Christ - non-acceptance and living outside the love of God (a state of sin and death)
 

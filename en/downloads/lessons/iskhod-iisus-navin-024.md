@@ -13,7 +13,7 @@
 
 ## 2) Num. 12, - misunderstanding of God's sovereignty
 
-### (1) Num. 12:1-3, - sin, envy, vanity (Mariam, Aaron)
+### (1) Num. 12:1-3, - sinful essence, envy, vanity (Mariam, Aaron)
 > And Miriam and Aaron spake against Moses because of the Ethiopian woman whom he had married: for he had married an Ethiopian woman. And they said, Hath the LORD indeed spoken only by Moses? hath he not spoken also by us? And the LORD heard it. (Now the man Moses was very meek, above all the men which were upon the face of the earth.) (Num. 12:1-3, KJV)
 
 ### (2) Num. 12:4-8, - God's sovereignty, man's election, God's plan

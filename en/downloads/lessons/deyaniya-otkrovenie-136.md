@@ -152,7 +152,7 @@
 
 ## 6) Understanding Satan's actions
 
-### (1) The constant action of Satan is annihilation, distortion. The Words of God, the Covenant, and Christ
+### (1) The constant work of Satan is the abrogation and distortion of the Word of God, the Covenant, and Christ
 
 ### (2) False miracles, false signs, false healings – the abolition of the Word of God, the Covenant, Christ, false teachings, the destruction of man
 
@@ -165,6 +165,6 @@
 
 ### (2) A distorted understanding of healing is only a visible response
 
-### (3) The constant action of Satan is annihilation, distortion. The Words of God, the Covenant, and Christ
+### (3) The constant work of Satan is the abrogation and distortion of the Word of God, the Covenant, and Christ
 
 ### (4) Understanding the purpose of Ts. – Bringing God's healing, Worldwide Evangelization

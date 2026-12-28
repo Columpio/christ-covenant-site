@@ -46,7 +46,7 @@
 > Provide neither gold, nor silver, nor brass in your purses, Nor scrip for your journey, neither two coats, neither shoes, nor yet staves: for the workman is worthy of his meat. (Matt. 10:9-10, KJV)
 > But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you. (Matt. 6:33, KJV)
 
-#### (a) The importance of knowing and communicating the Word of God. Of the Covenant, of Christ. Worldwide Evangelization
+#### (a) The importance of knowing and communicating the Word of God, the Covenant, and Christ. Worldwide Evangelization
 
 #### (b) The importance of trusting God, understanding God's care
 

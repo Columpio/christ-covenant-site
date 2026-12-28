@@ -15,7 +15,7 @@
 
 ### (2) The five kinds of sacrifices in the Tabernacle are an understanding of Christ's work. (Burnt offering, grain offering, peace offering, sin offering, trespass offering)
 
-## 2) Lev. 8, - understanding the purpose, the importance of the Word of God, the Covenant, Christ
+## 2) Lev. 8, - understanding the purpose, importance of the Word of God, the Covenant, Christ
 
 ### (1) Initiation (Aaron, sons) – understanding destiny
 
@@ -33,7 +33,7 @@
 
 #### (c) The anointing oil is the action of the Holy Spirit, the prototype of Christ (the Anointed One)
 
-### (3) Sacrifice, shedding of blood is God's condition of priesthood, ponim. Of Christ
+### (3) Sacrifice, shedding of blood – God's condition of priesthood, understanding of Christ
 
 #### (a) Sacrifice for Sin – understanding the Word of God, the Covenant, Christ Lev. 8:14-28
 > And he brought the bullock for the sin offering: and Aaron and his sons laid their hands upon the head of the bullock for the sin offering. And he slew it; and Moses took the blood, and put it upon the horns of the altar round about with his finger, and purified the altar, and poured the blood at the bottom of the altar, and sanctified it, to make reconciliation upon it. And he took all the fat that was upon the inwards, and the caul above the liver, and the two kidneys, and their fat, and Moses burned it upon the altar. But the bullock, and his hide, his flesh, and his dung, he burnt with fire without the camp; as the LORD commanded Moses. And he brought the ram for the burnt offering: and Aaron and his sons laid their hands upon the head of the ram. And he killed it; and Moses sprinkled the blood upon the altar round about. And he cut the ram into pieces; and Moses burnt the head, and the pieces, and the fat. And he washed the inwards and the legs in water; and Moses burnt the whole ram upon the altar: it was a burnt sacrifice for a sweet savour, and an offering made by fire unto the LORD; as the LORD commanded Moses. And he brought the other ram, the ram of consecration: and Aaron and his sons laid their hands upon the head of the ram. And he slew it; and Moses took of the blood of it, and put it upon the tip of Aaron’s right ear, and upon the thumb of his right hand, and upon the great toe of his right foot. And he brought Aaron’s sons, and Moses put of the blood upon the tip of their right ear, and upon the thumbs of their right hands, and upon the great toes of their right feet: and Moses sprinkled the blood upon the altar round about. And he took the fat, and the rump, and all the fat that was upon the inwards, and the caul above the liver, and the two kidneys, and their fat, and the right shoulder: And out of the basket of unleavened bread, that was before the LORD, he took one unleavened cake, and a cake of oiled bread, and one wafer, and put them on the fat, and upon the right shoulder: And he put all upon Aaron’s hands, and upon his sons’ hands, and waved them for a wave offering before the LORD. And Moses took them from off their hands, and burnt them on the altar upon the burnt offering: they were consecrations for a sweet savour: it is an offering made by fire unto the LORD. (Lev. 8:14-28, KJV)
@@ -83,7 +83,7 @@
 
 ### (2) Priests (the tribe of Levi, the family of Aaron) – ministers of the Tabernacle, the Temple, and Worldwide Evangelization
 
-### (3) Levites (tribe of Levi) – servants of the Tabernacle, Temple, and World Evangelization (Worshipers, teachers, scribes, musicians, elders, judges)
+### (3) Levites (tribe of Levi) – servants of the Tabernacle, Temple, World Evangelization (Worship, teachers, Scribes, musicians, elders, judges)
 
 ### (4) The purpose of priests and Levites is to help solve spiritual problems (the power of sin, death and hell, Satan), to know and transmit the Word of God, the Covenant, and Christ (sacrifice, fulfillment of the Word of God)
 

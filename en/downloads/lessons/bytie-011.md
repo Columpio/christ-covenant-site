@@ -18,7 +18,7 @@
 
 #### (b) Rejection of the Word of God, the Covenant, Christ, the race of unbelief, the children of the devil (The daughters of men are descendants of Cain, the Cainites)
 
-#### (c) Wrong marriages (sons of God and daughters of men) are wrong. education, rejection of the Word of God, the Covenant, Christ (descendants)
+#### (c) Improper marriages (sons of God and daughters of men) – improper upbringing, rejection of the Word of God, the Covenant, Christ (descendants)
 
 ### (2) Angels – an explanation of the Word of God
 
@@ -30,7 +30,7 @@
 
 ### (3) Giants – an explanation of the Word of God
 
-#### (a) Giants – people with visible success outside the Word of God, the Covenant, and Christ, were born before and after the Flood. (Scientific confirmation, archeology – human remains from 3.5 to 5 meters, confirmation of the testimony of the Word of God) Gen. 6:4 (people), Acts 17:26, - Gen. 14:5,Num. 13:31-33,Deut. 2:10-11, 20; 3:11,1 Sam. 17:4,2 Sam. 21:16-22, - Isa. 14:9-15. (Rephaim, Zuzim, Emim – the name of the post-flood. giants)
+#### (a) Giants – people with visible success outside the Word of God, the Covenant, and Christ, were born before and after the Flood. (Scientific confirmation, archeology – human remains from 3.5 to 5 meters, confirmation of the testimony of the Word of God) Gen. 6:4 (people), Acts 17:26, - Gen. 14:5,Num. 13:31-33,Deut. 2:10-11, 20; 3:11,1 Sam. 17:4,2 Sam. 21:16-22, - Isa. 14:9-15. (Rephaim, Zuzim, Emim – the name of the post-flood giants)
 > There were giants in the earth in those days; and also after that, when the sons of God came in unto the daughters of men, and they bare children to them, the same became mighty men which were of old, men of renown. (Gen. 6:4, KJV)
 > And hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed, and the bounds of their habitation; (Acts 17:26, KJV)
 > And in the fourteenth year came Chedorlaomer, and the kings that were with him, and smote the Rephaims in Ashteroth Karnaim, and the Zuzims in Ham, and the Emims in Shaveh Kiriathaim, (Gen. 14:5, KJV)

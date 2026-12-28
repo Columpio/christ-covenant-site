@@ -91,7 +91,7 @@
 
 ### (3) The Gifts of the Holy Spirit – knowledge and transmission of the Covenant, Christ, the disciples, and Worldwide Evangelization
 
-### (4) The importance of testing gifts – conformity to the Word of God, the Covenant, to Christ
+### (4) The importance of testing gifts is conformity to the Word of God, the Covenant, and Christ
 
 ### (5) Understanding the actions of Satan – false gifts, deception, the assertion of heresy, the emphasis of human attention on external manifestations (mysticism), the wrong motivation of man (vanity, pride) Matt. 24:24,Rev. 13:13-14, - 1 John 4:1-2,1 Pet. 3:15,2 Cor. 13:5, -Rom. 10:9,Gal. 1:6-8
 > For there shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect. (Matt. 24:24, KJV)
@@ -156,7 +156,7 @@
 
 ### (1) The distribution of the gifts of the Holy Spirit is God's sovereignty and decision
 
-### (2) The importance of testing gifts – conformity to the Word of God, the Covenant, to Christ
+### (2) The importance of testing gifts is conformity to the Word of God, the Covenant, and Christ
 
 ### (3) Understanding Satan's actions – false gifts, deception, and the assertion of heresy
 
@@ -197,7 +197,7 @@
 
 ### (3) The Gifts of the Holy Spirit – knowledge and transmission of the Covenant, Christ, the disciples, and Worldwide Evangelization
 
-### (4) The importance of testing gifts – conformity to the Word of God, the Covenant, to Christ
+### (4) The importance of testing gifts is conformity to the Word of God, the Covenant, and Christ
 
 ### (5) Understanding the actions of Satan – false gifts, deception, the assertion of heresy, the emphasis of human attention on external manifestations (mysticism), the wrong motivation of man (vanity, pride) Matt. 24:24,Rev. 13:13-14, - 1 John 4:1-2,1 Pet. 3:15,2 Cor. 13:5, -Rom. 10:9,Gal. 1:6-8
 > For there shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect. (Matt. 24:24, KJV)

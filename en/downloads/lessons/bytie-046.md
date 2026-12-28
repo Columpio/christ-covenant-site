@@ -80,7 +80,7 @@
 ### (6) Gen. 26:23-25, - understanding the Word of God, the Covenant, Christ, the faith of Isaac
 > And he went up from thence to Beer-sheba. And the LORD appeared unto him the same night, and said, I am the God of Abraham thy father: fear not, for I am with thee, and will bless thee, and multiply thy seed for my servant Abraham’s sake. And he builded an altar there, and called upon the name of the LORD, and pitched his tent there: and there Isaac’s servants digged a well. (Gen. 26:23-25, KJV)
 
-### (7) Gen. 26:26-31, - approved. The Covenant, Christ (Abimelech, Ahuzab, Phichol)
+### (7) Gen. 26:26-31, - affirmation of the Covenant, of Christ (Abimelech, Ahuzab, Phichol)
 > Then Abimelech went to him from Gerar, and Ahuzzath one of his friends, and Phichol the chief captain of his army. And Isaac said unto them, Wherefore come ye to me, seeing ye hate me, and have sent me away from you? And they said, We saw certainly that the LORD was with thee: and we said, Let there be now an oath betwixt us, even betwixt us and thee, and let us make a covenant with thee; That thou wilt do us no hurt, as we have not touched thee, and as we have done unto thee nothing but good, and have sent thee away in peace: thou art now the blessed of the LORD. And he made them a feast, and they did eat and drink. And they rose up betimes in the morning, and sware one to another: and Isaac sent them away, and they departed from him in peace. (Gen. 26:26-31, KJV)
 
 #### (a) Abimilech is the acceptance of the Word of God, the Covenant, and Christ from Abraham. Gen. 21:32

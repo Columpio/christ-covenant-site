@@ -63,7 +63,7 @@
 
 #### (c) The importance of preserving the purity of the Word of God, the Covenant, and Christ. The consequence is the legacy of the earth, World Evangelization, the 1000th Kingdom
 
-### (4) Matt. 5:6, - those who thirst for truth (understanding the Word of God, the Covenant, Christ)
+### (4) Matt. 5:6, - those who thirst for truth (understanding the Word of God, the Covenant, and Christ)
 > Blessed are they which do hunger and thirst after righteousness: for they shall be filled. (Matt. 5:6, KJV)
 
 #### (a) The source of truth and truth is only the Word of God

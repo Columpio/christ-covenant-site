@@ -110,7 +110,7 @@
 
 ### (4) Correction of paragraph 3 of the Nicene-Constantinople Creed – a more precise explanation of the phrase "and became a Man", better than "and who became Man in the likeness of sinful flesh", the importance of understanding Jesus Christ as a Man from the beginning, understanding the Creation and Fall of the human race
 
-#### (a) Christ is divine and human. nature is inseparably united in one Person, without transformation or mixing (100% God and 100% Man, the priority of the Deity in Christ is the Holy, True God, and then Man)
+#### (a) Christ – The divine and human natures are inseparably united in one Person, without transformation or mixing (100% God and 100% Man, the priority of the Deity in Christ is the Holy, True God, and then Man)
 
 #### (b) The visible image of the Holy and Triune God, the fullness of the Godhead physically – the ability to see and understand God
 

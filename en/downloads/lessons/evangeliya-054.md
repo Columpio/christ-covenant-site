@@ -33,7 +33,7 @@
 
 #### (a) The divinity of Christ is the condemnation of any person, if Christ answered the accusers (all sinned) and legions of Angels (crushing any army or country), the Greatness and Omnipotence of the True and Holy God
 
-#### (b) Understanding the purpose of Christ's coming – to die for all the sins of all people, the fulfillment of the sentence of the Word of God, the redemption of humanity
+#### (b) Understanding the purpose of the coming of Christ – to die for all the sins of all people, the fulfillment of the sentence of the Word of God, the redemption of mankind
 
 ### (2) Christ will be beaten and spat on Isa. 50:6, - Matt. 26:67
 > I gave my back to the smiters, and my cheeks to them that plucked off the hair: I hid not my face from shame and spitting. (Isa. 50:6, KJV)
@@ -133,7 +133,7 @@
 > My lovers and my friends stand aloof from my sore; and my kinsmen stand afar off. (Ps. 38:11, KJV)
 > And many women were there beholding afar off, which followed Jesus from Galilee, ministering unto him: Among which was Mary Magdalene, and Mary the mother of James and Joses, and the mother of Zebedee’s children. (Matt. 27:55-56, KJV)
 
-#### (a) An understanding of the impossibility for a person to commit himself or to help God in the work of redemption and salvation of the human race
+#### (a) Understanding the impossibility for a person to commit himself or to help God in the work of redemption and salvation of the human race
 
 #### (b) Salvation – God's sovereignty and control. (God's will, God's plan and God's action)
 

@@ -72,7 +72,7 @@
 
 ### (3) Understanding the legal and illegal dissolution of marriage
 
-### (4) The importance of fulfilling one's destiny (the Gospel. marriage)
+### (4) The importance of fulfilling one's destiny (the blessing of marriage)
 
 ## 6) 1 Cor. 8, 10, - temptations, participation in idolatry
 

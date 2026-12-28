@@ -55,7 +55,7 @@
 ## 4) The importance of understanding salvation and rebirth in the Old Testament. (Rom. 10:9, - Who is Christ? The purpose of His visit?)
 > That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved. (Rom. 10:9, KJV)
 
-### (1) Acceptance of the Divinity of Christ Acts 26:4-7,Gal. 3:16-17, - Gen. 3:15; 49:10,Deut. 18:18,Isa. 7:14; 9:6, Ps. 110:1,Zech. 14:1-9, 9 (3-4,9, - The Lord will be King, the future. time), Mal. 3:1 (Jude 1:14)
+### (1) Acceptance of the Divinity of Christ Acts 26:4-7,Gal. 3:16-17, - Gen. 3:15; 49:10,Deut. 18:18,Isa. 7:14; 9:6, Ps. 110:1,Zech. 14:1-9, 9 (3-4,9, - The Lord will be King, future tense), Mal. 3:1 (Jude 1:14)
 > My manner of life from my youth, which was at the first among mine own nation at Jerusalem, know all the Jews; Which knew me from the beginning, if they would testify, that after the most straitest sect of our religion I lived a Pharisee. And now I stand and am judged for the hope of the promise made of God unto our fathers: Unto which promise our twelve tribes, instantly serving God day and night, hope to come. For which hope’s sake, king Agrippa, I am accused of the Jews. (Acts 26:4-7, KJV)
 > Now to Abraham and his seed were the promises made. He saith not, And to seeds, as of many; but as of one, And to thy seed, which is Christ. And this I say, that the covenant, that was confirmed before of God in Christ, the law, which was four hundred and thirty years after, cannot disannul, that it should make the promise of none effect. (Gal. 3:16-17, KJV)
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)

@@ -46,7 +46,7 @@
 ### (3) Deut. 16:18-20, - the importance of justice and right relationships among God's people
 > Judges and officers shalt thou make thee in all thy gates, which the LORD thy God giveth thee, throughout thy tribes: and they shall judge the people with just judgment. Thou shalt not wrest judgment; thou shalt not respect persons, neither take a gift: for a gift doth blind the eyes of the wise, and pervert the words of the righteous. That which is altogether just shalt thou follow, that thou mayest live, and inherit the land which the LORD thy God giveth thee. (Deut. 16:18-20, KJV)
 
-### (4) Deut. 16:21-22, - prohibition of any sign of idolatry. (Things that can lead to a violation of the Word of God, the Covenant, Christ)
+### (4) Deut. 16:21-22, - prohibition of any sign of idolatry (Things that can lead to a violation of the Word of God, the Covenant, Christ)
 > Thou shalt not plant thee a grove of any trees near unto the altar of the LORD thy God, which thou shalt make thee. Neither shalt thou set thee up any image; which the LORD thy God hateth. (Deut. 16:21-22, KJV)
 
 ## 4) Deut. 17, - affirmation of the Word of God, the Covenant, of Christ

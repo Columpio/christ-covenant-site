@@ -68,7 +68,7 @@
 ### (3) Rom. 7:21-23, - the importance of understanding the constant conflict between the spiritual and the carnal in the children of God (pleasure in the Law)
 > I find then a law, that, when I would do good, evil is present with me. For I delight in the law of God after the inward man: But I see another law in my members, warring against the law of my mind, and bringing me into captivity to the law of sin which is in my members. (Rom. 7:21-23, KJV)
 
-### (4) Rom. 7:24-25, - the importance of sanctification is understood. the impossibility of human perfection on earth in a physical body, the importance of resurrection from the dead, new bodies, the completion of salvation, the complete perfection of God's people (original appearance)
+### (4) Rom. 7:24-25, - the importance of sanctification, understanding the impossibility of human perfection on earth in a physical body, the importance of resurrection from the dead, new bodies, completion of salvation, the complete perfection of the people of God (original form)
 > O wretched man that I am! who shall deliver me from the body of this death? I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin. (Rom. 7:24-25, KJV)
 
 ## 4) Understanding Righteousness, Holiness, and Sanctification

@@ -58,7 +58,7 @@
 
 ### (12) The eldest son, working in the field – transmitting the Word of God, the Covenant, and Christ
 
-### (13) Sin. existence, the importance of the invisible, the understanding of God's sovereignty
+### (13) The sinful nature, the importance of the invisible, the understanding of God's sovereignty
 
 ## 4) Luke 17:7-10, - about an employee who came from the field
 > But which of you, having a servant plowing or feeding cattle, will say unto him by and by, when he is come from the field, Go and sit down to meat? And will not rather say unto him, Make ready wherewith I may sup, and gird thyself, and serve me, till I have eaten and drunken; and afterward thou shalt eat and drink? Doth he thank that servant because he did the things that were commanded him? I trow not. So likewise ye, when ye shall have done all those things which are commanded you, say, We are unprofitable servants: we have done that which was our duty to do. (Luke 17:7-10, KJV)

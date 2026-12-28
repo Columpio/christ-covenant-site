@@ -118,7 +118,7 @@
 
 #### (a) The power to convey the Word of God, the Covenant, Christ (preaching, result)
 
-#### (b) An opportunity to convey the Word of God, the Covenant, and Christ (desire, time, opportunity – a healed being, finances, health, wisdom)
+#### (b) The opportunity to convey the Word of God, the Covenant, Christ (desire, time, opportunity – a healed being, finances, health, wisdom)
 
 #### (c) Meetings, open doors for the transmission of the Word of God, the Covenant, Christ (Locations, preparation of disciples – acceptance of the Word of God) John 8:47
 > He that is of God heareth God’s words: ye therefore hear them not, because ye are not of God. (John 8:47, KJV)

@@ -34,7 +34,7 @@
 
 #### (b) The accomplishment of Worldwide Evangelization is God's use of the Church of Antioch, not the Church of Jerusalem.
 
-## 2) Acts 13-14, - transmission of the Word of God, the Covenant, Christ, 1st missive. journey. (Cyprus, Antioch, Iconium, Lystra, Derbe–Galatia, modern Southern Turkey, 46 A.D.)
+## 2) Acts 13-14, - transmission of the Word of God, the Covenant, Christ, the 1st missionary journey. (Cyprus, Antioch, Iconium, Lystra, Derbe–Galatia, modern Southern Turkey, 46 A.D.)
 
 ### (1) Acts 13:4, - God's use (teaching, preaching)
 > So they, being sent forth by the Holy Ghost, departed unto Seleucia; and from thence they sailed to Cyprus. (Acts 13:4, KJV)

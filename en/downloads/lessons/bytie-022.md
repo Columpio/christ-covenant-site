@@ -47,7 +47,7 @@
 > But the natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned. (1 Cor. 2:14, KJV)
 > But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance: against such there is no law. (Gal. 5:22-23, KJV)
 
-#### (c) Carnal believer (strong influence of the remnants of sin) – the cause is Emmanuel, weak knowledge and transmission of the Word of God, the Covenant, Christ, self-will, desire for the visible. 1 Cor. 3:1-4
+#### (c) Carnal believer (strong influence of remnants of sinful essence) – the reason is Emmanuel, weak knowledge and transmission of the Word of God, the Covenant, Christ, self-will, desire for the visible. 1 Cor. 3:1-4
 > And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, even as unto babes in Christ. I have fed you with milk, and not with meat: for hitherto ye were not able to bear it, neither yet now are ye able. For ye are yet carnal: for whereas there is among you envying, and strife, and divisions, are ye not carnal, and walk as men? For while one saith, I am of Paul; and another, I am of Apollos; are ye not carnal? (1 Cor. 3:1-4, KJV)
 
 ## 2) The importance of understanding Holiness and Righteousness
@@ -78,7 +78,7 @@
 > Follow peace with all men, and holiness, without which no man shall see the Lord: (Heb. 12:14, KJV)
 > According as he hath chosen us in him before the foundation of the world, that we should be holy and without blame before him in love: Having predestinated us unto the adoption of children by Jesus Christ to himself, according to the good pleasure of his will, (Eph. 1:4-5, KJV)
 
-#### (a) Impossibility of actual Holiness and Righteousness, i.e. the complete perfection of God's people on earth - the influence of the remnants of sin. noun (body), world, Satan Rom. 7:19-25,Jas. 3:2; 2:10
+#### (a) The impossibility of actual Holiness and Righteousness, i.e. the complete perfection of God's people on earth – the influence of the remnants of the sinful essence (body), the world, Satan Rom. 7:19-25,Jas. 3:2; 2:10
 > For the good that I would I do not: but the evil which I would not, that I do. Now if I do that I would not, it is no more I that do it, but sin that dwelleth in me. I find then a law, that, when I would do good, evil is present with me. For I delight in the law of God after the inward man: But I see another law in my members, warring against the law of my mind, and bringing me into captivity to the law of sin which is in my members. O wretched man that I am! who shall deliver me from the body of this death? I thank God through Jesus Christ our Lord. So then with the mind I myself serve the law of God; but with the flesh the law of sin. (Rom. 7:19-25, KJV)
 > For in many things we offend all. If any man offend not in word, the same is a perfect man, and able also to bridle the whole body. (Jas. 3:2, KJV)
 > For whosoever shall keep the whole law, and yet offend in one point, he is guilty of all. (Jas. 2:10, KJV)
@@ -103,12 +103,12 @@
 > Of which salvation the prophets have enquired and searched diligently, who prophesied of the grace that should come unto you: Searching what, or what manner of time the Spirit of Christ which was in them did signify, when it testified beforehand the sufferings of Christ, and the glory that should follow. (1 Pet. 1:10-11, KJV)
 > To him give all the prophets witness, that through his name whosoever believeth in him shall receive remission of sins. (Acts 10:43, KJV)
 
-#### (b) Rom. 4:9-11,Gen. 20:7,Gal. 3:16-17, - Abraham is wrong. actions
+#### (b) Rom. 4:9-11,Gen. 20:7,Gal. 3:16-17, - Abraham, wrong actions
 > Cometh this blessedness then upon the circumcision only, or upon the uncircumcision also? for we say that faith was reckoned to Abraham for righteousness. How was it then reckoned? when he was in circumcision, or in uncircumcision? Not in circumcision, but in uncircumcision. And he received the sign of circumcision, a seal of the righteousness of the faith which he had yet being uncircumcised: that he might be the father of all them that believe, though they be not circumcised; that righteousness might be imputed unto them also: (Rom. 4:9-11, KJV)
 > Now therefore restore the man his wife; for he is a prophet, and he shall pray for thee, and thou shalt live: and if thou restore her not, know thou that thou shalt surely die, thou, and all that are thine. (Gen. 20:7, KJV)
 > Now to Abraham and his seed were the promises made. He saith not, And to seeds, as of many; but as of one, And to thy seed, which is Christ. And this I say, that the covenant, that was confirmed before of God in Christ, the law, which was four hundred and thirty years after, cannot disannul, that it should make the promise of none effect. (Gal. 3:16-17, KJV)
 
-#### (c) 2 Pet. 1:21,Acts 2:29-32,Rom. 4:6-8, - David is wrong. actions
+#### (c) 2 Pet. 1:21,Acts 2:29-32,Rom. 4:6-8, - David, wrong actions
 > For the prophecy came not in old time by the will of man: but holy men of God spake as they were moved by the Holy Ghost. (2 Pet. 1:21, KJV)
 > Men and brethren, let me freely speak unto you of the patriarch David, that he is both dead and buried, and his sepulchre is with us unto this day. Therefore being a prophet, and knowing that God had sworn with an oath to him, that of the fruit of his loins, according to the flesh, he would raise up Christ to sit on his throne; He seeing this before spake of the resurrection of Christ, that his soul was not left in hell, neither his flesh did see corruption. This Jesus hath God raised up, whereof we all are witnesses. (Acts 2:29-32, KJV)
 > Even as David also describeth the blessedness of the man, unto whom God imputeth righteousness without works, Saying, Blessed are they whose iniquities are forgiven, and whose sins are covered. Blessed is the man to whom the Lord will not impute sin. (Rom. 4:6-8, KJV)
@@ -140,7 +140,7 @@
 > And for their sakes I sanctify myself, that they also might be sanctified through the truth. (John 17:19, KJV)
 > I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing. (John 15:5, KJV)
 
-### (2) Sanctification, the transformation of man, is not a condition, but a consequence of salvation (the impossibility of completely getting rid of the influence of the remnants of sinful nature, the world and Satan), a constant reminder of the importance of Christ (the complete completion of man's sanctification in Central Asia, resurrection from the dead, a new glorified body)
+### (2) Sanctification, the transformation of man, is not a condition, but a consequence of salvation (the impossibility of completely getting rid of the influence of the remnants of sinful essence, the world and Satan), a constant reminder of the importance of Christ (the complete completion of man's sanctification in Central Asia, resurrection from the dead, a new glorified body)
 
 ## 5) Understanding the method of human formation
 

@@ -97,7 +97,7 @@
 > And out of the ground made the LORD God to grow every tree that is pleasant to the sight, and good for food; the tree of life also in the midst of the garden, and the tree of knowledge of good and evil. (Gen. 2:9, KJV)
 > And the LORD God commanded the man, saying, Of every tree of the garden thou mayest freely eat: But of the tree of the knowledge of good and evil, thou shalt not eat of it: for in the day that thou eatest thereof thou shalt surely die. (Gen. 2:16-17, KJV)
 
-#### (b) The importance of understanding the meaning of a person's choice – acceptance or rejection of God's Word. Of the Covenant, of Christ Deut. 30:19
+#### (b) The importance of understanding the meaning of a person's choice – acceptance or rejection of the Word of God, the Covenant, Christ Deut. 30:19
 > I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live: (Deut. 30:19, KJV)
 
 ### (8) Christ as the will of God

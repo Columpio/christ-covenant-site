@@ -28,7 +28,7 @@
 
 ### (7) Num. 10, - the importance of the trumpet call. (Destiny is a constant call to fulfill the Word of God)
 
-## 3) Num. 11-16, - opposition to the Word of God, the Covenant, Christ, Worldwide Evangelization
+## 3) Num. 11-16, - opposition to the Word of God, the Covenant, Christ, World Evangelization
 
 ### (1) Num. 11, - insufficiency of manna (The Word of God, the Covenant, Christ)
 
@@ -46,7 +46,7 @@
 
 ### (2) Num. 18, - understanding the economics of Central Asia
 
-### (3) Num. 19, - understanding the uniqueness of the victim for the victim. human
+### (3) Num. 19, - understanding the uniqueness of sacrifice for human purification
 
 ## 5) Num. 20-25, 31, - inaccurate fulfillment of the Word of God, the Covenant, of Christ
 

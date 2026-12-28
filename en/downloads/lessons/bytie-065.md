@@ -85,7 +85,7 @@
 
 #### (b) Being in heaven – the importance of understanding spiritual reality (the eternity of the invisible, the temporality of the earthly)
 
-#### (c) Hallowed be Thy name – the glorification of God (to make known), the knowledge and transmission of the Word of God, the Covenant, Christ, faith and service to God. (Understanding: Who is Xp?The purpose of His visit?What is His will?)
+#### (c) Hallowed be Thy name – the glorification of God (to make known), the knowledge and transmission of the Word of God, the Covenant, Christ, faith and service to God. (Understanding: Who is Christ?The purpose of His visit?What is His will?)
 
 ### (2) Matt. 6:10, - knowledge and transmission of the Covenant, Christ, Worldwide Evangelization, disciples
 > Thy kingdom come. Thy will be done in earth, as it is in heaven. (Matt. 6:10, KJV)

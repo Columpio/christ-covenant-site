@@ -42,7 +42,7 @@
 
 #### (a) Only Kings, Priests, and Prophets, not all of God's people
 
-#### (b) God's step–by-step action - acceptance of salvation, baptism, etc., the effect of the gifts of the Holy Spirit, except for the gift of "other tongues" Judg. 3:10; 11:29,1 Sam. 10:9-10; 16:13,Isa. 61:1,Luke 2:25
+#### (b) The step–by-step action of God - the acceptance of salvation, the baptism of the Holy Spirit, the action of the gifts of the Holy Spirit, except for the gift of "other tongues" Judg. 3:10; 11:29,1 Sam. 10:9-10; 16:13,Isa. 61:1,Luke 2:25
 > And the Spirit of the LORD came upon him, and he judged Israel, and went out to war: and the LORD delivered Chushan-rishathaim king of Mesopotamia into his hand; and his hand prevailed against Chushan-rishathaim. (Judg. 3:10, KJV)
 > Then the Spirit of the LORD came upon Jephthah, and he passed over Gilead, and Manasseh, and passed over Mizpeh of Gilead, and from Mizpeh of Gilead he passed over unto the children of Ammon. (Judg. 11:29, KJV)
 > And it was so, that when he had turned his back to go from Samuel, God gave him another heart: and all those signs came to pass that day. And when they came thither to the hill, behold, a company of prophets met him; and the Spirit of God came upon him, and he prophesied among them. (1 Sam. 10:9-10, KJV)
@@ -76,17 +76,17 @@
 
 ### (1) Acts 2, - acceptance of the Word of God, the Covenant, Christ, (Jn.), there is no imposition
 
-### (2) Acts 8:12, 14-17, - acceptance of the Word of God, the Covenant, of Christ, (no jn. yaz.),
+### (2) Acts 8:12, 14-17, - acceptance of the Word of God, the Covenant, Christ, (no jn.), laying on
 > But when they believed Philip preaching the things concerning the kingdom of God, and the name of Jesus Christ, they were baptized, both men and women. (Acts 8:12, KJV)
 > Now when the apostles which were at Jerusalem heard that Samaria had received the word of God, they sent unto them Peter and John: Who, when they were come down, prayed for them, that they might receive the Holy Ghost: (For as yet he was fallen upon none of them: only they were baptized in the name of the Lord Jesus.) Then laid they their hands on them, and they received the Holy Ghost. (Acts 8:14-17, KJV)
 
-### (3) Acts 8:39, - acceptance of the Word of God, the Covenant, Christ, (no John), no.
+### (3) Acts 8:39, - acceptance of the Word of God, the Covenant, Christ, (no John), no laying on
 > And when they were come up out of the water, the Spirit of the Lord caught away Philip, that the eunuch saw him no more: and he went on his way rejoicing. (Acts 8:39, KJV)
 
 ### (4) Acts 9:17, - acceptance of the Word of God, the Covenant, Christ, (no jn.), laying on
 > And Ananias went his way, and entered into the house; and putting his hands on him said, Brother Saul, the Lord, even Jesus, that appeared unto thee in the way as thou camest, hath sent me, that thou mightest receive thy sight, and be filled with the Holy Ghost. (Acts 9:17, KJV)
 
-### (5) Acts 10:44; 11:17 (11:17), - acceptance of the Word of God, the Covenant, of Christ, (Jn.
+### (5) Acts 10:44; 11:17 (11:17), - acceptance of the Word of God, the Covenant, Christ, (Jn. yaz.), there is no imposition
 > While Peter yet spake these words, the Holy Ghost fell on all them which heard the word. (Acts 10:44, KJV)
 > Forasmuch then as God gave them the like gift as he did unto us, who believed on the Lord Jesus Christ; what was I, that I could withstand God? (Acts 11:17, KJV)
 
@@ -179,7 +179,7 @@
 
 ### (1) Rejection of the Word of God, the Covenant, and Christ – there is no salvation and no baptism of the Holy Spirit
 
-### (2) The rejection of the destiny of God's people has its own motives. (Knowledge, transmission of the Word of God, the Covenant, Christ, the Disciples, Worldwide Evangelization, the Coming of Christ)
+### (2) The rejection of the destiny of God's people has its own motives. (Knowledge, transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization, the coming of Christ)
 
 ### (3) Prayer for the Baptism of the Holy Spirit is a 100% answer, faith. Luke 11:11-13. (Simplicity, not mysticism – a requirement of other languages, a violation of the Word of God)
 > If a son shall ask bread of any of you that is a father, will he give him a stone? or if he ask a fish, will he for a fish give him a serpent? Or if he shall ask an egg, will he offer him a scorpion? If ye then, being evil, know how to give good gifts unto your children: how much more shall your heavenly Father give the Holy Spirit to them that ask him? (Luke 11:11-13, KJV)

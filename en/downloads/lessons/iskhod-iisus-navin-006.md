@@ -57,7 +57,7 @@
 
 #### (c) The Red Sea is the prototype of the Water Baptism of N.Z. (The Baptism of Moses is the prototype of the Baptism of Christ, the Baptism in the cloud is the prototype of the Baptism of the Holy Spirit)
 
-### (2) Ex. 15-17, is God's decision phys. and the spiritual needs of man
+### (2) Ex. 15-17, is God's solution to man's physical and spiritual needs
 
 #### (a) Manna, the heavenly bread, is the Word of God, Christ. John 6:31-35
 > Our fathers did eat manna in the desert; as it is written, He gave them bread from heaven to eat. Then Jesus said unto them, Verily, verily, I say unto you, Moses gave you not that bread from heaven; but my Father giveth you the true bread from heaven. For the bread of God is he which cometh down from heaven, and giveth life unto the world. Then said they unto him, Lord, evermore give us this bread. And Jesus said unto them, I am the bread of life: he that cometh to me shall never hunger; and he that believeth on me shall never thirst. (John 6:31-35, KJV)
@@ -121,7 +121,7 @@
 
 ### (2) The purpose of the desert is to prepare for the transmission of the Covenant, Christ (teaching)
 
-#### (a) Ex. 14:10-12; 15:24; 16:2-3; 17:1-4, - rejection of the Word of God, the Covenant, of Christ
+#### (a) Ex. 14:10-12; 15:24; 16:2-3; 17:1-4, - rejection of the Word of God, the Covenant, Christ
 > And when Pharaoh drew nigh, the children of Israel lifted up their eyes, and, behold, the Egyptians marched after them; and they were sore afraid: and the children of Israel cried out unto the LORD. And they said unto Moses, Because there were no graves in Egypt, hast thou taken us away to die in the wilderness? wherefore hast thou dealt thus with us, to carry us forth out of Egypt? Is not this the word that we did tell thee in Egypt, saying, Let us alone, that we may serve the Egyptians? For it had been better for us to serve the Egyptians, than that we should die in the wilderness. (Ex. 14:10-12, KJV)
 > And the people murmured against Moses, saying, What shall we drink? (Ex. 15:24, KJV)
 > And the whole congregation of the children of Israel murmured against Moses and Aaron in the wilderness: And the children of Israel said unto them, Would to God we had died by the hand of the LORD in the land of Egypt, when we sat by the flesh pots, and when we did eat bread to the full; for ye have brought us forth into this wilderness, to kill this whole assembly with hunger. (Ex. 16:2-3, KJV)

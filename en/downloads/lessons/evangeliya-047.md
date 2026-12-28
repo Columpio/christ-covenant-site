@@ -8,7 +8,7 @@
 
 #### (a) To glorify – to make known
 
-#### (b) Glorification is God's action, God's sovereignty, and a sign. time
+#### (b) Glorification – God's action, God's sovereignty, time schedule
 
 #### (c) The glorification of Christ and God – the knowledge of Christ and God, the understanding of God's will, the Sacrifice and the Feat of Christ
 
@@ -127,7 +127,7 @@
 ## 3) John 17:20-26, - understanding the Word of God, the Covenant, Christ, understanding the will of God
 > Neither pray I for these alone, but for them also which shall believe on me through their word; That they all may be one; as thou, Father, art in me, and I in thee, that they also may be one in us: that the world may believe that thou hast sent me. And the glory which thou gavest me I have given them; that they may be one, even as we are one: I in them, and thou in me, that they may be made perfect in one; and that the world may know that thou hast sent me, and hast loved them, as thou hast loved me. Father, I will that they also, whom thou hast given me, be with me where I am; that they may behold my glory, which thou hast given me: for thou lovedst me before the foundation of the world. O righteous Father, the world hath not known thee: but I have known thee, and these have known that thou hast sent me. And I have declared unto them thy name, and will declare it: that the love wherewith thou hast loved me may be in them, and I in them. (John 17:20-26, KJV)
 
-### (1) John 17:20-23, - affirmation of God's Word, Covenant, Xp, understanding of God's will
+### (1) John 17:20-23, - affirmation of the Word of God, the Covenant, Christ, understanding the will of God
 > Neither pray I for these alone, but for them also which shall believe on me through their word; That they all may be one; as thou, Father, art in me, and I in thee, that they also may be one in us: that the world may believe that thou hast sent me. And the glory which thou gavest me I have given them; that they may be one, even as we are one: I in them, and thou in me, that they may be made perfect in one; and that the world may know that thou hast sent me, and hast loved them, as thou hast loved me. (John 17:20-23, KJV)
 
 #### (a) The importance of Emmanuel is the knowledge and transmission of the Word of God, the Covenant, and Christ (Christ's prayer for believers, understanding the will of God)
@@ -135,7 +135,7 @@
 #### (b) The importance of understanding the love of God for the people of God – The Sacrifice and Labor of Christ, redemption and salvation. Rom. 5:8
 > But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us. (Rom. 5:8, KJV)
 
-### (2) John 17:24-26, - affirmation of God's Word, Covenant, Xp, understanding of God's will
+### (2) John 17:24-26, - affirmation of the Word of God, the Covenant, Christ, understanding the will of God
 > Father, I will that they also, whom thou hast given me, be with me where I am; that they may behold my glory, which thou hast given me: for thou lovedst me before the foundation of the world. O righteous Father, the world hath not known thee: but I have known thee, and these have known that thou hast sent me. And I have declared unto them thy name, and will declare it: that the love wherewith thou hast loved me may be in them, and I in them. (John 17:24-26, KJV)
 
 #### (a) Eternity with Christ is God's will for God's people

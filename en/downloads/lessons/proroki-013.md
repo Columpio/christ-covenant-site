@@ -65,7 +65,7 @@
 
 #### (a) Empires – secular order and civilization, communication between peoples, the possibility of learning and transmitting the Word of God, the Covenant, and Christ
 
-#### (b) The location of all empires near Canaan (modern Israel), the possibility of knowing and transmitting the Word of God, the Covenant, Christ, and God's plan. (Sumerian, Egyptian, Assyrian, Babylonian, Medo-Persian, Greek and Roman Empires – historical facts)
+#### (b) The location of all empires near Canaan (modern Israel), the possibility of learning and transmitting the Word of God, the Covenant, Christ, and God's plan. (Sumerian, Egyptian, Assyrian, Babylonian, Medo-Persian, Greek and Roman Empires – historical facts)
 
 ## 4) Dan. 6, - transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization 1 Tim. 2:4
 > Who will have all men to be saved, and to come unto the knowledge of the truth. (1 Tim. 2:4, KJV)

@@ -24,7 +24,7 @@
 
 ## 2) Acts 26, - the importance of properly understanding the Word of God, the Covenant, and Christ
 
-### (1) Acts 26:1-7, - understanding the Word of God, the Covenant, and Christ (the importance of coming XR)
+### (1) Acts 26:1-7, - understanding the Word of God, the Covenant, and Christ (the importance of Christ's coming)
 > Then Agrippa said unto Paul, Thou art permitted to speak for thyself. Then Paul stretched forth the hand, and answered for himself: I think myself happy, king Agrippa, because I shall answer for myself this day before thee touching all the things whereof I am accused of the Jews: Especially because I know thee to be expert in all customs and questions which are among the Jews: wherefore I beseech thee to hear me patiently. My manner of life from my youth, which was at the first among mine own nation at Jerusalem, know all the Jews; Which knew me from the beginning, if they would testify, that after the most straitest sect of our religion I lived a Pharisee. And now I stand and am judged for the hope of the promise made of God unto our fathers: Unto which promise our twelve tribes, instantly serving God day and night, hope to come. For which hope’s sake, king Agrippa, I am accused of the Jews. (Acts 26:1-7, KJV)
 
 ### (2) Acts 26:8-11, - non-acceptance of Jesus of Nazareth as Christ
@@ -70,7 +70,7 @@
 #### (a) Acts 28:17-23, - transmission of the Word of God, the Covenant, Christ (believers)
 > And it came to pass, that after three days Paul called the chief of the Jews together: and when they were come together, he said unto them, Men and brethren, though I have committed nothing against the people, or customs of our fathers, yet was I delivered prisoner from Jerusalem into the hands of the Romans. Who, when they had examined me, would have let me go, because there was no cause of death in me. But when the Jews spake against it, I was constrained to appeal unto Cæsar; not that I had ought to accuse my nation of. For this cause therefore have I called for you, to see you, and to speak with you: because that for the hope of Israel I am bound with this chain. And they said unto him, We neither received letters out of Judæa concerning thee, neither any of the brethren that came shewed or spake any harm of thee. But we desire to hear of thee what thou thinkest: for as concerning this sect, we know that every where it is spoken against. And when they had appointed him a day, there came many to him into his lodging; to whom he expounded and testified the kingdom of God, persuading them concerning Jesus, both out of the law of Moses, and out of the prophets, from morning till evening. (Acts 28:17-23, KJV)
 
-#### (b) Acts 28:24-29, - acceptance, non-acceptance of the Covenant, Xp, the right to choose. (The importance of V.Z.'s Writings, the importance of the Gentiles – God's plan)
+#### (b) Acts 28:24-29, - acceptance, non-acceptance of the Covenant, Christ, the right to choose. (The importance of V.Z.'s Writings, the importance of the Gentiles – God's plan)
 > And some believed the things which were spoken, and some believed not. And when they agreed not among themselves, they departed, after that Paul had spoken one word, Well spake the Holy Ghost by Esaias the prophet unto our fathers, Saying, Go unto this people, and say, Hearing ye shall hear, and shall not understand; and seeing ye shall see, and not perceive: For the heart of this people is waxed gross, and their ears are dull of hearing, and their eyes have they closed; lest they should see with their eyes, and hear with their ears, and understand with their heart, and should be converted, and I should heal them. Be it known therefore unto you, that the salvation of God is sent unto the Gentiles, and that they will hear it. And when he had said these words, the Jews departed, and had great reasoning among themselves. (Acts 28:24-29, KJV)
 
 #### (c) Acts 28:30-31, - transmission of the Word of God, the Covenant, Christ, the importance of teaching
@@ -89,9 +89,9 @@
 > And when Saul was come to Jerusalem, he assayed to join himself to the disciples: but they were all afraid of him, and believed not that he was a disciple. But Barnabas took him, and brought him to the apostles, and declared unto them how he had seen the Lord in the way, and that he had spoken to him, and how he had preached boldly at Damascus in the name of Jesus. And he was with them coming in and going out at Jerusalem. And he spake boldly in the name of the Lord Jesus, and disputed against the Grecians: but they went about to slay him. Which when the brethren knew, they brought him down to Cæsarea, and sent him forth to Tarsus. (Acts 9:26-30, KJV)
 > And it came to pass, that, when I was come again to Jerusalem, even while I prayed in the temple, I was in a trance; And saw him saying unto me, Make haste, and get thee quickly out of Jerusalem: for they will not receive thy testimony concerning me. And I said, Lord, they know that I imprisoned and beat in every synagogue them that believed on thee: And when the blood of thy martyr Stephen was shed, I also was standing by, and consenting unto his death, and kept the raiment of them that slew him. And he said unto me, Depart: for I will send thee far hence unto the Gentiles. (Acts 22:17-21, KJV)
 
-### (5) 41 A.D. – Peter's calling to the preaching of the Gentiles. (Acts 10)
+### (5) 41 A.D. – Peter's calling to preach to the Gentiles (Acts 10)
 
-### (6) 42 A.D. – the beginning of the ministry of Barnabas and Paul the Gentile, Antioch (Syria), the birth of the Antiochian Church (Acts 11:19-26)
+### (6) 42 A.D. – the beginning of the ministry of Barnabas and Paul to the Gentiles, Antioch (Syria), the birth of the Antiochian Church (Acts 11:19-26)
 > Now they which were scattered abroad upon the persecution that arose about Stephen travelled as far as Phenice, and Cyprus, and Antioch, preaching the word to none but unto the Jews only. And some of them were men of Cyprus and Cyrene, which, when they were come to Antioch, spake unto the Grecians, preaching the Lord Jesus. And the hand of the Lord was with them: and a great number believed, and turned unto the Lord. Then tidings of these things came unto the ears of the church which was in Jerusalem: and they sent forth Barnabas, that he should go as far as Antioch. Who, when he came, and had seen the grace of God, was glad, and exhorted them all, that with purpose of heart they would cleave unto the Lord. For he was a good man, and full of the Holy Ghost and of faith: and much people was added unto the Lord. Then departed Barnabas to Tarsus, for to seek Saul: And when he had found him, he brought him unto Antioch. And it came to pass, that a whole year they assembled themselves with the church, and taught much people. And the disciples were called Christians first in Antioch. (Acts 11:19-26, KJV)
 
 ### (7) 44 A.D. – Paul's second visit to Jerusalem, death of Ap. James by Herod Agrippa, grandson of Herod the Great (Acts 12)
@@ -119,7 +119,7 @@
 
 ### (15) 54-58 A.D. – the third missionary journey of Paul, modern Southern Turkey, Greece, Syria (Acts 18-21)
 
-### (16) 58-60 A.D. – visit to Jerusalem, arrest and witness. before the Jews, imprisonment in Caesarea, testimony before Festus and King Agrippa, appeal to Caesar (Acts 21-26)
+### (16) 58-60 A.D. – visit to Jerusalem, arrest and testimony before the Jews, imprisonment in Caesarea, testimony before Festus and King Agrippa, appeal to Caesar (Acts 21-26)
 
 ### (17) A.D. 60-63 – voyage to Rome, wintering in Malta, first imprisonment in Rome under house arrest, first trial, acquitted by Nero, release of the Apostle Paul (Acts 27-28)
 

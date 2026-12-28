@@ -98,18 +98,18 @@
 ### (1) Rev. 20:1-3, - the imprisonment of Satan, the 1000th Kingdom of Christ on earth
 > And I saw an angel come down from heaven, having the key of the bottomless pit and a great chain in his hand. And he laid hold on the dragon, that old serpent, which is the Devil, and Satan, and bound him a thousand years, And cast him into the bottomless pit, and shut him up, and set a seal upon him, that he should deceive the nations no more, till the thousand years should be fulfilled: and after that he must be loosed a little season. (Rev. 20:1-3, KJV)
 
-#### (a) S. was overthrown from the Kingdom of N. to the heavenly kingdom. Ezek. 28:12-16,Eph. 6:12
+#### (a) Satan has been cast out of the Kingdom of Heaven. Ezek. 28:12-16,Eph. 6:12
 > Son of man, take up a lamentation upon the king of Tyrus, and say unto him, Thus saith the Lord GOD; Thou sealest up the sum, full of wisdom, and perfect in beauty. Thou hast been in Eden the garden of God; every precious stone was thy covering, the sardius, topaz, and the diamond, the beryl, the onyx, and the jasper, the sapphire, the emerald, and the carbuncle, and gold: the workmanship of thy tabrets and of thy pipes was prepared in thee in the day that thou wast created. Thou art the anointed cherub that covereth; and I have set thee so: thou wast upon the holy mountain of God; thou hast walked up and down in the midst of the stones of fire. Thou wast perfect in thy ways from the day that thou wast created, till iniquity was found in thee. By the multitude of thy merchandise they have filled the midst of thee with violence, and thou hast sinned: therefore I will cast thee as profane out of the mountain of God: and I will destroy thee, O covering cherub, from the midst of the stones of fire. (Ezek. 28:12-16, KJV)
 > For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high places. (Eph. 6:12, KJV)
 
-#### (b) C. is cast down from heaven to earth. Rev. 12:9,Isa. 14:12-14
+#### (b) Satan has been cast down from heaven to earth. Rev. 12:9,Isa. 14:12-14
 > And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him. (Rev. 12:9, KJV)
 > How art thou fallen from heaven, O Lucifer, son of the morning! how art thou cut down to the ground, which didst weaken the nations! For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north: I will ascend above the heights of the clouds; I will be like the most High. (Isa. 14:12-14, KJV)
 
-#### (c) C. is imprisoned in the abyss (part of hell) for 1000 years. Rev. 20:1-3
+#### (c) Satan is imprisoned in the abyss (part of hell) for 1000 years. Rev. 20:1-3
 > And I saw an angel come down from heaven, having the key of the bottomless pit and a great chain in his hand. And he laid hold on the dragon, that old serpent, which is the Devil, and Satan, and bound him a thousand years, And cast him into the bottomless pit, and shut him up, and set a seal upon him, that he should deceive the nations no more, till the thousand years should be fulfilled: and after that he must be loosed a little season. (Rev. 20:1-3, KJV)
 
-#### (d) S. was thrown into the lake of Fire. Rev. 20:10,Matt. 25:41
+#### (d) Satan is thrown into the lake of fire. Rev. 20:10,Matt. 25:41
 > And the devil that deceived them was cast into the lake of fire and brimstone, where the beast and the false prophet are, and shall be tormented day and night for ever and ever. (Rev. 20:10, KJV)
 > Then shall he say also unto them on the left hand, Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels: (Matt. 25:41, KJV)
 

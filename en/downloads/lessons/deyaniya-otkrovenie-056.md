@@ -122,7 +122,7 @@
 
 ## 4) The correct application of measures of influence
 
-### (1) The importance of understanding the legitimate application of ecclesiastical measures of influence is a measure of human misconduct. (The authority of the presbyter is the purity of teaching and the conduct of divine Services.)
+### (1) The importance of understanding the legitimate application of ecclesiastical measures of influence is a measure of human misconduct. (The authority of the presbyter is the purity of teaching and the conduct of Worship)
 
 ### (2) The importance of the correct motives for applying ecclesiastical measures of influence is awareness of the problem and correction of man (The problem of vanity and the desire for domination over the people of God)
 
@@ -184,7 +184,7 @@
 
 #### (b) The participation of God's people at the Last Judgment by God
 
-#### (c) The condemnation of every creation that has chosen eternal life outside of the Word of God, outside of God (S. and fallen angels, sinners)
+#### (c) The condemnation of every creation that has chosen eternal life outside of the Word of God, outside of God (Satan and fallen angels, sinners)
 
 #### (d) The importance of fulfilling the destiny of God's people – the knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, and Worldwide Evangelization
 

@@ -147,13 +147,13 @@
 
 ## Conclusion:
 
-### (1) Love for the Word of God, the Covenant, Christ – love for God. John 1:1, 14, 18
+### (1) Love for the Word of God, the Covenant, and Christ is love for God. John 1:1, 14, 18
 > In the beginning was the Word, and the Word was with God, and the Word was God. (John 1:1, KJV)
 > And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth. (John 1:14, KJV)
 > No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him. (John 1:18, KJV)
 
-### (2) Understanding the Word of God, the Covenant, Christ – understanding God
+### (2) Understanding the Word of God, the Covenant, and Christ – understanding God
 
-### (3) Acceptance (obedience) The Words of God, the Covenant, Christ – the acceptance of God
+### (3) Acceptance (obedience) The Word of God, the Covenant, Christ – acceptance of God
 
-### (4) The action of Satan is to resist, distort the Word of God (the right to choose a person)
+### (4) The act of Satan is to resist, to distort the Word of God (man's right to choose)

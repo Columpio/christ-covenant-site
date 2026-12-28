@@ -2,7 +2,7 @@
 
 ## 1) The Book of Leviticus – Understanding the Priesthood and Worship
 
-### (1) 1 Pet. 2:9, - the status of God's people in N.Z. (royal. the priesthood)
+### (1) 1 Pet. 2:9, - the status of God's people in N.Z. (royal priesthood)
 > But ye are a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light: (1 Pet. 2:9, KJV)
 
 ### (2) Understanding the purpose of God's people - preserving and transmitting the Word of God, the Covenant, Christ, Canaan - World Evangelism (Church) Rom. 3:2 Gen. 1:27; 2:7, 17 (Gen. 3:1-7, - Rom. 5:12; 6:23,Eph. 2:2), - Gen. 3:15, 21
@@ -49,31 +49,31 @@
 
 ### (1) Purity of Worship is the perfect Sacrifice, Christ
 
-### (2) The purity of human nutrition is the right, wrong food. (Purity of the Word of God, the Covenant, Christ – understanding false teachings, distortion. The Word of God)
+### (2) The purity of human nutrition is the right, wrong food. (Purity of the Word of God, the Covenant, Christ – understanding false teachings, distortion of the Word of God)
 
 ### (3) Human Purity – acceptance, non-acceptance of the Word of God, the Covenant, and Christ (The importance of Worldwide Evangelization is the knowledge and transmission of the Word of God, the Covenant, and Christ) Acts 10
 
 ## 5) Lev. 13-14, - the importance of understanding the problem of human leprosy
 
-### (1) Leprosy is the infection of a person's sin and transgressions (sin. is.)
+### (1) Leprosy is the penetration of a person's sin and transgressions (sinful essence)
 
 ### (2) Leprosy – the impossibility of healing by human means
 
-### (3) The solution is communication with the priest, the type of Christ, reflection on the Word of God, the Covenant, Christ, understanding the Sacrifice of Christ
+### (3) The solution is communication with the priest, the prototype of Christ, reflection on the Word of God, the Covenant, Christ, understanding the Sacrifice of Christ
 
 ## 6) Lev. 12, 15, - the importance of understanding the natural impurity of man
 
-### (1) Effluence is the natural impurity of man, it is impossible. control
+### (1) Expiration is a natural impurity of a person, the impossibility of control
 
 ### (2) The solution is reasoning over the Word of God, understanding the Sacrifice of Christ
 
-## 7) Lev. 16, - the importance of understanding the Word of God, the Covenant, and Christ (the day of purification.)
+## 7) Lev. 16, - the importance of understanding the Word of God, the Covenant, and Christ (day of purification)
 
 ### (1) The High Priest, the prototype of Christ, is the only Mediator and Intercessor of God's people who is constantly in the presence of God.
 
 ### (2) The importance of Sacrifice (payment) is a legitimate right and opportunity to intercede for the people of God, the ministry of Christ
 
-### (3) The priest's primary need for Sacrifice (Christ), understanding the problem of original sin and sin. entities
+### (3) The priest's primary need for Sacrifice (Christ), understanding the problem of original sin and sinful essence
 
 ### (4) The scapegoat is the destruction and removal of the sins of God's people
 
@@ -123,7 +123,7 @@
 
 ## 15) Lev. 27, - The importance of understanding financial service
 
-### (1) Vows and Tithes are a serious attitude towards the Word of God, the Covenant, and Christ
+### (1) Vows and tithes are a serious attitude towards the Word of God, the Covenant, and Christ
 
 ### (2) The importance of conveying the Word of God, the Covenant, Christ, the purpose
 

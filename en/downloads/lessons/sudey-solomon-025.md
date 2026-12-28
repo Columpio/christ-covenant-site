@@ -126,7 +126,7 @@
 ### (4) Eccl. 9:13-18, - superiority and disregard of God's wisdom
 > This wisdom have I seen also under the sun, and it seemed great unto me: There was a little city, and few men within it; and there came a great king against it, and besieged it, and built great bulwarks against it: Now there was found in it a poor wise man, and he by his wisdom delivered the city; yet no man remembered that same poor man. Then said I, Wisdom is better than strength: nevertheless the poor man’s wisdom is despised, and his words are not heard. The words of wise men are heard in quiet more than the cry of him that ruleth among fools. Wisdom is better than weapons of war: but one sinner destroyeth much good. (Eccl. 9:13-18, KJV)
 
-#### (a) The knowledge and transmission of the Word of God. The Covenant. Christ is God's wisdom, God's salvation and blessing for a person or a nation
+#### (a) The knowledge and transmission of the Word of God, the Covenant, Christ – God's wisdom, God's salvation and blessing for a person or a nation
 
 #### (b) Non–acceptance (rejection) of the Word of God, the Covenant, Christ - one who has erred (Adam's example), understanding the consequences
 

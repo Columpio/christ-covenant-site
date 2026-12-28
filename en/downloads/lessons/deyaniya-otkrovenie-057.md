@@ -6,7 +6,7 @@
 > And out of the ground made the LORD God to grow every tree that is pleasant to the sight, and good for food; the tree of life also in the midst of the garden, and the tree of knowledge of good and evil. (Gen. 2:9, KJV)
 > And the LORD God commanded the man, saying, Of every tree of the garden thou mayest freely eat: But of the tree of the knowledge of good and evil, thou shalt not eat of it: for in the day that thou eatest thereof thou shalt surely die. (Gen. 2:16-17, KJV)
 
-### (1) Absence of conflict with God, the Word of God, the Covenant, Christ, Emmanuel. (Acceptance of the Word of God. The Covenant, Christ, the choice of life in the Word of God and the will of God)
+### (1) No conflict with God, the Word of God, the Covenant, Christ, Emmanuel. (Acceptance of the Word of God, the Covenant, Christ, choosing to live in the Word of God and the will of God)
 
 ### (2) The absence of conflict with one's neighbor, Emmanuel. (God's worldview and value system, service to God and man)
 

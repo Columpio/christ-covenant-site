@@ -11,7 +11,7 @@
 > And out of the ground made the LORD God to grow every tree that is pleasant to the sight, and good for food; the tree of life also in the midst of the garden, and the tree of knowledge of good and evil. (Gen. 2:9, KJV)
 > And the LORD God commanded the man, saying, Of every tree of the garden thou mayest freely eat: But of the tree of the knowledge of good and evil, thou shalt not eat of it: for in the day that thou eatest thereof thou shalt surely die. (Gen. 2:16-17, KJV)
 
-#### (a) "The right to choose" - spiritual (priority), mental, physical. (Parents, country, race, society, epoch – no choice)
+#### (a) "Right to choose" - spiritual (priority), mental, physical (Parents, country, race, society, epoch – no right to choose)
 
 #### (b) The "right to choose" - to accept or not to accept the Word of God
 
@@ -43,7 +43,7 @@
 > And Simon Peter answered and said, Thou art the Christ, the Son of the living God. (Matt. 16:16, KJV)
 > When Jesus therefore had received the vinegar, he said, It is finished: and he bowed his head, and gave up the ghost. (John 19:30, KJV)
 
-#### (a) "The right to choose" - spiritual (priority), mental, physical. (Parents, country, race, society, epoch – no choice)
+#### (a) "Right to choose" - spiritual (priority), mental, physical (Parents, country, race, society, epoch – no right to choose)
 
 #### (b) The "right to choose" - to accept or not to accept the Word of God
 

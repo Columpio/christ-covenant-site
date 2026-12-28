@@ -10,7 +10,7 @@
 
 ### (1) The reason for God's fear is communication and understanding of God and His Word
 
-### (2) The reason for communicating with God and understanding His Word is the status of man (Spirit. man, child of God – the ability to understand and fulfill the Word of God)
+### (2) The reason for communicating with God and understanding His Word is the status of a person (a spiritual person, a child of God – the ability to understand and fulfill the Word of God)
 
 ### (3) The reason for a person's spiritual status is God's action (God's grace)
 
@@ -45,7 +45,7 @@
 
 ### (1) The reason for God's fear is communication and understanding of God and His Word
 
-### (2) The reason for communicating with God and understanding His Word is the status of man (Spirit. man, child of God – the ability to understand and fulfill the Word of God)
+### (2) The reason for communicating with God and understanding His Word is the status of a person (a spiritual person, a child of God – the ability to understand and fulfill the Word of God)
 
 ### (3) The reason for a person's spiritual status is God's action (God's grace)
 

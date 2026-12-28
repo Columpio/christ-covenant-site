@@ -29,7 +29,7 @@
 ### (3) Phil. 3:11, - the importance of the resurrection of the dead, the actual completion of the salvation of God's people (glorified bodies)
 > If by any means I might attain unto the resurrection of the dead. (Phil. 3:11, KJV)
 
-### (4) Phil. 3:12-14, - the importance of understanding the effect of God's grace, the importance of serving God, fulfilling his purpose. (God's reward is the knowledge and transmission of the Word of God, the Covenant, Christ, and Worldwide Evangelization)
+### (4) Phil. 3:12-14, - the importance of understanding the effect of God's grace, the importance of serving God, fulfilling his destiny (God's reward is the knowledge and transmission of the Word of God, the Covenant, Christ, and Worldwide Evangelization)
 > Not as though I had already attained, either were already perfect: but I follow after, if that I may apprehend that for which also I am apprehended of Christ Jesus. Brethren, I count not myself to have apprehended: but this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before, I press toward the mark for the prize of the high calling of God in Christ Jesus. (Phil. 3:12-14, KJV)
 
 ### (5) Phil. 3:15-16, - the importance of understanding God's sovereignty, the stages of the spiritual growth of God's people, proper prayer

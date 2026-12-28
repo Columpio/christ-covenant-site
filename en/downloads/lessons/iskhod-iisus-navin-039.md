@@ -79,7 +79,7 @@
 
 ### (4) The Importance of Canaan – Worldwide Evangelization, the Coming of Christ, God's Plan
 
-### (5) Importance of Descendants – affirmation of the Word of God, Covenant, Xp, importance of Canaan, importance of fulfilling destiny (12 stones)
+### (5) The importance of descendants – the affirmation of the Word of God, the Covenant, Christ, the importance of Canaan, the importance of fulfilling destiny (12 stones)
 
 ## Conclusion:
 

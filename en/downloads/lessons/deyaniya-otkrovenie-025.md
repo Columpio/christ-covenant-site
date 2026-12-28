@@ -35,7 +35,7 @@
 
 > By which also he went and preached unto the spirits in prison; (1 Pet. 3:19, KJV)
 
-#### (b) God's judgment of the flesh is the death of the old, carnal man (spirit and physical)
+#### (b) God's judgment of the flesh is the death of the old, carnal man (spiritual and physical)
 
 #### (c) Living according to the Spirit is for God the salvation and rebirth of man
 
@@ -104,7 +104,7 @@
 
 #### (b) Understanding equality and brotherhood among God's people
 
-#### (c) Humility before God is the complete acceptance of God's Word, Covenant, Xp, and acceptance of God's sovereignty and control
+#### (c) Humility before God – full acceptance of God's Word, Covenant, Christ, acceptance of God's sovereignty and control
 
 #### (d) Pride – non-acceptance of the Word of God, the Covenant, Christ, non-acceptance of God's sovereignty and control
 

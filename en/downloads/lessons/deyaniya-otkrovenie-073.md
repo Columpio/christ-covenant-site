@@ -85,7 +85,7 @@
 
 ## 3) The importance of understanding the stages of human salvation
 
-### (1) Salvation, rebirth – the rebirth of the soul and spirit, the redemption of the body (the influence of the remnants of sin, the world, demons), the possibility of losing salvation (rejection of the Word of God, the Covenant, Christ)
+### (1) Salvation, rebirth – the rebirth of the soul and spirit, the redemption of the body (the influence of the remnants of sinful essence, the world, demons), the possibility of losing salvation (rejection of the Word of God, the Covenant, Christ)
 
 ### (2) Separation of the spirit and soul from the body (physical death) – Ts.N., the achievement of perfection of the soul, i.e. of man, the impossibility of losing salvation (the point of no return). Luke 16:27-31,Heb. 12:23
 > Then he said, I pray thee therefore, father, that thou wouldest send him to my father’s house: For I have five brethren; that he may testify unto them, lest they also come into this place of torment. Abraham saith unto him, They have Moses and the prophets; let them hear them. And he said, Nay, father Abraham: but if one went unto them from the dead, they will repent. And he said unto him, If they hear not Moses and the prophets, neither will they be persuaded, though one rose from the dead. (Luke 16:27-31, KJV)

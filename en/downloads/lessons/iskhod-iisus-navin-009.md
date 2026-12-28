@@ -61,7 +61,7 @@
 
 > Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God. Whosoever therefore resisteth the power, resisteth the ordinance of God: and they that resist shall receive to themselves damnation. For rulers are not a terror to good works, but to the evil. Wilt thou then not be afraid of the power? do that which is good, and thou shalt have praise of the same: For he is the minister of God to thee for good. But if thou do that which is evil, be afraid; for he beareth not the sword in vain: for he is the minister of God, a revenger to execute wrath upon him that doeth evil. Wherefore ye must needs be subject, not only for wrath, but also for conscience sake. (Rom. 13:1-5, KJV)
 
-#### (c) Ex. 23-24, - The Liturgical Law (understanding the Word of God, the Covenant, Christ)
+#### (c) Ex. 23-24, - The Liturgical Law (understanding the Word of God, the Covenant, and Christ)
 - N.Z. – cancelled, God's liturgy, God's order of Worship
 
 ### (4) The law does not serve to justify a person Ex. 20:1-17 (Law) – Ex. 25-30 (Tabernacle). Gal. 3:21
@@ -142,7 +142,7 @@
 
 ### (5) Priests, Levites – Worship, purpose of the Church (Knowledge and transmission of the Word of God, the Covenant, Christ, disciples, Worldwide Evangelization)
 
-### (6) The high priest is a type of Christ. Ex. 28-29,Heb. 7:23-28. (Purification of the High Priest, the need for Xp, the human problem)
+### (6) The high priest is a type of Christ. Ex. 28-29,Heb. 7:23-28. (Purification of the High Priest, need for Christ, human problem)
 > And they truly were many priests, because they were not suffered to continue by reason of death: But this man, because he continueth ever, hath an unchangeable priesthood. Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them. For such an high priest became us, who is holy, harmless, undefiled, separate from sinners, and made higher than the heavens; Who needeth not daily, as those high priests, to offer up sacrifice, first for his own sins, and then for the people’s: for this he did once, when he offered up himself. For the law maketh men high priests which have infirmity; but the word of the oath, which was since the law, maketh the Son, who is consecrated for evermore. (Heb. 7:23-28, KJV)
 
 ## 6) The Tabernacle is the prototype of Christ. Ex. 40:34-38
@@ -170,7 +170,7 @@
 
 ## Conclusion:
 
-### (1) The law is an explanation of the problem (Adam's sin, man's "sin")
+### (1) The law is an explanation of the problem (Adam's sin, man's "sinful essence")
 
 ### (2) The Tabernacle – Explanation of the Decision (Covenant, Christ) Gen. 3:15, 21
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)

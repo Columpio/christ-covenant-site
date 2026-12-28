@@ -33,7 +33,7 @@
 ## 3) Gen. 11:9 (Rev. 17-19), - the importance of understanding the meaning of the Tower of Babel and Babylon (The Whore of Babylon)
 > Therefore is the name of it called Babel; because the LORD did there confound the language of all the earth: and from thence did the LORD scatter them abroad upon the face of all the earth. (Gen. 11:9, KJV)
 
-### (1) The Tower of Babel and Babylon are the prototype of religion (spirit. Babylon), the wrong purpose and meaning of life. Rev. 17-19
+### (1) The Tower of Babel and Babylon are the prototype of religion (spiritual Babylon), the wrong purpose and meaning of life. Rev. 17-19
 
 ### (2) "Modern builders of the Tower of Babel" - life outside the Word of God, the Covenant, Christ, their own powers, goals and inventions of people
 

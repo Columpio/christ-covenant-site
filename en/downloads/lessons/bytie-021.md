@@ -23,7 +23,7 @@
 
 ## 2) Stages of salvation from the perspective of eternity
 
-### (1) Salvation, rebirth – the rebirth of the soul and spirit, the redemption of the body (the influence of the remnants of sin, the world, demons), the possibility of falling away from God (rejection of the Word of God, the Covenant, Christ) 1 Cor. 2:14; 3:16; 6:17, 19-20
+### (1) Salvation, rebirth – the rebirth of the soul and spirit, the redemption of the body (the influence of the remnants of sinful essence, the world, demons), the possibility of falling away from God (rejection of the Word of God, the Covenant, Christ) 1 Cor. 2:14; 3:16; 6:17, 19-20
 > But the natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned. (1 Cor. 2:14, KJV)
 > Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you? (1 Cor. 3:16, KJV)
 > But he that is joined unto the Lord is one spirit. (1 Cor. 6:17, KJV)

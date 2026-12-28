@@ -162,7 +162,7 @@
 
 ### (3) The impossibility of resurrection from the dead
 
-### (4) The Lesser Action of S.D. – World Evangelization
+### (4) The Lesser action of the Holy Spirit is Worldwide Evangelization
 
 ## Conclusion:
 

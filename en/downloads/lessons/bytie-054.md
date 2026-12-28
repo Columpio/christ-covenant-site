@@ -1,6 +1,6 @@
 # 54. Gen. 38, - Judah, Tamar
 
-## 1) The purpose of the people of God is to know and transmit the Word of God, the Covenant, Christ, the disciples, World Evangelization (Canaan), the coming of Christ Gen. 1:27; 2:7, 17 (Gen. 3:1-7, - Rom. 5:12; 6:23,Eph. 2:2), - Gen. 3:15, 21. (Adam – Seth – Noah – Abraham – Isaac – Jacob – the 12 Tribes of Israel)
+## 1) The purpose of the people of God is to know and transmit the Word of God, the Covenant, Christ, the disciples, World Evangelization (Canaan), the coming of Christ Gen. 1:27; 2:7, 17 (Gen. 3:1-7, - Rom. 5:12; 6:23,Eph. 2:2), - Gen. 3:15, 21. (Adam – Seth – Noah – Abraham – Isaac – Jacob – the 12 tribes of Israel)
 > So God created man in his own image, in the image of God created he him; male and female created he them. (Gen. 1:27, KJV)
 > And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul. (Gen. 2:7, KJV)
 > But of the tree of the knowledge of good and evil, thou shalt not eat of it: for in the day that thou eatest thereof thou shalt surely die. (Gen. 2:17, KJV)
@@ -26,7 +26,7 @@
 ## 2) Gen. 38:1-6, - knowledge, but non-acceptance of the Word of God, the Covenant, Christ
 > And it came to pass at that time, that Judah went down from his brethren, and turned in to a certain Adullamite, whose name was Hirah. And Judah saw there a daughter of a certain Canaanite, whose name was Shuah; and he took her, and went in unto her. And she conceived, and bare a son; and he called his name Er. And she conceived again, and bare a son; and she called his name Onan. And she yet again conceived, and bare a son; and called his name Shelah: and he was at Chezib, when she bare him. And Judah took a wife for Er his firstborn, whose name was Tamar. (Gen. 38:1-6, KJV)
 
-### (1) Abandoned the brothers, friend Hira (Pagan) – renunciation of destiny
+### (1) Hira's friend (pagan) has abandoned his brothers – abandoning his destiny
 
 ### (2) The Canaanite wife is the daughter of the Canaanite Shua
 

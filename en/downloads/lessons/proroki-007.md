@@ -81,7 +81,7 @@
 #### (a) Jonah 3:1-2, - the immutability of man's destiny and God's will (Knowledge, transmission of the Word of God, the Covenant, Christ, disciples, Worldwide Evangelization, the coming of Christ)
 > And the word of the LORD came unto Jonah the second time, saying, Arise, go unto Nineveh, that great city, and preach unto it the preaching that I bid thee. (Jonah 3:1-2, KJV)
 
-#### (b) Jonah 3:3-4, - transmission of the Word of God, the Covenant, of Christ (purpose)
+#### (b) Jonah 3:3-4, - transmission of the Word of God, the Covenant, Christ (purpose)
 > So Jonah arose, and went unto Nineveh, according to the word of the LORD. Now Nineveh was an exceeding great city of three days’ journey. And Jonah began to enter into the city a day’s journey, and he cried, and said, Yet forty days, and Nineveh shall be overthrown. (Jonah 3:3-4, KJV)
 
 #### (c) Jonah 3:5-10, - acceptance of the Word of God, the Covenant, Christ (human responsibility)

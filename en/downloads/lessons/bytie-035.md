@@ -163,7 +163,7 @@
 
 ## 7) Confirmation of acceptance of the Word of God, the Covenant, and Christ
 
-### (1) Confession (knowledge, transmission of the Word of God, Covenant, Christ) – constantly
+### (1) Confession (knowledge, transmission of the Word of God, the Covenant, Christ) – constantly
 
 ### (2) The Breaking of Bread – the seventh day, the liturgy of the Divine Service
 

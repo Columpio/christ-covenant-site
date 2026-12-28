@@ -45,7 +45,7 @@
 ## 3) Matt. 20:20-24, - the importance of understanding the Word of God, the Covenant, and Christ
 > Then came to him the mother of Zebedee’s children with her sons, worshipping him, and desiring a certain thing of him. And he said unto her, What wilt thou? She saith unto him, Grant that these my two sons may sit, the one on thy right hand, and the other on the left, in thy kingdom. But Jesus answered and said, Ye know not what ye ask. Are ye able to drink of the cup that I shall drink of, and to be baptized with the baptism that I am baptized with? They say unto him, We are able. And he saith unto them, Ye shall drink indeed of my cup, and be baptized with the baptism that I am baptized with: but to sit on my right hand, and on my left, is not mine to give, but it shall be given to them for whom it is prepared of my Father. And when the ten heard it, they were moved with indignation against the two brethren. (Matt. 20:20-24, KJV)
 
-### (1) Matt. 20:20-21, - misunderstanding of God's sovereignty, a sin. human
+### (1) Matt. 20:20-21, - misunderstanding of God's sovereignty, the sinful nature of man
 > Then came to him the mother of Zebedee’s children with her sons, worshipping him, and desiring a certain thing of him. And he said unto her, What wilt thou? She saith unto him, Grant that these my two sons may sit, the one on thy right hand, and the other on the left, in thy kingdom. (Matt. 20:20-21, KJV)
 
 ### (2) Matt. 20:22-23, - understanding God's reward

@@ -27,7 +27,7 @@
 > For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord. (Rom. 6:23, KJV)
 > Wherein in time past ye walked according to the course of this world, according to the prince of the power of the air, the spirit that now worketh in the children of disobedience: (Eph. 2:2, KJV)
 
-#### (a) The Spirit is dead, separation from God, the power of demons (spirit possession)
+#### (a) The Spirit is dead, separation from God, the power of demons (spiritual possession)
 
 #### (b) Soul – a spiritual person (sinful essence), resisting God
 
@@ -38,7 +38,7 @@
 > To open their eyes, and to turn them from darkness to light, and from the power of Satan unto God, that they may receive forgiveness of sins, and inheritance among them which are sanctified by faith that is in me. (Acts 26:18, KJV)
 > In meekness instructing those that oppose themselves; if God peradventure will give them repentance to the acknowledging of the truth; And that they may recover themselves out of the snare of the devil, who are taken captive by him at his will. (2 Tim. 2:25-26, KJV)
 
-#### (e) The influence of demons from the spirit on the soul and body – the soul. and phys. obsession
+#### (e) The influence of demons from the spirit on the soul and body – mental and physical possession
 
 ### (3) Gen. 3:15, 21,Matt. 16:16,John 19:30, - The Word of God, the Covenant, Christ, Emmanuel. (The importance of understanding the trinity of man after recovery)
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)

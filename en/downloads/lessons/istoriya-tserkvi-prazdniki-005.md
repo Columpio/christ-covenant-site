@@ -100,7 +100,7 @@
 > But meat commendeth us not to God: for neither, if we eat, are we the better; neither, if we eat not, are we the worse. (1 Cor. 8:8, KJV)
 > Have we not power to lead about a sister, a wife, as well as other apostles, and as the brethren of the Lord, and Cephas? (1 Cor. 9:5, KJV)
 
-#### (b) Permissiveness (Nicolaitans)– the affirmation of a wrong way of life based on the Good News, everything is forgiven. (Misunderstanding of the principle of Creation, the correct meaning and purpose of human life in the material world – the choice regarding eternity and the fulfillment of the destiny of the people of God, the knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Vs. Ev, the coming of Christ) Rev. 2:6, 15, - Rom. 3:31; 6:1, 15
+#### (b) Permissiveness (Nicolaitans)– the affirmation of a wrong way of life based on the Good News, everything is forgiven. (Misunderstanding of the principle of Creation, the correct meaning and purpose of human life in the material world is a choice regarding eternity and the fulfillment of the destiny of God's people, knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization, the coming of Christ) Rev. 2:6, 15, - Rom. 3:31; 6:1, 15
 > But this thou hast, that thou hatest the deeds of the Nicolaitans, which I also hate. (Rev. 2:6, KJV)
 > So hast thou also them that hold the doctrine of the Nicolaitans, which thing I hate. (Rev. 2:15, KJV)
 > Do we then make void the law through faith? God forbid: yea, we establish the law. (Rom. 3:31, KJV)

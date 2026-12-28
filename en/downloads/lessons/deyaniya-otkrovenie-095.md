@@ -62,7 +62,7 @@
 > And what soever ye do in word or deed, do all in the name of the Lord Jesus, giving thanks to God and the Father by him. (Col. 3:17, KJV)
 > For the law of the Spirit of life in Christ Jesus hath made me free from the law of sin and death. (Rom. 8:2, KJV)
 
-### (4) Col. 3:18-25, - the importance of knowing and communicating the Word of God. Of the Covenant, of Christ
+### (4) Col. 3:18-25, - the importance of knowing and transmitting the Word of God, the Covenant, and Christ
 > Wives, submit yourselves unto your own husbands, as it is fit in the Lord. Husbands, love your wives, and be not bitter against them. Children, obey your parents in all things: for this is well pleasing unto the Lord. Fathers, provoke not your children to anger, lest they be discouraged. Servants, obey in all things your masters according to the flesh; not with eyeservice, as menpleasers; but in singleness of heart, fearing God: And what soever ye do, do it heartily, as to the Lord, and not unto men; Knowing that of the Lord ye shall receive the reward of the inheritance: for ye serve the Lord Christ. But he that doeth wrong shall receive for the wrong which he hath done: and there is no respect of persons. (Col. 3:18-25, KJV)
 
 #### (a) Col. 3:18, - the importance of fulfilling the destiny, knowledge and transmission of the Word of God, the Covenant, Christ (obedience of wives)

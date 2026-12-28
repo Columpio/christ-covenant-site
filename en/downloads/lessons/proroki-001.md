@@ -31,7 +31,7 @@
 #### (b) The division of the earth into continents under Peleg, the great-grandson of Shem (absence of the Word of God, Covenant, Christ, civil. maya, etc.) Gen. 10:25
 > And unto Eber were born two sons: the name of one was Peleg; for in his days was the earth divided; and his brother’s name was Joktan. (Gen. 10:25, KJV)
 
-#### (c) The People of God (Abraham), – knowledge and Transmission of the Holy Covenant, Xp, disciples, World Evangelization, preparation for the coming of Christ 1 Pet. 1:10-11,Acts 10:43, - Gen. 20:7,Gal. 3:17,John 8:56-58
+#### (c) The people of God (Abraham), – knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, World Evangelization, preparation for the coming of Christ 1 Pet. 1:10-11,Acts 10:43, - Gen. 20:7,Gal. 3:17,John 8:56-58
 > Of which salvation the prophets have enquired and searched diligently, who prophesied of the grace that should come unto you: Searching what, or what manner of time the Spirit of Christ which was in them did signify, when it testified beforehand the sufferings of Christ, and the glory that should follow. (1 Pet. 1:10-11, KJV)
 > To him give all the prophets witness, that through his name whosoever believeth in him shall receive remission of sins. (Acts 10:43, KJV)
 > Now therefore restore the man his wife; for he is a prophet, and he shall pray for thee, and thou shalt live: and if thou restore her not, know thou that thou shalt surely die, thou, and all that are thine. (Gen. 20:7, KJV)
@@ -61,7 +61,7 @@
 > And the LORD said unto Moses, Take thee Joshua the son of Nun, a man in whom is the spirit, and lay thine hand upon him; (Num. 27:18, KJV)
 > The Spirit of the LORD spake by me, and his word was in my tongue. (2 Sam. 23:2, KJV)
 
-#### (b) Most people are idols, the rejection of the Word of God, the Covenant, and Christ, the division of the Jewish kingdom is the sin of Solomon, the rejection of the Word of God, the Covenant, and the worship of other gods.1 Kgs. 11:1-13
+#### (b) Most people are idols, the rejection of the Word of God, the Covenant, Christ, the division of the Jewish kingdom is the sin of Solomon, the rejection of the Word of God, the Covenant, Christ, the worship of other gods.1 Kgs. 11:1-13
 > But king Solomon loved many strange women, together with the daughter of Pharaoh, women of the Moabites, Ammonites, Edomites, Zidonians, and Hittites; Of the nations concerning which the LORD said unto the children of Israel, Ye shall not go in to them, neither shall they come in unto you: for surely they will turn away your heart after their gods: Solomon clave unto these in love. And he had seven hundred wives, princesses, and three hundred concubines: and his wives turned away his heart. For it came to pass, when Solomon was old, that his wives turned away his heart after other gods: and his heart was not perfect with the LORD his God, as was the heart of David his father. For Solomon went after Ashtoreth the goddess of the Zidonians, and after Milcom the abomination of the Ammonites. And Solomon did evil in the sight of the LORD, and went not fully after the LORD, as did David his father. Then did Solomon build an high place for Chemosh, the abomination of Moab, in the hill that is before Jerusalem, and for Molech, the abomination of the children of Ammon. And likewise did he for all his strange wives, which burnt incense and sacrificed unto their gods. And the LORD was angry with Solomon, because his heart was turned from the LORD God of Israel, which had appeared unto him twice, And had commanded him concerning this thing, that he should not go after other gods: but he kept not that which the LORD commanded. Wherefore the LORD said unto Solomon, Forasmuch as this is done of thee, and thou hast not kept my covenant and my statutes, which I have commanded thee, I will surely rend the kingdom from thee, and will give it to thy servant. Notwithstanding in thy days I will not do it for David thy father’s sake: but I will rend it out of the hand of thy son. Howbeit I will not rend away all the kingdom; but will give one tribe to thy son for David my servant’s sake, and for Jerusalem’s sake which I have chosen. (1 Kgs. 11:1-13, KJV)
 
 ### (1) Israelite or "Northern" (928 – 722 BC), the capital of Samaria, rejection of destiny, rejection of the Word of God, the Covenant, Christ (lasted 206 years)
@@ -181,7 +181,7 @@
 
 ### (8) The Fall of the Kingdom of Judah (Jerusalem, the Temple) – 586 B.C.
 
-### (9) Restored Temples (Zerubbabel, Zechariah, Haggai) – 516 BC
+### (9) Restoration of the Temple (Zerubbabel, Zechariah, Haggai) – 516 B.C.
 
 ### (10) Esther, Ezra, Nehemiah (Jerusalem) – 478,457,444 B.C.
 

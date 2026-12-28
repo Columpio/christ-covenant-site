@@ -96,7 +96,7 @@
 
 ### (1) Ex. 20, 25-30,Lev. 23, - The Word of God, the Covenant, Christ
 
-#### (a) The law is an explanation of the problem (Adam's sin, man's "sin")
+#### (a) The law is an explanation of the problem (Adam's sin, man's "sinful essence")
 
 #### (b) The Tabernacle – explanation of the decision (Covenant, Christ)
 

@@ -210,7 +210,7 @@
 > Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen. (Matt. 28:19-20, KJV)
 > But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you. (Matt. 6:33, KJV)
 
-### (2) Wrong. understanding financial service
+### (2) Misunderstanding of financial service
 
 #### (a) Business with God – getting benefits, motivating a person
 

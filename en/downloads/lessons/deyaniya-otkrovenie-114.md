@@ -90,7 +90,7 @@
 ### (3) Heb. 11:10, - faith and understanding of eternal life together with God in Heavenly Jerusalem, confidence in the forgiveness of all sins and salvation, understanding of eternity
 > For he looked for a city which hath foundations, whose builder and maker is God. (Heb. 11:10, KJV)
 
-### (4) Heb. 11:11-12, - Sarah's faith (Christ will not come from her), self-sacrifice for the coming of Christ (Pharaoh, Hagar), acceptance of the Word of God, the Covenant, Xp, the appearance of the Jewish people, the realization of the coming of Christ
+### (4) Heb. 11:11-12, - Sarah's faith (Christ will not come from her), self-sacrifice for the coming of Christ (Pharaoh, Hagar), acceptance of the Word of God, the Covenant, Christ, the appearance of the Jewish people, the realization of the coming of Christ
 > Through faith also Sara herself received strength to conceive seed, and was delivered of a child when she was past age, because she judged him faithful who had promised. Therefore sprang there even of one, and him as good as dead, so many as the stars of the sky in multitude, and as the sand which is by the sea shore innumerable. (Heb. 11:11-12, KJV)
 
 ### (5) Heb. 11:13-16, - the faith of Abraham and Sarah, full trust in the promises of God, the desire for a heavenly Fatherland, God's joy for his children

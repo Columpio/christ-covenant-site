@@ -107,7 +107,7 @@
 > I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan. (Rev. 2:9, KJV)
 > Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee. (Rev. 3:9, KJV)
 
-### (3) Hiding the true descendants of Abraham among Jews and Gentiles. (2000 years people of God – 2000 years Jews – 2000 years Gentiles) John 10:14-16,Rom. 11:25-26; 2:11 (2:11)
+### (3) Hiding the true descendants of Abraham among Jews and Gentiles (2000 years the people of God – 2000 years Jews – 2000 years Gentiles) John 10:14-16,Rom. 11:25-26; 2:11 (2:11)
 > I am the good shepherd, and know my sheep, and am known of mine. As the Father knoweth me, even so know I the Father: and I lay down my life for the sheep. And other sheep I have, which are not of this fold: them also I must bring, and they shall hear my voice; and there shall be one fold, and one shepherd. (John 10:14-16, KJV)
 > For I would not, brethren, that ye should be ignorant of this mystery, lest ye should be wise in your own conceits; that blindness in part is happened to Israel, until the fulness of the Gentiles be come in. And so all Israel shall be saved: as it is written, There shall come out of Sion the Deliverer, and shall turn away ungodliness from Jacob: (Rom. 11:25-26, KJV)
 > For there is no respect of persons with God. (Rom. 2:11, KJV)

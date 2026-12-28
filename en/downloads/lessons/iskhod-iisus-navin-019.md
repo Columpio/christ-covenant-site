@@ -21,7 +21,7 @@
 
 ### (3) The importance of understanding V.Z. – The Law, the Tabernacle, the Feasts
 
-#### (a) The law is an explanation of the problem (Adam's sin, man's "sin")
+#### (a) The law is an explanation of the problem (Adam's sin, man's "sinful essence")
 
 #### (b) The Tabernacle – explanation of the decision (Covenant, Christ)
 

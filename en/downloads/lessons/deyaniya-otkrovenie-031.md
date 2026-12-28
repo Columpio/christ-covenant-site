@@ -74,7 +74,7 @@
 #### (b) The transmission of the Word of God, the Covenant, and Christ is a responsibility and concern for the creation of the Holy, True God and His work. John 21:15-17
 > So when they had dined, Jesus saith to Simon Peter, Simon, son of Jonas, lovest thou me more than these? He saith unto him, Yea, Lord; thou knowest that I love thee. He saith unto him, Feed my lambs. He saith to him again the second time, Simon, son of Jonas, lovest thou me? He saith unto him, Yea, Lord; thou knowest that I love thee. He saith unto him, Feed my sheep. He saith unto him the third time, Simon, son of Jonas, lovest thou me? Peter was grieved because he said unto him the third time, Lovest thou me? And he said unto him, Lord, thou knowest all things; thou knowest that I love thee. Jesus saith unto him, Feed my sheep. (John 21:15-17, KJV)
 
-### (2) Love for one's neighbor – acceptance, transmission of the Word of God, the Covenant,
+### (2) Love for one's neighbor is the acceptance and transmission of the Word of God, the Covenant, and Christ
 
 #### (a) Accepting the Word of God, the Covenant, and Christ is responsibility and caring for any person, the possibility of human salvation. Matt. 16:26. (Physical and mental things cannot solve a person's problem)
 > For what is a man profited, if he shall gain the whole world, and lose his own soul? or what shall a man give in exchange for his soul? (Matt. 16:26, KJV)
@@ -104,7 +104,7 @@
 
 #### (b) Acceptance of God's love – acceptance of God's Word, Covenant, Christ, faith
 
-### (2) 1 John 4:17-18, - understanding of the future, confidence in salvation
+### (2) 1 John 4:17-18, - understanding the future, confidence in salvation
 > Herein is our love made perfect, that we may have boldness in the day of judgment: because as he is, so are we in this world. There is no fear in love; but perfect love casteth out fear: because fear hath torment. He that feareth is not made perfect in love. (1 John 4:17-18, KJV)
 
 #### (a) The growth of man in the love of God – the knowledge and transmission of the Word of God, the Covenant, Christ, the fulfillment of the destiny of the people of God

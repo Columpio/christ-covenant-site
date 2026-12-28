@@ -15,7 +15,7 @@
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)
 > Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them. (Gen. 3:21, KJV)
 
-### (2) The Preservation of God's people is God's plan and control, the fulfillment of God's Word (Adam– Seth–Noah– Abraham–Isaac–Jacob – The 12 Tribes of Israel)
+### (2) The Preservation of God's people – God's plan and control, the fulfillment of God's Word (Adam – Seth – Noah – Abraham – Isaac – Jacob – the 12 Tribes of Israel)
 
 ## 2) Gen. 24:3; 28:1 (24:3,28:1), - understanding God's sovereignty and control
 > And I will make thee swear by the LORD, the God of heaven, and the God of the earth, that thou shalt not take a wife unto my son of the daughters of the Canaanites, among whom I dwell: (Gen. 24:3, KJV)

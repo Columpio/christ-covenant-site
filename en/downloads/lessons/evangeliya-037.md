@@ -33,7 +33,7 @@
 ## 2) Matt. 22:15-22, - the action of Satan, to stop the transmission of the Word of God, the Covenant, Christ
 > Then went the Pharisees, and took counsel how they might entangle him in his talk. And they sent out unto him their disciples with the Herodians, saying, Master, we know that thou art true, and teachest the way of God in truth, neither carest thou for any man: for thou regardest not the person of men. Tell us therefore, What thinkest thou? Is it lawful to give tribute unto Caesar, or not? But Jesus perceived their wickedness, and said, Why tempt ye me, ye hypocrites? Shew me the tribute money. And they brought unto him a penny. And he saith unto them, Whose is this image and superscription? They say unto him, Cæsar’s. Then saith he unto them, Render therefore unto Cæsar the things which are Cæsar’s; and unto God the things that are God’s. When they had heard these words, they marvelled, and left him, and went their way. (Matt. 22:15-22, KJV)
 
-### (1) Caesar's Caesar's – understanding of God's sovereignty, civic duty
+### (1) Caesar's Caesar – understanding God's sovereignty, civic duty
 
 ### (2) God's Message to God is the knowledge and transmission of the Word of God, the Covenant, Christ, and Worldwide Evangelization
 

@@ -95,7 +95,7 @@
 
 ### (4) The Kings of Persia:
 
-#### (a) Cyrus (539-536 BC) – Zoravavel, thank you. Judeev, Temple
+#### (a) Cyrus (539-536 BC) – Zoravavel, the return of the Jews, Temple
 
 #### (b) Cambyses (536-522 BC) – Temple construction stop
 

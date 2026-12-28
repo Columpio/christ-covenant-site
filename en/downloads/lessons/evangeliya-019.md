@@ -73,7 +73,7 @@
 
 ### (2) The importance of salvation and rebirth – Emmanuel
 
-### (3) Understanding the problem of the remnants of sin. – there is no complete perfection, mistakes, the importance of resurrection from the dead
+### (3) Understanding the problem of the remnants of sinful essence – there is no complete perfection, mistakes, the importance of resurrection from the dead
 
 ## 6) Matt. 15:21-28, - the importance of understanding the Word of God, the Covenant, and Christ
 > Then Jesus went thence, and departed into the coasts of Tyre and Sidon. And, behold, a woman of Canaan came out of the same coasts, and cried unto him, saying, Have mercy on me, O Lord, thou Son of David; my daughter is grievously vexed with a devil. But he answered her not a word. And his disciples came and besought him, saying, Send her away; for she crieth after us. But he answered and said, I am not sent but unto the lost sheep of the house of Israel. Then came she and worshipped him, saying, Lord, help me. But he answered and said, It is not meet to take the children’s bread, and to cast it to dogs. And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters’ table. Then Jesus answered and said unto her, O woman, great is thy faith: be it unto thee even as thou wilt. And her daughter was made whole from that very hour. (Matt. 15:21-28, KJV)
@@ -81,7 +81,7 @@
 ### (1) Matt. 15:21, - the importance of conveying the Word of God, the Covenant, Christ, the Gentiles
 > Then Jesus went thence, and departed into the coasts of Tyre and Sidon. (Matt. 15:21, KJV)
 
-### (2) Matt. 15:22, - understanding the Word of God, the Covenant, Christ, the Scriptures of V.Z., Pagan
+### (2) Matt. 15:22, - understanding the Word of God, the Covenant, Christ, the Scriptures of V.Z., the Gentiles
 > And, behold, a woman of Canaan came out of the same coasts, and cried unto him, saying, Have mercy on me, O Lord, thou Son of David; my daughter is grievously vexed with a devil. (Matt. 15:22, KJV)
 
 ### (3) Matt. 15:23-27, - the importance of fulfilling the Word of God, the people of God, the coming of Christ

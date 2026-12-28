@@ -46,7 +46,7 @@
 ### (3) Dan. 8:8 (22), - the broken horn, four others, (Alexander the Great, the division of the Greek kingdom into four parts between military leaders)
 > Therefore the he goat waxed very great: and when he was strong, the great horn was broken; and for it came up four notable ones toward the four winds of heaven. (Dan. 8:8, KJV)
 
-#### (a) Ptolemy – Egypt (joined by Israel in 301 to 198 B.C.)
+#### (a) Ptolemy – Egypt (annexation of Israel in 301 to 198 BC)
 
 #### (b) Seleucus – Syria, Israel, Messapotamia
 

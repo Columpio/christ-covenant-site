@@ -60,7 +60,7 @@
 #### (b) Heb. 7:23-27, - the importance of understanding the Divinity of Christ, (Holy God and Perfect Man), the absence of death, the eternal priesthood of Christ, the Intercessor for all mankind. (The importance of understanding the problem of human priesthood is a spiritual problem, many sins, and the obligation to die)
 > And they truly were many priests, because they were not suffered to continue by reason of death: But this man, because he continueth ever, hath an unchangeable priesthood. Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them. For such an high priest became us, who is holy, harmless, undefiled, separate from sinners, and made higher than the heavens; Who needeth not daily, as those high priests, to offer up sacrifice, first for his own sins, and then for the people’s: for this he did once, when he offered up himself. (Heb. 7:23-27, KJV)
 
-#### (c) Heb. 7:28, - the importance of understanding V.Z. (human. priesthood, pointing to Christ) and N.Z. (God's priesthood, the Sacrifice of Christ, the affirmation of the actual fulfillment of God's Word, the best for man)
+#### (c) Heb. 7:28, - the importance of understanding V.Z. (human priesthood, reference to Christ) and N.Z. (God's priesthood, Sacrifice of Christ, confirmation of the actual fulfillment of God's Word, the best for man)
 > For the law maketh men high priests which have infirmity; but the word of the oath, which was since the law, maketh the Son, who is consecrated for evermore. (Heb. 7:28, KJV)
 
 ## 2) Heb. 8, - the importance of understanding the Word of God, the Covenant, and Christ
@@ -71,7 +71,7 @@
 #### (a) Heb. 8:1-2, - Jesus Christ is the High Priest of the Sanctuary and the Tabernacle of Heaven (the priesthood and the Tabernacle of the earth are an indication of Christ), at the right hand of God the Father (the Son of God), the eternal Mediator, Intercessor, Intercessor and Savior of mankind
 > Now of the things which we have spoken this is the sum: We have such an high priest, who is set on the right hand of the throne of the Majesty in the heavens; A minister of the sanctuary, and of the true tabernacle, which the Lord pitched, and not man. (Heb. 8:1-2, KJV)
 
-#### (b) Heb. 8:3, - the importance of understanding the Sacrifice of Christ, the eternal and perfect sacrifice to God, the solution to all human problems
+#### (b) Heb. 8:3, - the importance of understanding the Sacrifice of Christ, the eternal and perfect sacrifice to God, the solution to all the problems of humanity
 > For every high priest is ordained to offer gifts and sacrifices: wherefore it is of necessity that this man have somewhat also to offer. (Heb. 8:3, KJV)
 
 #### (c) Heb. 8:4-5, - the importance of understanding the resurrection and ascension of Christ, the true God in the flesh, the importance of serving in heaven

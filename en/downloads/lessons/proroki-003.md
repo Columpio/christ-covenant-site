@@ -67,7 +67,7 @@
 
 ## 7) 1 Kgs. 19 (4,10,14,18-21), - the importance of transmitting the Word of God, the Covenant, and Christ
 
-### (1) Understanding the problem – rejection of the Word of God, the Covenant, Christ, no disciples
+### (1) Understanding the problem – rejection of the Word of God, the Covenant, Christ, there are no disciples
 
 ### (2) The fulfillment of God's plan, God's knowledge of the disciples (Elisha and 7,000 people)
 

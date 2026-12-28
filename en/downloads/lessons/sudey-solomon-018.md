@@ -50,7 +50,7 @@
 
 #### (a) There is no fulfillment of purpose ("rest"), David's mistake
 
-#### (b) The importance of understanding the effects of the remnants of sinful nature, the effects of the world, and the effects of Satan on God's people. 1 Pet. 5:8
+#### (b) The importance of understanding the effects of the remnants of sinful essence, the effects of the world, and the effects of Satan on God's people. 1 Pet. 5:8
 > Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour: (1 Pet. 5:8, KJV)
 
 #### (c) The adultery with Bathsheba and the murder of Uriah the Hittite
@@ -89,7 +89,7 @@
 ### (2) 2 Sam. 12:13, - the solution of David's sins, the spiritual part. (Understanding the Word of God, the Covenant, Christ, there is no loss of salvation, child of God)
 > And David said unto Nathan, I have sinned against the LORD. And Nathan said unto David, The LORD also hath put away thy sin; thou shalt not die. (2 Sam. 12:13, KJV)
 
-### (3) 2 Sam. 12:14-23 (10), - the consequences of David's sins, phys. part
+### (3) 2 Sam. 12:14-23 (10), - the consequences of David's sins, the physical part
 > Howbeit, because by this deed thou hast given great occasion to the enemies of the LORD to blaspheme, the child also that is born unto thee shall surely die. And Nathan departed unto his house. And the LORD struck the child that Uriah’s wife bare unto David, and it was very sick. David therefore besought God for the child; and David fasted, and went in, and lay all night upon the earth. And the elders of his house arose, and went to him, to raise him up from the earth: but he would not, neither did he eat bread with them. And it came to pass on the seventh day, that the child died. And the servants of David feared to tell him that the child was dead: for they said, Behold, while the child was yet alive, we spake unto him, and he would not hearken unto our voice: how will he then vex himself, if we tell him that the child is dead? But when David saw that his servants whispered, David perceived that the child was dead: therefore David said unto his servants, Is the child dead? And they said, He is dead. Then David arose from the earth, and washed, and anointed himself, and changed his apparel, and came into the house of the LORD, and worshipped: then he came to his own house; and when he required, they set bread before him, and he did eat. Then said his servants unto him, What thing is this that thou hast done? thou didst fast and weep for the child, while it was alive; but when the child was dead, thou didst rise and eat bread. And he said, While the child was yet alive, I fasted and wept: for I said, Who can tell whether GOD will be gracious to me, that the child may live? But now he is dead, wherefore should I fast? can I bring him back again? I shall go to him, but he shall not return to me. (2 Sam. 12:14-23, KJV)
 
 #### (a) 2 Sam. 12:14-15, - the death of a baby, the bosom of Abraham, the impossibility of a child's life – blasphemy of the name of God by enemies

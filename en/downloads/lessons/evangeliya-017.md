@@ -129,7 +129,7 @@
 ## 8) Matt. 12:46-50, - the importance of understanding and fulfilling the will of God
 > While he yet talked to the people, behold, his mother and his brethren stood without, desiring to speak with him. Then one said unto him, Behold, thy mother and thy brethren stand without, desiring to speak with thee. But he answered and said unto him that told him, Who is my mother? and who are my brethren? And he stretched forth his hand toward his disciples, and said, Behold my mother and my brethren! For whosoever shall do the will of my Father which is in heaven, the same is my brother, and sister, and mother. (Matt. 12:46-50, KJV)
 
-### (1) The unbelief of Christ's loved ones, sin. human Mark 3:21, 31,John 7:5
+### (1) The unbelief of Christ's loved ones, the sinful essence of man Mark 3:21, 31,John 7:5
 > And when his friends heard of it, they went out to lay hold on him: for they said, He is beside himself. (Mark 3:21, KJV)
 > There came then his brethren and his mother, and, standing without, sent unto him, calling him. (Mark 3:31, KJV)
 > For neither did his brethren believe in him. (John 7:5, KJV)

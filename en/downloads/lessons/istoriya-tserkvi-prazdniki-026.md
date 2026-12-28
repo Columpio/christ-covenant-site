@@ -69,7 +69,7 @@
 > Is not this laid up in store with me, and sealed up among my treasures? (Deut. 32:34, KJV)
 
 ### (3) Those who received salvation and entered Canaan (World Evangelization)
-- The reason is the exact fulfillment of the Word of God, the Covenant, of Christ
+- The reason is the exact fulfillment of the Word of God, the Covenant, and Christ
 - Num. 14:30, 38, - Joshua, Caleb
 
 > Doubtless ye shall not come into the land, concerning which I sware to make you dwell therein, save Caleb the son of Jephunneh, and Joshua the son of Nun. (Num. 14:30, KJV)

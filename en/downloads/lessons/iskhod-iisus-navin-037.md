@@ -13,7 +13,7 @@
 
 ## 2) Deut. 18, - the importance of knowing and transmitting the Word of God, the Covenant, and Christ
 
-### (1) Deut. 18:1-8, - tithing, transmission of the Word of God, the Covenant, of Christ (economy C)
+### (1) Deut. 18:1-8, - tithing, transmission of the Word of God, the Covenant, Christ (economy of C)
 > The priests the Levites, and all the tribe of Levi, shall have no part nor inheritance with Israel: they shall eat the offerings of the LORD made by fire, and his inheritance. Therefore shall they have no inheritance among their brethren: the LORD is their inheritance, as he hath said unto them. And this shall be the priest’s due from the people, from them that offer a sacrifice, whether it be ox or sheep; and they shall give unto the priest the shoulder, and the two cheeks, and the maw. The firstfruit also of thy corn, of thy wine, and of thine oil, and the first of the fleece of thy sheep, shalt thou give him. For the LORD thy God hath chosen him out of all thy tribes, to stand to minister in the name of the LORD, him and his sons for ever. And if a Levite come from any of thy gates out of all Israel, where he sojourned, and come with all the desire of his mind unto the place which the LORD shall choose; Then he shall minister in the name of the LORD his God, as all his brethren the Levites do, which stand there before the LORD. They shall have like portions to eat, beside that which cometh of the sale of his patrimony. (Deut. 18:1-8, KJV)
 
 ### (2) Deut. 18:9-14, - rejection of the Word of God, the Covenant, Christ (fortune tellers, etc.)
@@ -22,7 +22,7 @@
 ### (3) Deut. 18:15-19, - understanding the Covenant, Christ, the fulfillment of the Word of God (The coming of the Messiah, Christ, the prophet of God, the proclamation of the Word of God)
 > The LORD thy God will raise up unto thee a Prophet from the midst of thee, of thy brethren, like unto me; unto him ye shall hearken; According to all that thou desiredst of the LORD thy God in Horeb in the day of the assembly, saying, Let me not hear again the voice of the LORD my God, neither let me see this great fire any more, that I die not. And the LORD said unto me, They have well spoken that which they have spoken. I will raise them up a Prophet from among their brethren, like unto thee, and will put my words in his mouth; and he shall speak unto them all that I shall command him. And it shall come to pass, that whosoever will not hearken unto my words which he shall speak in my name, I will require it of him. (Deut. 18:15-19, KJV)
 
-### (4) Deut. 18:20-22, - the importance of verifying the prophet, affirm. The Word of God
+### (4) Deut. 18:20-22, - the importance of verifying the prophet, confirming the Word of God
 > But the prophet, which shall presume to speak a word in my name, which I have not commanded him to speak, or that shall speak in the name of other gods, even that prophet shall die. And if thou say in thine heart, How shall we know the word which the LORD hath not spoken? When a prophet speaketh in the name of the LORD, if the thing follow not, nor come to pass, that is the thing which the LORD hath not spoken, but the prophet hath spoken it presumptuously: thou shalt not be afraid of him. (Deut. 18:20-22, KJV)
 
 #### (a) Prophesying in the name of another god is death (non–acceptance of the Word of God)

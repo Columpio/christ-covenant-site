@@ -57,7 +57,7 @@
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)
 > Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them. (Gen. 3:21, KJV)
 
-#### (h) Appeared for the second time for confirmation. The Word of God, the Covenant, and Christ Matt. 17:3. (The importance of understanding Moses' human shortcomings is the need for Christ and His Sacrifice, a type of Christ, but not Christ)
+#### (h) Appeared a second time to establish the Word of God, the Covenant, and Christ Matt. 17:3. (The importance of understanding Moses' human shortcomings is the need for Christ and His Sacrifice, a type of Christ, but not Christ)
 > And, behold, there appeared unto them Moses and Elias talking with him. (Matt. 17:3, KJV)
 
 ### (2) Ex. 7:1-2, - the importance of conveying the Word of God, the Covenant, Christ, Aaron is the prototype of God's high priests and prophets

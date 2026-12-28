@@ -24,7 +24,7 @@
 > And David smote the land, and left neither man nor woman alive, and took away the sheep, and the oxen, and the asses, and the camels, and the apparel, and returned, and came to Achish. (1 Sam. 27:9, KJV)
 > For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord. (Rom. 6:23, KJV)
 
-### (4) 1 Sam. 27:10-11, - the deception of David Achish (the war with the Jews), God's permission and judgment on the Gentiles. (David's circumstances)
+### (4) 1 Sam. 27:10-11, - David Achish's deception (war with the Jews), God's permission and judgment on the Gentiles (David's circumstances)
 > And Achish said, Whither have ye made a road to day? And David said, Against the south of Judah, and against the south of the Jerahmeelites, and against the south of the Kenites. And David saved neither man nor woman alive, to bring tidings to Gath, saying, Lest they should tell on us, saying, So did David, and so will be his manner all the while he dwelleth in the country of the Philistines. (1 Sam. 27:10-11, KJV)
 
 ### (5) 1 Sam. 27:12, - the joy of Anchus (the devil's child), the war with the people of God (the action of Satan, to stop the transmission of the Word of God, the Covenant, Christ)
@@ -45,7 +45,7 @@
 
 #### (a) The preservation and transmission of the Word of God, the Covenant, Christ the Judges, Ruth, 1 Sam
 
-#### (b) Disciple David (the collapse in children is God's choice, responsible. a person)
+#### (b) Disciple David (the collapse of children is God's choice, man's responsibility)
 
 #### (c) Samuel is the prototype of Christ (Prophet, Judge and Priest)
 

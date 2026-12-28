@@ -120,7 +120,7 @@
 ### (1) Rev. 9:1-12, - 5th trumpet, the action of Satan
 > And the fifth angel sounded, and I saw a star fall from heaven unto the earth: and to him was given the key of the bottomless pit. And he opened the bottomless pit; and there arose a smoke out of the pit, as the smoke of a great furnace; and the sun and the air were darkened by reason of the smoke of the pit. And there came out of the smoke locusts upon the earth: and unto them was given power, as the scorpions of the earth have power. And it was commanded them that they should not hurt the grass of the earth, neither any green thing, neither any tree; but only those men which have not the seal of God in their foreheads. And to them it was given that they should not kill them, but that they should be tormented five months: and their torment was as the torment of a scorpion, when he striketh a man. And in those days shall men seek death, and shall not find it; and shall desire to die, and death shall flee from them. And the shapes of the locusts were like unto horses prepared unto battle; and on their heads were as it were crowns like gold, and their faces were as the faces of men. And they had hair as the hair of women, and their teeth were as the teeth of lions. And they had breastplates, as it were breastplates of iron; and the sound of their wings was as the sound of chariots of many horses running to battle. And they had tails like unto scorpions, and there were stings in their tails: and their power was to hurt men five months. And they had a king over them, which is the angel of the bottomless pit, whose name in the Hebrew tongue is Abaddon, but in the Greek tongue hath his name Apollyon. One woe is past; and, behold, there come two woes more hereafter. (Rev. 9:1-12, KJV)
 
-#### (a) Rev. 9:1, - fallen star (c.)
+#### (a) Rev. 9:1, - fallen star (Satan)
 > And the fifth angel sounded, and I saw a star fall from heaven unto the earth: and to him was given the key of the bottomless pit. (Rev. 9:1, KJV)
 
 #### (b) Rev. 9:2, - the power to open the abyss (the prison of demons)
@@ -194,7 +194,7 @@
 > And there was given me a reed like unto a rod: and the angel stood, saying, Rise, and measure the temple of God, and the altar, and them that worship therein. (Rev. 11:1, KJV)
 > Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him, That ye be not soon shaken in mind, or be troubled, neither by spirit, nor by word, nor by letter as from us, as that the day of Christ is at hand. Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition; Who opposeth and exalteth himself above all that is called God, or that is worshipped; so that he as God sitteth in the temple of God, shewing himself that he is God. Remember ye not, that, when I was yet with you, I told you these things? (2 Thess. 2:1-5, KJV)
 
-#### (c) 42 months (3.5 years) – the end of the Gentile times, the time for Israel, the 1st half of the week, the adoption of Judaism by the Gentiles
+#### (c) 42 months (3.5 years) – the end of the time of the Gentiles, the time for Israel, the 1st half of the week, the adoption of Judaism by the Gentiles
 - ("they have been given an outer court" and "they will trample on the holy city")
 - Rom. 11:25
 
@@ -203,7 +203,7 @@
 ### (2) Rev. 11:3-6, - transmission of the Word of God, the Covenant, Christ, two witnesses of God
 > And I will give power unto my two witnesses, and they shall prophesy a thousand two hundred and threescore days, clothed in sackcloth. These are the two olive trees, and the two candlesticks standing before the God of the earth. And if any man will hurt them, fire proceedeth out of their mouth, and devoureth their enemies: and if any man will hurt them, he must in this manner be killed. These have power to shut heaven, that it rain not in the days of their prophecy: and have power over waters to turn them to blood, and to smite the earth with all plagues, as often as they will. (Rev. 11:3-6, KJV)
 
-#### (a) 1260 days (3.5 years, 1st part of the message weeks) – the time of service
+#### (a) 1260 days (3.5 years, 1st part of the last week) – the time of service
 
 #### (b) Transmitting the Word of God, the Covenant, and Christ – serving Israel. Rom. 11:25
 > For I would not, brethren, that ye should be ignorant of this mystery, lest ye should be wise in your own conceits; that blindness in part is happened to Israel, until the fulness of the Gentiles be come in. (Rom. 11:25, KJV)

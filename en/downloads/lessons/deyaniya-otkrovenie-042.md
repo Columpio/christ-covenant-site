@@ -24,7 +24,7 @@
 #### (b) Rom. 8:2, - the importance of understanding the law of "sin and death." (Original sin is the power of sin, death and hell, and Satan)
 > For the law of the Spirit of life in Christ Jesus hath made me free from the law of sin and death. (Rom. 8:2, KJV)
 
-#### (c) Rom. 8:2, - the importance of understanding the law of the "spirit of life in Christ" (Fulfilling the sentence of the Word of God instead of man – the Sacrifice and Feat of Xp)
+#### (c) Rom. 8:2, - the importance of understanding the law of the "spirit of life in Christ" (Fulfilling the sentence of the Word of God instead of man – the Sacrifice and Feat of Christ)
 > For the law of the Spirit of life in Christ Jesus hath made me free from the law of sin and death. (Rom. 8:2, KJV)
 
 #### (d) The importance of understanding the legitimate liberation of man
@@ -89,7 +89,7 @@
 ### (2) Rom. 8:17-18, - the importance of fulfilling the purpose
 > And if children, then heirs; heirs of God, and joint-heirs with Christ; if so be that we suffer with him, that we may be also glorified together. For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us. (Rom. 8:17-18, KJV)
 
-### (3) Rom. 8:19-22, - the consequences of rejecting and accepting the Word of God, the Covenant, and Christ (Adam's sin is the curse of creation, Christ's sacrifice is restoration).
+### (3) Rom. 8:19-22, - consequences of rejecting and accepting the Word of God, the Covenant, and Christ (Adam's sin is the curse of creation, Christ's sacrifice is restoration)
 > For the earnest expectation of the creature waiteth for the manifestation of the sons of God. For the creature was made subject to vanity, not willingly, but by reason of him who hath subjected the same in hope, Because the creature itself also shall be delivered from the bondage of corruption into the glorious liberty of the children of God. For we know that the whole creation groaneth and travaileth in pain together until now. (Rom. 8:19-22, KJV)
 
 ### (4) Rom. 8:23, - the second coming of Christ, the resurrection of the dead, the importance of understanding the stages of God's plan of salvation

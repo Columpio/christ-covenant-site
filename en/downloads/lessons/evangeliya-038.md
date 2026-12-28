@@ -63,7 +63,7 @@
 #### (a) Gen. 3:7, is the beginning of religion, the work of Satan
 > And the eyes of them both were opened, and they knew that they were naked; and they sewed fig leaves together, and made themselves aprons. (Gen. 3:7, KJV)
 
-#### (b) Gal. 2:16, 21; 5:4; 3:10, - distortion and contrast. The Word of God, the Covenant, Christ, salvation through human deeds and efforts, the essence of religion
+#### (b) Gal. 2:16, 21; 5:4; 3:10, - distortion and opposition to the Word of God, the Covenant, Christ, salvation through human deeds and efforts, the essence of religion
 > Knowing that a man is not justified by the works of the law, but by the faith of Jesus Christ, even we have believed in Jesus Christ, that we might be justified by the faith of Christ, and not by the works of the law: for by the works of the law shall no flesh be justified. (Gal. 2:16, KJV)
 > I do not frustrate the grace of God: for if righteousness come by the law, then Christ is dead in vain. (Gal. 2:21, KJV)
 > Christ is become of no effect unto you, whosoever of you are justified by the law; ye are fallen from grace. (Gal. 5:4, KJV)
@@ -147,7 +147,7 @@
 ### (7) Matt. 23:24-28, - false righteousness, human deeds, non-acceptance of the Word of God
 > Ye blind guides, which strain at a gnat, and swallow a camel. Woe unto you, scribes and Pharisees, hypocrites! for ye make clean the outside of the cup and of the platter, but within they are full of extortion and excess. Thou blind Pharisee, cleanse first that which is within the cup and platter, that the outside of them may be clean also. Woe unto you, scribes and Pharisees, hypocrites! for ye are like unto whited sepulchres, which indeed appear beautiful outward, but are within full of dead men’s bones, and of all uncleanness. Even so ye also outwardly appear righteous unto men, but within ye are full of hypocrisy and iniquity. (Matt. 23:24-28, KJV)
 
-### (8) Matt. 23:29-36, - constant opposition to the Word of God, the Covenant, to Christ, the murders of God's prophets, the children of the devil, the actions of Satan John 8:44
+### (8) Matt. 23:29-36, - constant opposition to the Word of God, the Covenant, Christ, the murders of God's prophets, the children of the devil, the actions of Satan John 8:44
 > Woe unto you, scribes and Pharisees, hypocrites! because ye build the tombs of the prophets, and garnish the sepulchres of the righteous, And say, If we had been in the days of our fathers, we would not have been partakers with them in the blood of the prophets. Wherefore ye be witnesses unto yourselves, that ye are the children of them which killed the prophets. Fill ye up then the measure of your fathers. Ye serpents, ye generation of vipers, how can ye escape the damnation of hell? Wherefore, behold, I send unto you prophets, and wise men, and scribes: and some of them ye shall kill and crucify; and some of them shall ye scourge in your synagogues, and persecute them from city to city: That upon you may come all the righteous blood shed upon the earth, from the blood of righteous Abel unto the blood of Zacharias son of Barachias, whom ye slew between the temple and the altar. Verily I say unto you, All these things shall come upon this generation. (Matt. 23:29-36, KJV)
 > Ye are of your father the devil, and the lusts of your father ye will do. He was a murderer from the beginning, and abode not in the truth, because there is no truth in him. When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it. (John 8:44, KJV)
 

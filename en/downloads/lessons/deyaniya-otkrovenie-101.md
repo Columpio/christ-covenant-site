@@ -36,7 +36,7 @@
 
 #### (a) God appeared in the flesh – the importance of Christ for every human being
 
-#### (b) Justified Himself in the Spirit – the fulfillment of the Word of God, the salvation of man
+#### (b) Justified Himself in the Spirit – the fulfillment of God's Word, the salvation of mankind
 
 #### (c) He showed Himself to the Angels – the confirmation and fulfillment of the Father's will, the crushing of Satan and his power, the promise of the 2nd coming
 

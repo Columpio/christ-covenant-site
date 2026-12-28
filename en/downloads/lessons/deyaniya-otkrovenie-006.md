@@ -44,7 +44,7 @@
 
 ### (1) The importance of the disciple (Ananias), the importance of knowing and transmitting the Word of God, the Covenant, Christ, and fulfilling the purpose (Damascus)
 
-### (2) The importance of accepting Jesus as the Messiah, Christ, accepting His Sacrifice, Paul's epiphany (understanding the Scriptures, grace B), salvation and rebirth, Paul's overflowing with the Holy Spirit
+### (2) The importance of accepting Jesus as the Messiah, Christ, accepting His Sacrifice, Paul's epiphany (understanding the Scriptures, the grace of God), salvation and rebirth, Paul's overflowing with the Holy Spirit
 
 ### (3) The importance of Water Baptism, Paul's visible affirmation of entering into a Covenant with God, and the fulfillment of God's will
 
@@ -96,9 +96,9 @@
 > And when Saul was come to Jerusalem, he assayed to join himself to the disciples: but they were all afraid of him, and believed not that he was a disciple. But Barnabas took him, and brought him to the apostles, and declared unto them how he had seen the Lord in the way, and that he had spoken to him, and how he had preached boldly at Damascus in the name of Jesus. And he was with them coming in and going out at Jerusalem. And he spake boldly in the name of the Lord Jesus, and disputed against the Grecians: but they went about to slay him. Which when the brethren knew, they brought him down to Cæsarea, and sent him forth to Tarsus. (Acts 9:26-30, KJV)
 > And it came to pass, that, when I was come again to Jerusalem, even while I prayed in the temple, I was in a trance; And saw him saying unto me, Make haste, and get thee quickly out of Jerusalem: for they will not receive thy testimony concerning me. And I said, Lord, they know that I imprisoned and beat in every synagogue them that believed on thee: And when the blood of thy martyr Stephen was shed, I also was standing by, and consenting unto his death, and kept the raiment of them that slew him. And he said unto me, Depart: for I will send thee far hence unto the Gentiles. (Acts 22:17-21, KJV)
 
-### (6) 41 A.D. – Peter's calling to the preaching of the Gentiles. (Acts 10)
+### (6) 41 A.D. – Peter's calling to preach to the Gentiles (Acts 10)
 
-### (7) 42 A.D. – the beginning of the ministry of Barnabas and Paul the Pagan, Antioch (Syria), the birth of the Antiochian Church (Acts 11:19-26)
+### (7) 42 A.D. – the beginning of the ministry of Barnabas and Paul to the Gentiles, Antioch (Syria), the birth of the Antiochian Church (Acts 11:19-26)
 > Now they which were scattered abroad upon the persecution that arose about Stephen travelled as far as Phenice, and Cyprus, and Antioch, preaching the word to none but unto the Jews only. And some of them were men of Cyprus and Cyrene, which, when they were come to Antioch, spake unto the Grecians, preaching the Lord Jesus. And the hand of the Lord was with them: and a great number believed, and turned unto the Lord. Then tidings of these things came unto the ears of the church which was in Jerusalem: and they sent forth Barnabas, that he should go as far as Antioch. Who, when he came, and had seen the grace of God, was glad, and exhorted them all, that with purpose of heart they would cleave unto the Lord. For he was a good man, and full of the Holy Ghost and of faith: and much people was added unto the Lord. Then departed Barnabas to Tarsus, for to seek Saul: And when he had found him, he brought him unto Antioch. And it came to pass, that a whole year they assembled themselves with the church, and taught much people. And the disciples were called Christians first in Antioch. (Acts 11:19-26, KJV)
 
 #### (a) Damascus – Arabia – Damascus – Jerusalem – Tarsus – Antioch, God's sovereignty and control, God's timetable

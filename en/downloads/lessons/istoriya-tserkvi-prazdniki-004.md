@@ -115,7 +115,7 @@
 
 ### (1) The heresy of Arians (Arianism), Macedonians (Doukhobors) and Eumenomians, Anomaeans (1st and 2nd Ecumenical Councils) – denial of the Divinity of Christ and the Holy Spirit, denial of the Trinity of the Holy, True God. (God the Father is the true God, God the Son is a created person, God the Holy Spirit is a created person or divine energy)
 
-#### (a) Christ is divine and human. nature is inseparably united in one Person, without transformation or mixing (The visible image of the Holy and Triune God, the fullness of the Deity physically – the ability to see and understand God)
+#### (a) Christ – The divine and human natures are inseparably united in one Person, without transformation or mixing (The visible image of the Holy and Triune God, the fullness of the Deity physically – the ability to see and understand God)
 
 #### (b) Fulfillment of the Word of God – Jesus Christ as God and Creator (the right to be responsible for his creation), and as a perfect, sinless Man in the likeness of sinful flesh (the right to accept suffering and death for all the sins of mankind) Col. 1:15-17,Eph. 3:9, - 1 Tim. 3:16,Rom. 8:3, - Heb. 2:9; 10:14
 > Who is the image of the invisible God, the firstborn of every creature: For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him: And he is before all things, and by him all things consist. (Col. 1:15-17, KJV)
@@ -149,7 +149,7 @@
 
 #### (c) Faith in another, non–biblical Christ (100% Human, and 100% God) is a sin leading to death, the impossibility of salvation
 
-### (4) Nestorianism (archep. Nestorius, 4th Ecumenical Council) – incorrect teaching about two persons in Jesus Christ
+### (4) Nestorianism (Archbishop Nestorius, 4th Ecumenical Council) – incorrect teaching about two persons in Jesus Christ
 
 #### (a) Fulfillment of the Word of God – Jesus Christ as God and Creator (the right to be responsible for his creation), and as a perfect, sinless Man in the likeness of sinful flesh (the right to accept suffering and death for all the sins of mankind)
 

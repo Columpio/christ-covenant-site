@@ -54,7 +54,7 @@
 
 ## 3) Understanding the purpose of the Church
 
-### (1) Knowledge, transmission of the Word of God, the Covenant, Christ, All Eves, disciples, the coming of Christ (The special importance of preserving the purity of Christ's teaching)
+### (1) Knowledge, transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, the disciples, the coming of Christ (The special importance of preserving the purity of Christ's teaching)
 
 ### (2) The Beginning of Worldwide Evangelization – me and my place of residence (Abraham, Paul)
 

@@ -63,7 +63,7 @@
 
 #### (a) The lamps are a prototype of the Word of God, the Covenant, Christ, and the life of faith
 
-#### (b) The trumpet call – understanding and fulfilling the purpose. (Knowledge and devotion to the Word of God. The New Testament, Christ, Worldwide Evangelization, the coming of Christ)
+#### (b) The trumpet call – understanding and fulfilling the purpose. (Knowledge and dedication of the Word of God, the Covenant, Christ, Worldwide Evangelization, the coming of Christ)
 
 #### (c) The cry "the sword of the Lord and Gideon" is a proclamation of the Word of God, the Covenant, and Christ
 

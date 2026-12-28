@@ -72,7 +72,7 @@
 ### (1) 1 Tim. 6:1-2, - the importance of proper working relationships, the importance of fulfilling the destiny of God's people
 > Let as many servants as are under the yoke count their own masters worthy of all honour, that the name of God and his doctrine be not blasphemed. And they that have believing masters, let them not despise them, because they are brethren; but rather do them service, because they are faithful and beloved, partakers of the benefit. These things teach and exhort. (1 Tim. 6:1-2, KJV)
 
-### (2) 1 Tim. 6:3-5, - the importance of the correct and pure teaching of the Word of God. The Covenant, Christ, edification and grace to every man. (Misunderstanding the Word of God, the Covenant, and Christ is piety for gain)
+### (2) 1 Tim. 6:3-5, - the importance of the correct and pure teaching of the Word of God, the Covenant, Christ, edification and grace to every man. (Misunderstanding the Word of God, the Covenant, and Christ is piety for gain)
 > If any man teach otherwise, and consent not to wholesome words, even the words of our Lord Jesus Christ, and to the doctrine which is according to godliness; He is proud, knowing nothing, but doting about questions and strifes of words, whereof cometh envy, strife, railings, evil surmisings, Perverse disputings of men of corrupt minds, and destitute of the truth, supposing that gain is godliness: from such withdraw thyself. (1 Tim. 6:3-5, KJV)
 
 ### (3) 1 Tim. 6:6-8, - the importance of understanding God's control, being pious and contented, understanding the transience of the visible, the importance of fulfilling destiny
@@ -81,7 +81,7 @@
 ### (4) 1 Tim. 6:9-10, - misunderstanding of the Word of God, the Covenant, Christ, idols, deviation from the faith of God, life visible (tribulation)
 > But they that will be rich fall into temptation and a snare, and into many foolish and hurtful lusts, which drown men in destruction and perdition. For the love of money is the root of all evil: which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows. (1 Tim. 6:9-10, KJV)
 
-### (5) 1 Tim. 6:11-12, - the importance of the Word of God. The Covenant, Christ, the importance of fulfilling the destiny, the importance of confession in front of many witnesses
+### (5) 1 Tim. 6:11-12, - the importance of the Word of God, the Covenant, Christ, the importance of fulfilling the destiny, the importance of confession in front of many witnesses
 > But thou, O man of God, flee these things; and follow after righteousness, godliness, faith, love, patience, meekness. Fight the good fight of faith, lay hold on eternal life, where unto thou art also called, and hast professed a good profession before many witnesses. (1 Tim. 6:11-12, KJV)
 
 ### (6) 1 Tim. 6:13-14, - the importance of keeping the Commandment of the Covenant until the Second Coming of Jesus Christ. (The Divinity of Christ and the Sufficiency of His Sacrifice)
@@ -92,7 +92,7 @@
 
 #### (a) The trinity of God means that God is one in numerical terms and that there are three eternal differences in the essence of God – the Personality of God the Father, the Personality of God the Word (Son), the Personality of God the Holy Spirit, each of which is God and equal in Power and Glory, manifesting Themselves simultaneously and jointly in three Hypostases, without the possibility of separation in Themselves – the Holy and Indivisible Trinity. (Creation cannot see or embrace God – the Absolute of God, the Holy, Invisible, Omnipresent and Eternal God)
 
-#### (b) Christ is divine and human. nature is inseparably united in one Person, without transformation or confusion (The visible image of the Holy and Triune God, the fullness of the Deity physically – the ability to see and understand God) John 4:24,1 John 4:12,1 Tim. 6:16, - John 1:1, 14, 18,2 Cor. 4:4, Col. 2:9; 1:15-20,Eph. 3:9,Heb. 1:1-3,John 6:62; 17:5,Matt. 17:2
+#### (b) Christ – The divine and human natures are inseparably united in one Person, without transformation or mixing (The visible image of the Holy and Triune God, the fullness of the Deity physically – the ability to see and understand God) John 4:24,1 John 4:12,1 Tim. 6:16, - John 1:1, 14, 18,2 Cor. 4:4, Col. 2:9; 1:15-20,Eph. 3:9,Heb. 1:1-3,John 6:62; 17:5,Matt. 17:2
 > God is a Spirit: and they that worship him must worship him in spirit and in truth. (John 4:24, KJV)
 > No man hath seen God at any time. If we love one another, God dwelleth in us, and his love is perfected in us. (1 John 4:12, KJV)
 > Who only hath immortality, dwelling in the light which no man can approach unto; whom no man hath seen, nor can see: to whom be honour and power everlasting. Amen. (1 Tim. 6:16, KJV)

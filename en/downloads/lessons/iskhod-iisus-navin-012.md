@@ -17,7 +17,7 @@
 
 #### (a) The importance of the Word of God, the Covenant, and Christ for man – Emmanuel
 
-#### (b) An inaccurate understanding of God's Word. There is no covenant, there is no Christ, there is no Emmanuel
+#### (b) Inaccurate understanding of the Word of God, the Covenant, Christ – slavery, there is no Emmanuel
 
 ### (2) Christ as the Only Mediator between His people and God (Moses)
 

@@ -113,7 +113,7 @@
 
 ## Conclusion:
 
-### (1) The importance of understanding sin. human beings (children of God)
+### (1) The importance of understanding the sinful nature of man (children of God)
 
 ### (2) The importance of understanding God's Sovereignty and Control
 

@@ -22,7 +22,7 @@
 
 ## 2) Ruth 1:1-5, - rejection of the Word of God, the Covenant, and Christ
 
-### (1) Understanding God's sovereignty and control (spirit. laws)
+### (1) Understanding God's Sovereignty and Control (spiritual laws)
 
 #### (a) God's permission – hunger, difficulties (life circumstances)
 
@@ -32,7 +32,7 @@
 
 #### (c) The importance of understanding and fulfilling purpose
 
-### (2) The importance of the visible – the disregard of the Word of God, the Covenant, of Christ
+### (2) The importance of the visible – the disregard of the Word of God, the Covenant, Christ
 
 #### (a) The abandonment of Canaan, the pagan nations (destination)
 
@@ -48,7 +48,7 @@
 
 #### (b) The death of Naomi's sons is the rejection of the Word of God, the Covenant, and Christ
 
-## 3) Ruth 1:6-22, - inaccurate understanding of the Word of God, the Covenant, Chr (purpose)
+## 3) Ruth 1:6-22, - inaccurate understanding of the Word of God, the Covenant, Christ (purpose)
 
 ### (1) Idols of Naomi – husband, family
 
@@ -135,7 +135,7 @@
 > The Jews answered him, saying, For a good work we stone thee not; but for blasphemy; and because that thou, being a man, makest thyself God. (John 10:33, KJV)
 > What shall we say then? That the Gentiles, which followed not after righteousness, have attained to righteousness, even the righteousness which is of faith. But Israel, which followed after the law of righteousness, hath not attained to the law of righteousness. Wherefore? Because they sought it not by faith, but as it were by the works of the law. For they stumbled at that stumblingstone; As it is written, Behold, I lay in Sion a stumblingstone and rock of offence: and whosoever believeth on him shall not be ashamed. (Rom. 9:30-33, KJV)
 
-### (3) Hiding the true descendants of Abraham among Jews and Gentiles. (2000 years people of God – 2000 years Jews – 2000 years Gentiles) John 10:14-16,Rom. 11:25-26; 2:11 (2:11)
+### (3) Hiding the true descendants of Abraham among Jews and Gentiles (2000 years the people of God – 2000 years Jews – 2000 years Gentiles) John 10:14-16,Rom. 11:25-26; 2:11 (2:11)
 > I am the good shepherd, and know my sheep, and am known of mine. As the Father knoweth me, even so know I the Father: and I lay down my life for the sheep. And other sheep I have, which are not of this fold: them also I must bring, and they shall hear my voice; and there shall be one fold, and one shepherd. (John 10:14-16, KJV)
 > For I would not, brethren, that ye should be ignorant of this mystery, lest ye should be wise in your own conceits; that blindness in part is happened to Israel, until the fulness of the Gentiles be come in. And so all Israel shall be saved: as it is written, There shall come out of Sion the Deliverer, and shall turn away ungodliness from Jacob: (Rom. 11:25-26, KJV)
 > For there is no respect of persons with God. (Rom. 2:11, KJV)

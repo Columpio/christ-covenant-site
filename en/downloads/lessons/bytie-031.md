@@ -129,7 +129,7 @@
 
 #### (a) Communion is the confession of sins and God's method of solution. (An attempt at purification outside of the Sacrifice and Asceticism of Christ is heresy)
 
-#### (b) Communion is the affirmation of the Word of God, the Covenant, of Christ, and a constant reminder of the cause of the righteousness and holiness of God's people.
+#### (b) Communion is the affirmation of the Word of God, the Covenant, and Christ, and a constant reminder of the cause of the righteousness and holiness of God's people.
 
 #### (c) Prohibition of participation in the Communion of the children of God – works of the Law, religion. (There has never been, there is not, and there will not be worthy ones). 1 Cor. 11:23-32
 > For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread: And when he had given thanks, he brake it, and said, Take, eat: this is my body, which is broken for you: this do in remembrance of me. After the same manner also he took the cup, when he had supped, saying, This cup is the new testament in my blood: this do ye, as oft as ye drink it, in remembrance of me. For as often as ye eat this bread, and drink this cup, ye do shew the Lord’s death till he come. Wherefore whosoever shall eat this bread, and drink this cup of the Lord, unworthily, shall be guilty of the body and blood of the Lord. But let a man examine himself, and so let him eat of that bread, and drink of that cup. For he that eateth and drinketh unworthily, eateth and drinketh damnation to himself, not discerning the Lord’s body. For this cause many are weak and sickly among you, and many sleep. For if we would judge ourselves, we should not be judged. But when we are judged, we are chastened of the Lord, that we should not be condemned with the world. (1 Cor. 11:23-32, KJV)
@@ -157,7 +157,7 @@
 
 ## 6) Communion is a visible affirmation of acceptance of the Word of God, the Covenant, and Christ and participation in the Covenant with God.
 
-### (1) Confession (knowledge, transmission of the Word of God, Covenant, Christ) – constantly
+### (1) Confession (knowledge, transmission of the Word of God, the Covenant, Christ) – constantly
 
 ### (2) The Breaking of Bread – the seventh day, the liturgy of the Divine Service
 

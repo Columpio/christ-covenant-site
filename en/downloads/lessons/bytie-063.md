@@ -39,7 +39,7 @@
 ### (1) Job 1:6-11, - The importance of understanding Satan's actions
 > Now there was a day when the sons of God came to present themselves before the LORD, and Satan came also among them. And the LORD said unto Satan, Whence comest thou? Then Satan answered the LORD, and said, From going to and fro in the earth, and from walking up and down in it. And the LORD said unto Satan, Hast thou considered my servant Job, that there is none like him in the earth, a perfect and an upright man, one that feareth God, and escheweth evil? Then Satan answered the LORD, and said, Doth Job fear God for nought? Hast not thou made an hedge about him, and about his house, and about all that he hath on every side? thou hast blessed the work of his hands, and his substance is increased in the land. But put forth thine hand now, and touch all that he hath, and he will curse thee to thy face. (Job 1:6-11, KJV)
 
-#### (a) S. is an angel, completely controlled by God. Heb. 1:14
+#### (a) Satan is an angel, completely controlled by God. Heb. 1:14
 > Are they not all ministering spirits, sent forth to minister for them who shall be heirs of salvation? (Heb. 1:14, KJV)
 
 #### (b) The action of Satan is a person's right to choose, a test of motivation for faith in God (Emmanuel, the invisible, not holding on to the visible)

@@ -55,7 +55,7 @@
 
 #### (b) The knowledge of Truth is true freedom.
 
-### (2) John 8:33-36, - misunderstanding of physics. and spiritual reality
+### (2) John 8:33-36, - misunderstanding of physical and spiritual reality
 > They answered him, We be Abraham’s seed, and were never in bondage to any man: how sayest thou, Ye shall be made free? Jesus answered them, Verily, verily, I say unto you, Whosoever committeth sin is the servant of sin. And the servant abideth not in the house for ever: but the Son abideth ever. If the Son therefore shall make you free, ye shall be free indeed. (John 8:33-36, KJV)
 
 #### (a) Misunderstanding of the problem of physical slavery
@@ -94,7 +94,7 @@
 
 ## Conclusion:
 
-### (1) The importance of understanding the spiritual problem (sin. a person)
+### (1) The importance of understanding the spiritual problem (the sinful nature of man)
 
 ### (2) The importance of systematic study of the Word of God
 

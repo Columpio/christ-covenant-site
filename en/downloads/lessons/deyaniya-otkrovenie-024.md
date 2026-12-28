@@ -26,7 +26,7 @@
 
 #### (c) The importance of saving the family is God's action
 
-#### (d) The wife's submissiveness is physical. and a shower. (husband), spiritual (God)
+#### (d) Wife's submission – physical and mental (husband), spiritual (God)
 
 #### (e) The importance of living a right life in God is a visible example
 

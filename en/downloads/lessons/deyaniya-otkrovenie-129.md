@@ -86,11 +86,11 @@
 
 #### (b) V.Z., the people of God (true Israel) – acceptance of the Word of God, the Covenant, Christ, every born-again person. (False Israel – rejection of the Word of God, the Covenant, Christ, Jews born in the flesh, the works of the law, rejection of Jesus as Christ)
 
-#### (c) N.Z., the Church of Christ (true Israel) – acceptance of the Word of God, the Covenant, Christ, every born-again person, Jews and Gentiles. (False Israel – non-acceptance of the Word of God, the Covenant, Christ, Jews born in the flesh, the works of the law, non-acceptance of Jesus as Christ)
+#### (c) N.Z., the Church of Christ (true Israel) – acceptance of the Word of God, the Covenant, Christ, every born-again person, Jews and Gentiles (False Israel – rejection of the Word of God, the Covenant, Christ, Jews born in the flesh, works of the law, rejection of Jesus as Christ)
 
 ### (4) Understanding the Purpose of the Church and Worldwide Evangelization
 
-#### (a) Knowledge, transmission of the Word of God, the Covenant, Christ, All Eves, disciples, the coming of Christ (The special importance of preserving the purity of Christ's teaching)
+#### (a) Knowledge, transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, the disciples, the coming of Christ (The special importance of preserving the purity of Christ's teaching)
 
 #### (b) The beginning of Worldwide Evangelization – me and my place of residence (Abraham, Paul)
 
@@ -130,7 +130,7 @@
 #### (a) The acceptance of Jesus of Nazareth as the Messiah, Christ – God appeared in the flesh. 1 Tim. 3:16
 > And without controversy great is the mystery of godliness: God was manifest in the flesh, justified in the Spirit, seen of angels, preached unto the Gentiles, believed on in the world, received up into glory. (1 Tim. 3:16, KJV)
 
-#### (b) Accepting the Sacrifice of Jesus Christ as God's only method of forgiveness of all sins (past, present, future), justification and adoption of every human being. Col. 2:13
+#### (b) Accepting the Sacrifice of Jesus Christ as God's only method of forgiveness of all sins (past, present, and future), justification, and adoption of every human being. Col. 2:13
 > And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses; (Col. 2:13, KJV)
 
 ### (2) The importance of fulfilling the purpose

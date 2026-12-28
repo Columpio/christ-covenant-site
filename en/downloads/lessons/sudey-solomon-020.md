@@ -8,7 +8,7 @@
 > And out of the ground made the LORD God to grow every tree that is pleasant to the sight, and good for food; the tree of life also in the midst of the garden, and the tree of knowledge of good and evil. (Gen. 2:9, KJV)
 > And the LORD God commanded the man, saying, Of every tree of the garden thou mayest freely eat: But of the tree of the knowledge of good and evil, thou shalt not eat of it: for in the day that thou eatest thereof thou shalt surely die. (Gen. 2:16-17, KJV)
 
-## 2) Understanding of the fall – original sin, sin. human Ps. 51:5; 14:1-3; 49:7 (Gen. 3:1-7, - Rom. 5:12; 6:23,Eph. 2:2)
+## 2) Understanding of the fall – original sin, the sinful essence of man Ps. 51:5; 14:1-3; 49:7 (Gen. 3:1-7, - Rom. 5:12; 6:23,Eph. 2:2)
 > Behold, I was shapen in iniquity; and in sin did my mother conceive me. (Ps. 51:5, KJV)
 > To the chief Musician, A Psalm of David. The fool hath said in his heart, There is no God. They are corrupt, they have done abominable works, there is none that doeth good. The LORD looked down from heaven upon the children of men, to see if there were any that did understand, and seek God. They are all gone aside, they are all together become filthy: there is none that doeth good, no, not one. (Ps. 14:1-3, KJV)
 > None of them can by any means redeem his brother, nor give to God a ransom for him: (Ps. 49:7, KJV)
@@ -90,8 +90,8 @@
 
 #### (a) Understanding the Word of God, the Covenant, and Christ – confidence in God's guidance, forgiveness of sins, and salvation (not mysticism, but the importance of learning)
 
-#### (b) The impossibility of trusting in God without understanding the Word of God, the Covenant,
+#### (b) The impossibility of trusting in God without understanding the Word of God, the Covenant, and Christ
 
 #### (c) The experience of faith is the struggle between the new and the old nature of man. (Emotional experiences and affirmation of the Word of God, the Covenant, and Christ)
 
-#### (d) A man according to the heart of God (sin. is. – religion and Bl. The message)
+#### (d) A man according to the heart of God (sinful essence – religion and Bl. The message)

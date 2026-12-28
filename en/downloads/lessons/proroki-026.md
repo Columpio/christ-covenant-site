@@ -44,11 +44,11 @@
 
 #### (c) Darius the 1st (522-486 BC) - permission to continue the restoration of the Temple (520 BC), epistle to Zechariah Ave.
 
-#### (d) Completion of the restoration. Temple (516 BC) Ezra 6 (15)
+#### (d) Completion of the restoration of the Temple (516 BC) Ezra 6 (15)
 
 ## 5) Hag. 1 (circa 535 BC), – the importance of the Word of God, the Covenant, and Christ
 
-### (1) Hag. 1:1-11, - the importance of fulfilling the destiny of the people of God, the knowledge and dedication of the Word of God, the Covenant, Christ, the Temple, the Sun. Ev, the parish of Christ
+### (1) Hag. 1:1-11, - the importance of fulfilling the destiny of God's people, the knowledge and dedication of the Word of God, the Covenant, Christ, the Temple, Worldwide Evangelization, the coming of Christ
 > In the second year of Darius the king, in the sixth month, in the first day of the month, came the word of the LORD by Haggai the prophet unto Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Josedech, the high priest, saying, Thus speaketh the LORD of hosts, saying, This people say, The time is not come, the time that the LORD’s house should be built. Then came the word of the LORD by Haggai the prophet, saying, Is it time for you, O ye, to dwell in your cieled houses, and this house lie waste? Now therefore thus saith the LORD of hosts; Consider your ways. Ye have sown much, and bring in little; ye eat, but ye have not enough; ye drink, but ye are not filled with drink; ye clothe you, but there is none warm; and he that earneth wages earneth wages to put it into a bag with holes. Thus saith the LORD of hosts; Consider your ways. Go up to the mountain, and bring wood, and build the house; and I will take pleasure in it, and I will be glorified, saith the LORD. Ye looked for much, and, lo, it came to little; and when ye brought it home, I did blow upon it. Why? saith the LORD of hosts. Because of mine house that is waste, and ye run every man unto his own house. Therefore the heaven over you is stayed from dew, and the earth is stayed from her fruit. And I called for a drought upon the land, and upon the mountains, and upon the corn, and upon the new wine, and upon the oil, and upon that which the ground bringeth forth, and upon men, and upon cattle, and upon all the labour of the hands. (Hag. 1:1-11, KJV)
 
 #### (a) The purpose and meaning of the Tabernacle, the Temple (the prototype of Jesus Christ) is the salvation and reconciliation of man with God
@@ -56,7 +56,7 @@
 #### (b) The reason for the destruction of the Temple is the rejection of the knowledge and transmission of the Word of God, the Covenant, Christ, World Evangelization, preparation for the coming of Christ, religion
 - (1st time – 586 BC, Nebuchadnezzar, 2nd time – 70 BC, Titus)
 
-#### (c) The restoration of the Temple – the knowledge and transmission of the Word of God, the Covenant, the Church, the disciples, World Evangelization, the preparation of the 1st coming of Christ. Acts 2:1-11
+#### (c) The restoration of the Temple – the knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, World Evangelization, the preparation of the 1st coming of Christ. Acts 2:1-11
 > And when the day of Pentecost was fully come, they were all with one accord in one place. And suddenly there came a sound from heaven as of a rushing mighty wind, and it filled all the house where they were sitting. And there appeared unto them cloven tongues like as of fire, and it sat upon each of them. And they were all filled with the Holy Ghost, and began to speak with other tongues, as the Spirit gave them utterance. And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven. Now when this was noised abroad, the multitude came together, and were confounded, because that every man heard them speak in his own language. And they were all amazed and marvelled, saying one to another, Behold, are not all these which speak Galilæans? And how hear we every man in our own tongue, wherein we were born? Parthians, and Medes, and Elamites, and the dwellers in Mesopotamia, and in Judæa, and Cappadocia, in Pontus, and Asia, Phrygia, and Pamphylia, in Egypt, and in the parts of Libya about Cyrene, and strangers of Rome, Jews and proselytes, Cretes and Arabians, we do hear them speak in our tongues the wonderful works of God. (Acts 2:1-11, KJV)
 
 #### (d) Refusal to fulfill the destiny of God's people, carnal Christianity, a difficult life. Matt. 6:33,Gal. 6:7-8

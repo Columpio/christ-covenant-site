@@ -69,7 +69,7 @@
 ### (4) Matt. 25:34, - salvation, God's foreknowledge
 > Then shall the King say unto them on his right hand, Come, ye blessed of my Father, inherit the kingdom prepared for you from the foundation of the world: (Matt. 25:34, KJV)
 
-### (5) Matt. 25:35-40, - transmission of the Word of God, the Covenant, Christ, children of God, eternal life. (True food and drink, true home, true clothing, true medicine and liberation – spiritual and physical human needs)
+### (5) Matt. 25:35-40, - transmission of the Word of God, the Covenant, Christ, children of God, eternal life. (True food and drink, true home, true clothing, true medicine and liberation are the spiritual and physical needs of man)
 > For I was an hungred, and ye gave me meat: I was thirsty, and ye gave me drink: I was a stranger, and ye took me in: Naked, and ye clothed me: I was sick, and ye visited me: I was in prison, and ye came unto me. Then shall the righteous answer him, saying, Lord, when saw we thee an hungred, and fed thee? or thirsty, and gave thee drink? When saw we thee a stranger, and took thee in? or naked, and clothed thee? Or when saw we thee sick, or in prison, and came unto thee? And the King shall answer and say unto them, Verily I say unto you, Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me. (Matt. 25:35-40, KJV)
 
 #### (e) Matt. 25:41-46, - rejection of the Word of God, the Covenant, Christ, children of the devil, death

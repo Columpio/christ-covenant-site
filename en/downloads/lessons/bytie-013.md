@@ -47,7 +47,7 @@
 > Of which salvation the prophets have enquired and searched diligently, who prophesied of the grace that should come unto you: Searching what, or what manner of time the Spirit of Christ which was in them did signify, when it testified beforehand the sufferings of Christ, and the glory that should follow. (1 Pet. 1:10-11, KJV)
 > To him give all the prophets witness, that through his name whosoever believeth in him shall receive remission of sins. (Acts 10:43, KJV)
 
-#### (b) Gen. 7:2-3, - the importance of Worship (seven pairs of pure lives)
+#### (b) Gen. 7:2-3, - the importance of Worship (seven pairs of pure animals)
 > Of every clean beast thou shalt take to thee by sevens, the male and his female: and of beasts that are not clean by two, the male and his female. Of fowls also of the air by sevens, the male and the female; to keep seed alive upon the face of all the earth. (Gen. 7:2-3, KJV)
 
 #### (c) Gen. 7:4, - rejection of the Word of God, the Covenant, Christ, the cause of the Flood

@@ -21,7 +21,7 @@
 
 ### (3) The importance of understanding V.Z. – The Law, the Tabernacle, the Feasts
 
-#### (a) The law is an explanation of the problem (Adam's sin, man's "sin")
+#### (a) The law is an explanation of the problem (Adam's sin, man's "sinful essence")
 
 #### (b) The Tabernacle – explanation of the decision (Covenant, Christ)
 
@@ -118,7 +118,7 @@
 ### (2) Social and legal law (preservation of the people, purpose)
 - N.Z. – the social and legal law of the country has been abolished. Rom. 13
 
-### (3) The Liturgical Law (understanding the Word of God, the Covenant, Christ)
+### (3) The Liturgical Law (understanding the Word of God, the Covenant, and Christ)
 - N.Z. – cancelled, the Central liturgy, the order of Worship
 
 ## Conclusion:

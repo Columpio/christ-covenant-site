@@ -44,7 +44,7 @@
 
 ### (3) Giants – an explanation of the Word of God
 
-#### (a) Human giants, visible success, rejection of the Word of God, the Covenant, Xp, were born before, during, and after mixed marriages (Flood) Gen. 6:4 (humans), Acts 17:26,Matt. 24:38, - Gen. 14:5,Num. 13:31-33, Deut. 2:10-11, 20; 3:11,1 Sam. 17:4,2 Sam. 21:16-22 (Isa. 14:9-15). (Rephaim, Zuzim, Emim are the names of the post–flood. giants)
+#### (a) Human giants, visible success, rejection of the Word of God, the Covenant, Christ, were born before, during, and after mixed marriages (Flood) Gen. 6:4 (humans), Acts 17:26,Matt. 24:38, - Gen. 14:5,Num. 13:31-33, Deut. 2:10-11, 20; 3:11,1 Sam. 17:4,2 Sam. 21:16-22 (Isa. 14:9-15). (Rephaim, Zuzim, Emim are the names of the post–flood giants)
 > There were giants in the earth in those days; and also after that, when the sons of God came in unto the daughters of men, and they bare children to them, the same became mighty men which were of old, men of renown. (Gen. 6:4, KJV)
 > And hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed, and the bounds of their habitation; (Acts 17:26, KJV)
 > For as in the days that were before the flood they were eating and drinking, marrying and giving in marriage, until the day that Noe entered into the ark, (Matt. 24:38, KJV)
@@ -60,7 +60,7 @@
 #### (b) Scientific confirmation (archeology) – human remains from 3.5 to 5 meters, confirmation of the testimony of the Word of God
 
 #### (c) The appearance of giants is a prototype of the "greatness and pride" of godless humanity, God's permission
-- ("Big man", "have a lot of weight" is a common name. words)
+- ("Big man", "have a lot of weight" are common words)
 
 #### (d) The importance of understanding the "giants" of the modern world – the desire to have power, influence, money, to be a "big man", rejection of the Word of God, the Covenant, Christ, rejection of destiny
 
@@ -128,7 +128,7 @@
 
 #### (d) The Importance of the Ark of the Covenant, the Tabernacle, the Temple
 
-### (2) Sin. is. David – the importance of understanding the Word of God, the Covenant, and Christ
+### (2) David's Sinful nature – the importance of understanding the Word of God, the Covenant, and Christ
 
 #### (a) 1 Sam. 28-29, - war against the people of God
 

@@ -117,7 +117,7 @@
 
 ### (5) Understanding the Purpose of the Church and Worldwide Evangelization
 
-#### (a) Knowledge, transmission of the Word of God, the Covenant, Christ, All Eves, disciples, the coming of Christ (The special importance of preserving the purity of Christ's teaching)
+#### (a) Knowledge, transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, the disciples, the coming of Christ (The special importance of preserving the purity of Christ's teaching)
 
 #### (b) The beginning of Worldwide Evangelization – me and my place of residence (Abraham, Paul)
 

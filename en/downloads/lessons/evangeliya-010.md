@@ -1,6 +1,6 @@
 # 10. Matthew 5 chapter. (The Main Ministry of Christ, the Sermon on the Mount)
 
-## 1) Matt. 5:13-16, - transmission of the Word of God, the Covenant, of Christ (purpose of Ts.) Gen. 1:27; 2:7, 17 (Gen. 3:1-7, - Rom. 5:12; 6:23,Eph. 2:2), - Gen. 3:15, 21
+## 1) Matt. 5:13-16, - transmission of the Word of God, the Covenant, Christ (purpose of Ts.) Gen. 1:27; 2:7, 17 (Gen. 3:1-7, - Rom. 5:12; 6:23,Eph. 2:2), - Gen. 3:15, 21
 > Ye are the salt of the earth: but if the salt have lost his savour, wherewith shall it be salted? it is thenceforth good for nothing, but to be cast out, and to be trodden under foot of men. Ye are the light of the world. A city that is set on an hill cannot be hid. Neither do men light a candle, and put it under a bushel, but on a candlestick; and it giveth light unto all that are in the house. Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven. (Matt. 5:13-16, KJV)
 > So God created man in his own image, in the image of God created he him; male and female created he them. (Gen. 1:27, KJV)
 > And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul. (Gen. 2:7, KJV)
@@ -24,7 +24,7 @@
 
 #### (b) The Church of Christ is a conduit of Light, transmitting the Word of God, the Covenant, Christ, and Worldwide Evangelization
 
-#### (c) The human problem is the rejection of the Word of God, the Covenant, and Christ (spirit. probl.)
+#### (c) The human problem is the rejection of the Word of God, the Covenant, and Christ (a spiritual problem)
 
 #### (d) The solution is Christ (execution of the sentence of the Word of God instead of man)
 
@@ -36,14 +36,14 @@
 
 #### (b) The loss of the Word of God, of the Covenant, of Christ – the loss of purpose
 
-## 2) Matt. 5:17-18, - the importance of fulfilling the Word of God, the Covenant, of Christ
+## 2) Matt. 5:17-18, - the importance of fulfilling the Word of God, the Covenant, and Christ
 > Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil. For verily I say unto you, Till heaven and earth pass, one jot or one tittle shall in no wise pass from the law, till all be fulfilled. (Matt. 5:17-18, KJV)
 
 ### (1) Christ is God in the flesh, the impossibility of breaking the Law
 
 #### (a) The full fulfillment of the Law by Christ as a man
 
-#### (b) The inability of man to fulfill the Law is a sin.
+#### (b) The inability of man to fulfill the Law is a sinful nature
 
 #### (c) Christ is a perfect Man and God is a perfect sacrifice
 

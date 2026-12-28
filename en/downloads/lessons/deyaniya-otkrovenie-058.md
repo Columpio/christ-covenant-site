@@ -20,7 +20,7 @@
 
 #### (a) A wife from her husband is an assistant in transmitting the Word of God, the Covenant, and Christ
 
-#### (b) The transmission of the Word of God, the Covenant, of Christ is entrusted to the husband – responsibility. (Function. the primacy of the husband, the equality of men and women)
+#### (b) The transmission of the Word of God, the Covenant, and Christ is entrusted to the husband – responsibility. (Function. the primacy of the husband, the equality of men and women)
 
 #### (c) The meaning of life and marriage (purpose) is the service and glorification of God, the importance of a common ideology and worldview of the family. (Knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization)
 
@@ -31,9 +31,9 @@
 
 #### (a) Body – flesh, blood, bones (physical needs - food, water, etc.)
 
-#### (b) Soul – mind, will, emotions (soul. consumption. – communication, etc.)
+#### (b) Soul – mind, will, emotions (mental needs – communication, etc.)
 
-#### (c) Spirit – "heart, conscience, intuition (spirit. needs – The Word of God)
+#### (c) Spirit – "heart, conscience, intuition (spiritual needs are the Word of God)
 
 #### (d) Fulfilling the purpose of marriage – fulfilling all human needs (physical, mental, spiritual)
 

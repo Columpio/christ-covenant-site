@@ -14,7 +14,7 @@
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)
 > Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them. (Gen. 3:21, KJV)
 
-### (2) Descendants, Canaan, World Evangelization – the family of the Covenant, of Christ, of the beginning. God's people
+### (2) Descendants, Canaan, World Evangelization – the family of the Covenant, Christ, the destiny of God's people
 
 #### (a) Spiritual descendants of Abraham, true Israel – acceptance of the Divinity of Christ and the All-sufficiency of His Sacrifice Rom. 9:5-8,Gal. 3:7, 29
 > Whose are the fathers, and of whom as concerning the flesh Christ came, who is over all, God blessed for ever. Amen. Not as though the word of God hath taken none effect. For they are not all Israel, which are of Israel: Neither, because they are the seed of Abraham, are they all children: but, In Isaac shall thy seed be called. That is, They which are the children of the flesh, these are not the children of God: but the children of the promise are counted for the seed. (Rom. 9:5-8, KJV)
@@ -31,7 +31,7 @@
 > I know thy works, and tribulation, and poverty, (but thou art rich) and I know the blasphemy of them which say they are Jews, and are not, but are the synagogue of Satan. (Rev. 2:9, KJV)
 > Behold, I will make them of the synagogue of Satan, which say they are Jews, and are not, but do lie; behold, I will make them to come and worship before thy feet, and to know that I have loved thee. (Rev. 3:9, KJV)
 
-#### (c) Hiding the true descendants of Abraham among Jews and Gentiles. (2000 years people of God – 2000 years Jews – 2000 years Gentiles) John 10:14-16,Rom. 11:25-26; 2:11 (2:11)
+#### (c) Hiding the true descendants of Abraham among Jews and Gentiles (2000 years the people of God – 2000 years Jews – 2000 years Gentiles) John 10:14-16,Rom. 11:25-26; 2:11 (2:11)
 > I am the good shepherd, and know my sheep, and am known of mine. As the Father knoweth me, even so know I the Father: and I lay down my life for the sheep. And other sheep I have, which are not of this fold: them also I must bring, and they shall hear my voice; and there shall be one fold, and one shepherd. (John 10:14-16, KJV)
 > For I would not, brethren, that ye should be ignorant of this mystery, lest ye should be wise in your own conceits; that blindness in part is happened to Israel, until the fulness of the Gentiles be come in. And so all Israel shall be saved: as it is written, There shall come out of Sion the Deliverer, and shall turn away ungodliness from Jacob: (Rom. 11:25-26, KJV)
 > For there is no respect of persons with God. (Rom. 2:11, KJV)

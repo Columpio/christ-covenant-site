@@ -28,7 +28,7 @@
 
 #### (b) Aquila and Priscilla – disciples of the Apostle Paul, God's action
 
-#### (c) The importance of learning is an accurate understanding of God's Word. The Covenant, Christ, the importance of understanding responsibility before God and people
+#### (c) The importance of learning – an accurate understanding of the Word of God, the Covenant, Christ, the importance of understanding responsibility to God and people
 
 #### (d) The importance of fulfilling the mission and cooperation of the local Churches (Achaia, the disciples there)
 
@@ -140,7 +140,7 @@
 
 #### (b) Erast is a disciple of the Apostle Paul, fulfilling his destiny
 
-### (3) Acts 19:23-32, - the action of Satan, to stop the transmission of the Word of God, the Covenant, Xp
+### (3) Acts 19:23-32, - the action of Satan, to stop the transmission of the Word of God, the Covenant, Christ
 > And the same time there arose no small stir about that way. For a certain man named Demetrius, a silversmith, which made silver shrines for Diana, brought no small gain unto the craftsmen; Whom he called together with the workmen of like occupation, and said, Sirs, ye know that by this craft we have our wealth. Moreover ye see and hear, that not alone at Ephesus, but almost throughout all Asia, this Paul hath persuaded and turned away much people, saying that they be no gods, which are made with hands: So that not only this our craft is in danger to be set at nought; but also that the temple of the great goddess Diana should be despised, and her magnificence should be destroyed, whom all Asia and the world worshippeth. And when they heard these sayings, they were full of wrath, and cried out, saying, Great is Diana of the Ephesians. And the whole city was filled with confusion: and having caught Gaius and Aristarchus, men of Macedonia, Paul’s companions in travel, they rushed with one accord into the theatre. And when Paul would have entered in unto the people, the disciples suffered him not. And certain of the chief of Asia, which were his friends, sent unto him, desiring him that he would not adventure himself into the theatre. Some therefore cried one thing, and some another: for the assembly was confused; and the more part knew not wherefore they were come together. (Acts 19:23-32, KJV)
 
 #### (a) Idols, false gods

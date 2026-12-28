@@ -71,7 +71,7 @@
 
 #### (b) The Testimony of water – Water Baptism, the affirmation of the Word of God (The baptism of Christ and the people of God is a testimony of salvation)
 
-#### (c) The testimony of blood is Communion, the affirmation of the Word of God (The sacrifice and Blood of Christ are the testimony of human salvation.)
+#### (c) The Testimony of blood is Communion, the affirmation of the Word of God (The sacrifice and Blood of Christ are evidence of the salvation of mankind)
 
 ## 4) 1 John 5:9-13, - the importance of accepting the Word of God, the Covenant, and Christ
 > If we receive the witness of men, the witness of God is greater: for this is the witness of God which he hath testified of his Son. He that believeth on the Son of God hath the witness in himself: he that believeth not God hath made him a liar; because he believeth not the record that God gave of his Son. And this is the record, that God hath given to us eternal life, and this life is in his Son. He that hath the Son hath life; and he that hath not the Son of God hath not life. These things have I written unto you that believe on the name of the Son of God; that ye may know that ye have eternal life, and that ye may believe on the name of the Son of God. (1 John 5:9-13, KJV)
@@ -138,7 +138,7 @@
 
 ### (2) The importance of God's Faith and victory over the world
 
-### (3) The importance of understanding the purpose of Christ's coming (neb. and terrestrials)
+### (3) The importance of understanding the purpose of Christ's coming (heavenly and earthly witness)
 
 ### (4) The importance of proper prayer, affirmation of God's will
 

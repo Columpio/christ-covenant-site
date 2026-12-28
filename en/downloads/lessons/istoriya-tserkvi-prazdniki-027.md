@@ -1,4 +1,4 @@
-# 20. Vs. Ev. – knowledge and transmission of the Word of God, the Covenant, Christ
+# 20. Worldwide Evangelization is the knowledge and transmission of the Word of God, the Covenant, and Christ
 
 ## 1) God's plan for man (Exodus – Solomon)
 
@@ -50,7 +50,7 @@
 
 ### (5) Joshua, Judges, Ruth – the entry and conquest of Canaan, the beginning of Worldwide Evangelization (city scale)
 
-#### (a) The importance of understanding destiny – Canaan, the coming of Christ in the Sun. Ev, the proclamation of the Word of God, the salvation of predestined people. John 8:47
+#### (a) The importance of understanding the purpose of Canaan, the coming of Christ to World Evangelization, the proclamation of the Word of God, and the salvation of predestined people. John 8:47
 > He that is of God heareth God’s words: ye therefore hear them not, because ye are not of God. (John 8:47, KJV)
 
 #### (b) The importance of an accurate understanding and transmission of the Word of God, the Covenant, and Christ, and the special importance of the purity of teaching (the Book of Judges is the problem of the influence of idols and other teachings). Josh. 1:1-9,Gal. 1:8
@@ -90,7 +90,7 @@
 
 ## 2) Understanding the purpose of the Church and Worldwide Evangelization
 
-### (1) Knowledge, transmission of the Word of God, the Covenant, Christ, All Eves, disciples, the coming of Christ (The special importance of preserving the purity of Christ's teaching)
+### (1) Knowledge, transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, the disciples, the coming of Christ (The special importance of preserving the purity of Christ's teaching)
 
 ### (2) The Beginning of Worldwide Evangelization – me and my place of residence (Abraham, Paul)
 

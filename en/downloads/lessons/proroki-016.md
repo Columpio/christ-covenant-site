@@ -141,10 +141,10 @@
 
 ### (4) The Book of Ezra is an explanation of God's will for man
 
-#### (a) Zerubbabel, Jesus, Zechariah (King, Priest, Prophet) – the Prophet. Of Christ
+#### (a) Zerubbabel, Jesus, Zachariah (King, Priest, Prophet) – the prototype of Christ
 
 #### (b) The people of God are the prototype of the Church
 
-#### (c) Christ and the Church – the restoration of God's Temple (people)
+#### (c) Christ and the Church – the restoration of God's Temple (man)
 
 #### (d) The Temple of God – the knowledge and transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization (The importance of teaching, the importance of disciples – descendants, the people of God)

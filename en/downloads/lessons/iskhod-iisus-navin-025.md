@@ -26,7 +26,7 @@
 ### (4) Num. 15:37-41, - the importance of the Word of God, the Covenant, and Christ
 > And the LORD spake unto Moses, saying, Speak unto the children of Israel, and bid them that they make them fringes in the borders of their garments throughout their generations, and that they put upon the fringe of the borders a ribband of blue: And it shall be unto you for a fringe, that ye may look upon it, and remember all the commandments of the LORD, and do them; and that ye seek not after your own heart and your own eyes, after which ye use to go a whoring: That ye may remember, and do all my commandments, and be holy unto your God. I am the LORD your God, which brought you out of the land of Egypt, to be your God: I am the LORD your God. (Num. 15:37-41, KJV)
 
-#### (a) V.Z. – the brush, the victim (reminder. The Covenant, Christ – the Law, the Tabernacle)
+#### (a) V.Z. – brushes, sacrifice (reminder of the Covenant, Christ – Law, Tabernacle)
 
 #### (b) N.Z. – the cross, communion (reminder of the Covenant, of Christ)
 

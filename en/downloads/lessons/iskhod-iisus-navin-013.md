@@ -24,7 +24,7 @@
 #### (a) The meaning and purpose of life is to serve and glorify God Rom. 12:1
 > I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service. (Rom. 12:1, KJV)
 
-#### (b) The importance of fulfilling the will of B – knowledge, transmission of the Covenant, of Christ
+#### (b) The importance of fulfilling God's will – knowledge, transmission of the Covenant, Christ
 
 ### (2) The grain offering (unleavened bread, salt, oil) – the importance of understanding the Word of God, the Covenant, and Christ for man. Lev. 2
 
@@ -60,7 +60,7 @@
 > And the LORD spake unto Moses, saying, If a soul sin, and commit a trespass against the LORD, and lie unto his neighbour in that which was delivered him to keep, or in fellowship, or in a thing taken away by violence, or hath deceived his neighbour; (Lev. 6:1-2, KJV)
 > Likewise this is the law of the trespass offering: it is most holy. In the place where they kill the burnt offering shall they kill the trespass offering: and the blood thereof shall he sprinkle round about upon the altar. And he shall offer of it all the fat thereof; the rump, and the fat that covereth the inwards, And the two kidneys, and the fat that is on them, which is by the flanks, and the caul that is above the liver, with the kidneys, it shall he take away: And the priest shall burn them upon the altar for an offering made by fire unto the LORD: it is a trespass offering. Every male among the priests shall eat thereof: it shall be eaten in the holy place: it is most holy. As the sin offering is, so is the trespass offering: there is one law for them: the priest that maketh atonement therewith shall have it. And the priest that offereth any man’s burnt offering, even the priest shall have to himself the skin of the burnt offering which he hath offered. And all the meat offering that is baken in the oven, and all that is dressed in the fryingpan, and in the pan, shall be the priest’s that offereth it. And every meat offering, mingled with oil, and dry, shall all the sons of Aaron have, one as much as another. (Lev. 7:1-10, KJV)
 
-#### (a) Understanding sin. existence. human imperfection, human actions
+#### (a) Understanding of a person's sinful nature, human imperfection, actions
 
 #### (b) The acceptance of the God of an imperfect man through the Sacrifice and Asceticism of Christ
 

@@ -54,7 +54,7 @@
 #### (e) Hos. 3:1-3, - the grace of God, the ransom of a wife, the continuation of a relationship. (Fulfillment of God's Word, Sacrifice of Christ, Redemption of God's people)
 > Then said the LORD unto me, Go yet, love a woman beloved of her friend, yet an adulteress, according to the love of the LORD toward the children of Israel, who look to other gods, and love flagons of wine. So I bought her to me for fifteen pieces of silver, and for an homer of barley, and an half homer of barley: And I said unto her, Thou shalt abide for me many days; thou shalt not play the harlot, and thou shalt not be for another man: so will I also be for thee. (Hos. 3:1-3, KJV)
 
-#### (g) Hos. 3:4-5, - acceptance of the Word of God, the Covenant, Xp, the last time. Rom. 11
+#### (g) Hos. 3:4-5, - acceptance of the Word of God, the Covenant, Christ, the last time. Rom. 11
 > For the children of Israel shall abide many days without a king, and without a prince, and without a sacrifice, and without an image, and without an ephod, and without teraphim: Afterward shall the children of Israel return, and seek the LORD their God, and David their king; and shall fear the LORD and his goodness in the latter days. (Hos. 3:4-5, KJV)
 
 ### (2) Hos. 4-6, - rejection of the Word of God, the Covenant, Christ, destiny
@@ -76,7 +76,7 @@
 #### (e) Hos. 6:7, - understanding sin to death (rejection of the Word of God, the Covenant, Christ)
 > But they like men have transgressed the covenant: there have they dealt treacherously against me. (Hos. 6:7, KJV)
 
-#### (g) Hos. 6:8-11, - non-acceptance of the Word of God, the Covenant, Xp, the complete immorality of the people of God
+#### (g) Hos. 6:8-11, - non-acceptance of the Word of God, the Covenant, Christ, the complete immorality of the people of God
 > Gilead is a city of them that work iniquity, and is polluted with blood. And as troops of robbers wait for a man, so the company of priests murder in the way by consent: for they commit lewdness. I have seen an horrible thing in the house of Israel: there is the whoredom of Ephraim, Israel is defiled. Also, O Judah, he hath set an harvest for thee, when I returned the captivity of my people. (Hos. 6:8-11, KJV)
 
 ### (3) Hos. 7-10, - non-acceptance of the Word of God, the Covenant, Christ, the sin of Israel

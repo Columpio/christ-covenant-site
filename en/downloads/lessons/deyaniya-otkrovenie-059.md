@@ -99,7 +99,7 @@
 
 ## 5) The temptations of the family
 
-### (1) The problem of conflict is sin. essence, the importance of communication
+### (1) The problem of conflict is the sinful essence, the importance of communication
 
 ### (2) Financial problems (see lesson "finance")
 

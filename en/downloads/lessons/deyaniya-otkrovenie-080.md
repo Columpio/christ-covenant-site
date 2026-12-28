@@ -111,7 +111,7 @@
 ### (2) Gal. 4:20-21, - rejection of the Word of God, the Covenant, Christ, the desire to be justified by the works of the Law ("mixed gospel", Paul's surprise)
 > I desire to be present with you now, and to change my voice; for I stand in doubt of you. Tell me, ye that desire to be under the law, do ye not hear the law? (Gal. 4:20-21, KJV)
 
-### (3) Gal. 4:21-23, - understanding the difference between the Gospel and Religion. (Galatians, Gen. – systematic study of the Word of God, the book of Genesis)
+### (3) Gal. 4:21-23, - understanding the difference between the Gospel and Religion. (Galatians, Gentiles – a Systematic Study of the Word of God, the book of Genesis)
 > Tell me, ye that desire to be under the law, do ye not hear the law? For it is written, that Abraham had two sons, the one by a bondmaid, the other by a freewoman. But he who was of the bondwoman was born after the flesh; but he of the freewoman was by promise. (Gal. 4:21-23, KJV)
 
 #### (a) Born according to the flesh, the son of a slave (Ishmael) – the deeds and efforts of man in achieving the salvation of mankind (Religion)

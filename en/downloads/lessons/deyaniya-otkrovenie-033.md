@@ -102,7 +102,7 @@
 
 ### (9) The importance of understanding human affairs – the affairs of truth and evil
 
-### (10) The importance of loving God and one's neighbor, fulfilling The Commandments of God
+### (10) The importance of loving God and one's Neighbor, and fulfilling God's Commandments
 
 ### (11) The importance of human confession, the test of spirits
 

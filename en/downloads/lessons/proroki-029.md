@@ -31,7 +31,7 @@
 ### (2) The modern people of God, the continuation of prophetic ministry – the affirmation of the Word of God, the Covenant, Christ, the importance of understanding and fulfilling the destiny of the people of God. John 16:8-11. (Knowledge, transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization, the coming of Christ)
 > And when he is come, he will reprove the world of sin, and of righteousness, and of judgment: Of sin, because they believe not on me; Of righteousness, because I go to my Father, and ye see me no more; Of judgment, because the prince of this world is judged. (John 16:8-11, KJV)
 
-## 4) Zechariah 10 (about 520 BC), – the affirmation of the Word of God, the Covenant, of Christ (The First Return of the Jews, the restoration of the 2nd Temple)
+## 4) Zechariah 10 (about 520 BC), – the affirmation of the Word of God, the Covenant, and Christ (The First Return of the Jews, the restoration of the 2nd Temple)
 
 ### (1) Zech. 10:1, - the importance of understanding the Word of God, the Covenant, Christ, the importance of man's trust in God alone (all answers for man)
 > Ask ye of the LORD rain in the time of the latter rain; so the LORD shall make bright clouds, and give them showers of rain, to every one grass in the field. (Zech. 10:1, KJV)

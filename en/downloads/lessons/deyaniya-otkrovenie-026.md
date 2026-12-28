@@ -35,7 +35,7 @@
 
 #### (b) Prudence – the correct understanding of things (good, evil) and the correctness of actions in accordance with the definitions of the Word of God
 
-#### (c) Abstinence – self-control, affirmation of the Word of God (sin. s.)
+#### (c) Abstinence – self-control, affirmation of the Word of God (sinful essence)
 
 #### (d) Patience – self-control, the importance of the invisible, priorities
 
