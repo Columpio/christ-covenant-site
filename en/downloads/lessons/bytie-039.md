@@ -37,7 +37,7 @@
 > So Abram departed, as the LORD had spoken unto him; and Lot went with him: and Abram was seventy and five years old when he departed out of Haran. (Gen. 12:4, KJV)
 > And Abraham was an hundred years old, when his son Isaac was born unto him. (Gen. 21:5, KJV)
 
-### (2) The importance of Circumcision – affirmation of the Covenant, Christ, faith and understanding of Abraham
+### (2) The importance of Circumcision – confirmation of the Covenant, Christ, faith and understanding of Abraham
 
 ## 3) Gen. 21:9-12 (Gal. 4:28-31), - the affirmation of the Word of God, the Covenant, of Christ
 > And Sarah saw the son of Hagar the Egyptian, which she had born unto Abraham, mocking. Wherefore she said unto Abraham, Cast out this bondwoman and her son: for the son of this bondwoman shall not be heir with my son, even with Isaac. And the thing was very grievous in Abraham’s sight because of his son. And God said unto Abraham, Let it not be grievous in thy sight because of the lad, and because of thy bondwoman; in all that Sarah hath said unto thee, hearken unto her voice; for in Isaac shall thy seed be called. (Gen. 21:9-12, KJV)

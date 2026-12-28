@@ -31,7 +31,7 @@
 ### (5) Col. 2:6-7, - the importance of fulfilling the purpose of God's people (rooted and established in Christ, strengthened in faith), the importance of learning and thriving in the faith of God with thanksgiving
 > As ye have therefore received Christ Jesus the Lord, so walk ye in him: Rooted and built up in him, and stablished in the faith, as ye have been taught, abounding therein with thanksgiving. (Col. 2:6-7, KJV)
 
-### (6) Col. 2:8, - the importance of understanding the work of Satan, philosophy and false teachings (elements of the world – astrology, etc.), opposition to the Word of God
+### (6) Col. 2:8, - the importance of understanding the work of Satan, philosophy and false teaching (the elements of the world – astrology, etc.), opposition to the Word of God
 > Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ. (Col. 2:8, KJV)
 
 ### (7) Col. 2:9, - the importance of understanding Christ, the fullness of the Godhead bodily (God in the flesh, the image of the invisible God). Col. 1:15
@@ -80,7 +80,7 @@
 ### (3) Col. 2:17, - the importance of understanding spiritual reality, the action of N.Z. (The body, the Church – in Christ, everything is accomplished)
 > Which are a shadow of things to come; but the body is of Christ. (Col. 2:17, KJV)
 
-### (4) Col. 2:18, - the importance of understanding Satan's actions, false teachings. (The teachings about Angels as intermediaries between man and God, the intrusion into what they do not see and do not know is a senseless arrogance of the carnal mind of man). 1 Cor. 2:4
+### (4) Col. 2:18, - the importance of understanding the work of Satan, false teaching. (The teachings about Angels as intermediaries between man and God, the intrusion into what they do not see and do not know is a senseless arrogance of the carnal mind of man). 1 Cor. 2:4
 > Let no man beguile you of your reward in a voluntary humility and worshipping of angels, intruding into those things which he hath not seen, vainly puffed up by his fleshly mind, (Col. 2:18, KJV)
 > And my speech and my preaching was not with enticing words of man’s wisdom, but in demonstration of the Spirit and of power: (1 Cor. 2:4, KJV)
 

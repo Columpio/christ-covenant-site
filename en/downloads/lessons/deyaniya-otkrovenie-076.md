@@ -56,9 +56,9 @@
 > And by their prayer for you, which long after you for the exceeding grace of God in you. Thanks be unto God for his unspeakable gift. (2 Cor. 9:14-15, KJV)
 > I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing. (John 15:5, KJV)
 
-## 3) 2 Cor. 10, - the importance of accepting the Word of God, the Covenant, Christ, for man, the purity of teaching, understanding the work of Satan (Resisting the Word of God, the Covenant, Christ, false teachers, false apostles)
+## 3) 2 Cor. 10, - the importance of accepting the Word of God, the Covenant, Christ, for man, the purity of teaching, understanding the actions of Satan (Resisting the Word of God, the Covenant, Christ, false teachers, false apostles)
 
-### (1) 2 Cor. 10:1-2, - false accusations and criticism of Paul in Corinth, false teachers, rejection of the Word of God, the Covenant, Christ
+### (1) 2 Cor. 10:1-2, - false accusations and criticism of Paul in Corinth, false teacher, rejection of the Word of God, the Covenant, Christ
 > Now I Paul myself beseech you by the meekness and gentleness of Christ, who in presence am base among you, but being absent am bold toward you: But I beseech you, that I may not be bold when I am present with that confidence, wherewith I think to be bold against some, which think of us as if we walked according to the flesh. (2 Cor. 10:1-2, KJV)
 
 ### (2) 2 Cor. 10:3-6, - correct understanding of spiritual warfare, affirmation of the Word of God, the Covenant, Christ, the right to choose a person
@@ -67,7 +67,7 @@
 ### (3) 2 Cor. 10:7-11, - problems of the Corinthian Church, inaccurate understanding of the Word of God, the Covenant, Christ, the importance of the 1st epistle to Corinth, the importance of chastisement and correction of the people of God
 > Do ye look on things after the outward appearance? If any man trust to himself that he is Christ’s, let him of himself think this again, that, as he is Christ’s, even so are we Christ’s. For though I should boast somewhat more of our authority, which the Lord hath given us for edification, and not for your destruction, I should not be ashamed: That I may not seem as if I would terrify you by letters. For his letters, say they, are weighty and powerful; but his bodily presence is weak, and his speech contemptible. Let such an one think this, that, such as we are in word by letters when we are absent, such will we be also in deed when we are present. (2 Cor. 10:7-11, KJV)
 
-### (4) 2 Cor. 10:10-13, - the influence of false teachers in the Church of Corinth, the right to choose a person, an inaccurate understanding of the Word of God, the Covenant, Christ
+### (4) 2 Cor. 10:10-13, - the influence of false teachers in the Corinthian Church, the right to choose a person, an inaccurate understanding of the Word of God, the Covenant, Christ
 > For his letters, say they, are weighty and powerful; but his bodily presence is weak, and his speech contemptible. Let such an one think this, that, such as we are in word by letters when we are absent, such will we be also in deed when we are present. For we dare not make ourselves of the number, or compare ourselves with some that commend themselves: but they measuring themselves by themselves, and comparing themselves among themselves, are not wise. But we will not boast of things without our measure, but according to the measure of the rule which God hath distributed to us, a measure to reach even unto you. (2 Cor. 10:10-13, KJV)
 
 ### (5) 2 Cor. 10:14-16, - the importance of understanding and fulfilling the purpose of God's people in all situations. (Knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization)

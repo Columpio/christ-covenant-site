@@ -151,9 +151,9 @@
 
 ### (2) The importance of understanding the work of Satan – the complete distortion of the Word of God, the Covenant, Christ (religion, mixed gospel), the constant conflict of religion and the Good News
 
-### (3) The importance of understanding the problem of the Galatian Churches–accepting the false teaching of the "mixed gospel." (Circumcision as an obligatory tool for human salvation, i.e. faith in Christ plus human deeds, religion)
+### (3) The importance of understanding the problem of the Galatian Churches –accepting the false teaching of the "mixed gospel." (Circumcision as an obligatory tool for human salvation, i.e. faith in Christ plus human deeds, religion)
 
-### (4) Acceptance of false teaching (another word) - falling away from Christ
+### (4) Accepting false teaching (another word) is falling away from Christ
 
 ### (5) The importance of understanding God's love and mercy for the Galatians is the possibility of repentance and restoration through acceptance of the purity of the Word of God, the Covenant, Christ, and the action of the Holy Spirit through the apostle Paul
 

@@ -158,7 +158,7 @@
 
 ### (2) The importance of testing gifts is conformity to the Word of God, the Covenant, and Christ
 
-### (3) Understanding Satan's actions – false gifts, deception, and the assertion of heresy
+### (3) Understanding the actions of Satan – false gifts, deception, and the assertion of heresy
 
 ### (2) 1 Cor. 12:28, - gifts of remembrance
 > And God hath set some in the church, first apostles, secondarily prophets, thirdly teachers, after that miracles, then gifts of healings, helps, governments, diversities of tongues. (1 Cor. 12:28, KJV)

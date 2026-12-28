@@ -36,7 +36,7 @@
 
 #### (a) Legitimately receiving God's grace through the gift of God's faith (correctly understanding and fulfilling God's Word, Covenant, and Christ)
 
-#### (b) The importance of confidence in salvation and the life of the next age, the importance of understanding the resurrection of the dead, the 2nd coming of Christ
+#### (b) The importance of confidence in salvation and the life of the next age, the importance of understanding the resurrection of the dead, the 2nd Coming of Christ
 
 ### (3) Rom. 5:3-4, - The importance of understanding God's sovereignty
 > And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope: (Rom. 5:3-4, KJV)

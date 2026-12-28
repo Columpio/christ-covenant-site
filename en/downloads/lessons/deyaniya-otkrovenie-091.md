@@ -106,4 +106,4 @@
 
 ### (4) The importance of disciples is the knowledge and transmission of the Word of God, the Covenant, and Christ
 
-### (5) The importance of properly understanding the cause of human righteousness, understanding the problem of false teachings and the actions of Satan
+### (5) The importance of properly understanding the reason for man's righteousness, understanding the problem of false teachings, and Satan's actions

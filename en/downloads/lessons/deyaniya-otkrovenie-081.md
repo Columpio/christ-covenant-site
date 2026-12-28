@@ -23,7 +23,7 @@
 #### (a) Gal. 5:2-3, - an attempt at salvation through the "mixed gospel" obliges a person to fulfill the entire law and testifies to the rejection of the Sacrifice and the Feat of Christ
 > Behold, I Paul say unto you, that if ye be circumcised, Christ shall profit you nothing. For I testify again to every man that is circumcised, that he is a debtor to do the whole law. (Gal. 5:2-3, KJV)
 
-#### (b) Gal. 5:4, - an attempt at salvation through a "mixed gospel" (false teaching) testifies to the rejection of the Word of God, the Covenant, Christ and falling away from salvation
+#### (b) Gal. 5:4, - the attempt at salvation through the "mixed gospel" (false teaching) testifies to the rejection of the Word of God, the Covenant, Christ and falling away from salvation
 > Christ is become of no effect unto you, whosoever of you are justified by the law; ye are fallen from grace. (Gal. 5:4, KJV)
 
 #### (c) Gal. 5:4, - the importance of understanding the essence of the problem of the Galatian Churches, the constant conflict of Religion and the Good News
@@ -51,7 +51,7 @@
 > And I, brethren, if I yet preach circumcision, why do I yet suffer persecution? then is the offence of the cross ceased. (Gal. 5:11, KJV)
 > But we know that the law is good, if a man use it lawfully; (1 Tim. 1:8, KJV)
 
-#### (e) Gal. 5:12, - the importance of understanding God's assumption, false teachers and false teachings, understanding the human right to choose
+#### (e) Gal. 5:12, - the importance of understanding God's assumption, false teacher and false teaching, understanding the human right to choose
 > I would they were even cut off which trouble you. (Gal. 5:12, KJV)
 
 ### (4) Gal. 5:13-15, - the importance of understanding the Word of God, the Covenant, and Christ
@@ -103,7 +103,7 @@
 
 ### (1) The importance of properly understanding Freedom in Christ
 
-### (2) The importance of understanding the operation of Satan's False Teaching
+### (2) The importance of understanding Satan's action of False Teaching
 
 ### (3) The importance of understanding the conflict between Religion and the Gospel
 

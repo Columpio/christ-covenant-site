@@ -84,7 +84,7 @@
 ## 7) The importance of understanding idolatry
 - An idol is something that replaces the Holy, True God and is the purpose and meaning of human life.
 
-### (1) Religion and false gods, philosophies
+### (1) Religion and false gods, philosophy
 
 #### (a) Various religions and beliefs – earning salvation and eternal life (emphasis on man and visible deeds – rituals, prayers, fasts, etc.) Gal. 2:16, 21
 > Knowing that a man is not justified by the works of the law, but by the faith of Jesus Christ, even we have believed in Jesus Christ, that we might be justified by the faith of Christ, and not by the works of the law: for by the works of the law shall no flesh be justified. (Gal. 2:16, KJV)

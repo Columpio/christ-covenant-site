@@ -84,7 +84,7 @@
 
 #### (b) The importance of understanding the destiny of God's people – the knowledge and transmission of the Word of God, the Covenant, Christ, and Worldwide Evangelization (not a monastery)
 
-#### (c) The importance of avoiding false brethren in the local Church, understanding the negative influence and temptation of God's people. (False brothers – there is no salvation and no rebirth, worldly ideology and actions, wrong purpose and meaning of life)
+#### (c) The importance of avoiding false brethren in the local Church, understanding the negative influence and temptation of God's people. (False democracy – there is no salvation and rebirth, worldly ideology and actions, wrong purpose and meaning of life)
 
 #### (d) The importance of understanding the difference between brothers and people who come to hear the Word of God, and understanding belonging to a local Church
 

@@ -30,7 +30,7 @@
 ### (2) Num. 6:3-4, - wine (physical and spiritual), the importance of sobriety of mind, staying in the Word of God, the Covenant, Christ, fulfilling destiny
 > He shall separate himself from wine and strong drink, and shall drink no vinegar of wine, or vinegar of strong drink, neither shall he drink any liquor of grapes, nor eat moist grapes, or dried. All the days of his separation shall he eat nothing that is made of the vine tree, from the kernels even to the husk. (Num. 6:3-4, KJV)
 
-### (3) Num. 6:5, - razor, a different way of life (human worldview, ideology, value system, etc.) 1 Cor. 10:1-6
+### (3) Num. 6:5, is a razor, a different way of life (a person's worldview, ideology, value system, etc.) 1 Cor. 10:1-6
 > All the days of the vow of his separation there shall no razor come upon his head: until the days be fulfilled, in the which he separateth himself unto the LORD, he shall be holy, and shall let the locks of the hair of his head grow. (Num. 6:5, KJV)
 > Moreover, brethren, I would not that ye should be ignorant, how that all our fathers were under the cloud, and all passed through the sea; And were all baptized unto Moses in the cloud and in the sea; And did all eat the same spiritual meat; And did all drink the same spiritual drink: for they drank of that spiritual Rock that followed them: and that Rock was Christ. But with many of them God was not well pleased: for they were overthrown in the wilderness. Now these things were our examples, to the intent we should not lust after evil things, as they also lusted. (1 Cor. 10:1-6, KJV)
 

@@ -68,7 +68,7 @@
 > Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, even unto the end of the world. Amen. (Matt. 28:19-20, KJV)
 > And the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also. (2 Tim. 2:2, KJV)
 
-### (4) The Affirmation of Salvation is a Matter of Faith
+### (4) Confirmation of Salvation – Works of Faith
 
 #### (a) A person's confession. 1 John 4:1-4,1 Pet. 3:15,2 Cor. 13:5. (Understanding: Who is Christ? The purpose of His visit?)
 > Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world. Hereby know ye the Spirit of God: Every spirit that confesseth that Jesus Christ is come in the flesh is of God: And every spirit that confesseth not that Jesus Christ is come in the flesh is not of God: and this is that spirit of antichrist, whereof ye have heard that it should come; and even now already is it in the world. Ye are of God, little children, and have overcome them: because greater is he that is in you, than he that is in the world. (1 John 4:1-4, KJV)

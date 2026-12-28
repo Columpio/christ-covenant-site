@@ -106,7 +106,7 @@
 ## 6) Jude 1:17-19, - the undoubted fulfillment of the Word of God, the Covenant, of Christ
 > But, beloved, remember ye the words which were spoken before of the apostles of our Lord Jesus Christ; How that they told you there should be mockers in the last time, who should walk after their own ungodly lusts. These be they who separate themselves, sensual, having not the Spirit. (Jude 1:17-19, KJV)
 
-### (1) False teachers, the action of Satan is a person's right to choose
+### (1) False teachers, the action of Satan is the right to choose a person
 
 ### (2) Rejection of the Word of God, the Covenant, and Christ (spiritual, visible)
 
@@ -131,4 +131,4 @@
 
 ### (2) The importance of preserving God's faith, the purity of teaching
 
-### (3) Understanding God's Assumption – false teachers, the work of Satan
+### (3) Understanding God's assumption of a false teacher, an act of Satan

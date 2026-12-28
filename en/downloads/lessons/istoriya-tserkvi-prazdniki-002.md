@@ -47,7 +47,7 @@
 
 ### (3) The importance of learning, knowledge and transmission of the Word of God, the Covenant, Christ, constant abiding in the Word of God, fulfillment of purpose, Worldwide Evangelization
 
-## 4) The First Apostolic Church - the time of the Church during the life of the apostles, 1st century AD
+## 4) The First Apostolic Church – the time of the Church during the life of the Apostles, 1st century A.D.
 
 ### (1) The Apostles from the 12th century – the disciples who were with Jesus Christ
 
@@ -83,7 +83,7 @@
 ### (10) 48 A.D. – visit to the Ap. Peter of the Antiochian Church, the chastisement of Ap. By Paul in relation to the Gentiles (Gal. 2:11-14)
 > But when Peter was come to Antioch, I withstood him to the face, because he was to be blamed. For before that certain came from James, he did eat with the Gentiles: but when they were come, he withdrew and separated himself, fearing them which were of the circumcision. And the other Jews dissembled likewise with him; insomuch that Barnabas also was carried away with their dissimulation. But when I saw that they walked not uprightly according to the truth of the gospel, I said unto Peter before them all, If thou, being a Jew, livest after the manner of Gentiles, and not as do the Jews, why compellest thou the Gentiles to live as do the Jews? (Gal. 2:11-14, KJV)
 
-### (11) 48 A.D. – Epistle of Ap. St. Paul's Galatians, the affirmation of the Word of God, the Covenant, Christ, the importance of accepting the Sacrifice and Asceticism of Christ. (False teachers, affirmation of the "mixed gospel" in Galatian Churches, circumcision as a condition for salvation)
+### (11) 48 A.D. – Epistle of Ap. St. Paul's Galatians, the affirmation of the Word of God, the Covenant, Christ, the importance of accepting the Sacrifice and Asceticism of Christ. (False Teachers, affirmation of the "mixed gospel" in Galatian Churches, circumcision as a condition for salvation)
 
 ### (12) A.D. 50 – Apostolic Council in Jerusalem (Acts 15)
 

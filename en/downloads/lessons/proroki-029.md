@@ -39,7 +39,7 @@
 ### (2) Zech. 10:2-3, - misunderstanding of the Word of God, the Covenant, Christ, the absence of a Shepherd, false hope, human problems and disasters
 > For the idols have spoken vanity, and the diviners have seen a lie, and have told false dreams; they comfort in vain: therefore they went their way as a flock, they were troubled, because there was no shepherd. Mine anger was kindled against the shepherds, and I punished the goats: for the LORD of hosts hath visited his flock the house of Judah, and hath made them as his goodly horse in the battle. (Zech. 10:2-3, KJV)
 
-### (3) Zech. 10:3, - God's judgment on false pastors, 1st parish of Christ
+### (3) Zech. 10:3, - the judgment of God on false pastors, the 1st parish of Christ
 > Mine anger was kindled against the shepherds, and I punished the goats: for the LORD of hosts hath visited his flock the house of Judah, and hath made them as his goodly horse in the battle. (Zech. 10:3, KJV)
 
 ### (4) Zech. 10:3-4, - the coming of Christ from the people of God
@@ -59,7 +59,7 @@
 #### (b) Zech. 11:4-7, - the importance of understanding the remnant of God's people, accepting the Word of God, the Covenant, Christ, accepting Jesus as the Messiah, Christ, the importance of fulfilling the destiny of God's people
 > Thus saith the LORD my God; Feed the flock of the slaughter; Whose possessors slay them, and hold themselves not guilty: and they that sell them say, Blessed be the LORD; for I am rich: and their own shepherds pity them not. For I will no more pity the inhabitants of the land, saith the LORD: but, lo, I will deliver the men every one into his neighbour’s hand, and into the hand of his king: and they shall smite the land, and out of their hand I will not deliver them. And I will feed the flock of slaughter, even you, O poor of the flock. And I took unto me two staves; the one I called Beauty, and the other I called Bands; and I fed the flock. (Zech. 11:4-7, KJV)
 
-#### (c) Zech. 11:8, - three false shepherds, future Pharisees, Sadducees and Herodians. Matt. 22:15-16, 23. (Religion, non-acceptance of Jesus as the Messiah, Christ). Rom. 9:30-33
+#### (c) Zech. 11:8, - three false pastors, future Pharisees, Sadducees and Herodians. Matt. 22:15-16, 23. (Religion, non-acceptance of Jesus as the Messiah, Christ). Rom. 9:30-33
 > Three shepherds also I cut off in one month; and my soul lothed them, and their soul also abhorred me. (Zech. 11:8, KJV)
 > Then went the Pharisees, and took counsel how they might entangle him in his talk. And they sent out unto him their disciples with the Herodians, saying, Master, we know that thou art true, and teachest the way of God in truth, neither carest thou for any man: for thou regardest not the person of men. (Matt. 22:15-16, KJV)
 > The same day came to him the Sadducees, which say that there is no resurrection, and asked him, (Matt. 22:23, KJV)

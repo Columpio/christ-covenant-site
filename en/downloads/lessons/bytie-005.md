@@ -55,7 +55,7 @@
 > Verily, verily, I say unto you, He that heareth my word, and believeth on him that sent me, hath everlasting life, and shall not come into condemnation; but is passed from death unto life. (John 5:24, KJV)
 > In the sweat of thy face shalt thou eat bread, till thou return unto the ground; for out of it wast thou taken: for dust thou art, and unto dust shalt thou return. (Gen. 3:19, KJV)
 
-#### (b) Eternal separation from God in eternity – death 2nd Rev. 20:14
+#### (b) Eternal separation from God in eternity – Death 2nd Rev. 20:14
 > And death and hell were cast into the lake of fire. This is the second death. (Rev. 20:14, KJV)
 
 ### (2) Understanding the purpose of physical death. Gen. 3:19
@@ -81,7 +81,7 @@
 > To him give all the prophets witness, that through his name whosoever believeth in him shall receive remission of sins. (Acts 10:43, KJV)
 > But if he will not hear thee, then take with thee one or two more, that in the mouth of two or three witnesses every word may be established. (Matt. 18:16, KJV)
 
-### (1) The 2nd Coming of Christ, the Rapture of Ts. 1 Cor. 15:51-53
+### (1) The 2nd Coming of Christ, the Rapture of C. 1 Cor. 15:51-53
 > Behold, I shew you a mystery; We shall not all sleep, but we shall all be changed, In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed. For this corruptible must put on incorruption, and this mortal must put on immortality. (1 Cor. 15:51-53, KJV)
 
 ### (2) Victory over death only in Christ – the 2nd Coming of Christ, resurrection from the dead, completion of salvation 1 Cor. 15:22-23, 26

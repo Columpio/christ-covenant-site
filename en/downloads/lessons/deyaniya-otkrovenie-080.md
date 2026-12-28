@@ -86,7 +86,7 @@
 #### (b) Gal. 4:16, - the importance of affirming the Word of God, the Covenant, Christ, the importance of purity of teaching, understanding the work of Satan (war against the Word of God)
 > Am I therefore become your enemy, because I tell you the truth? (Gal. 4:16, KJV)
 
-#### (c) Gal. 4:17, - false teachers (an act of Satan), impure zeal for the children of God, a desire to separate the people of God from God, a desire to make the people of God zealous for false teachings
+#### (c) Gal. 4:17, - false teachers (the action of Satan), impure zeal for the children of God, the desire to separate the people of God from God, the desire to make the people of God zealous for false teachings
 > They zealously affect you, but not well; yea, they would exclude you, that ye might affect them. (Gal. 4:17, KJV)
 
 #### (d) Gal. 4:18, - the importance of living in the faith of God, the importance of fulfilling the destiny of God's people. (Knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization)

@@ -64,7 +64,7 @@
 ### (1) 2 Thess. 3:1, - the importance of knowing and transmitting the Word of God, the Covenant, Christ, the purpose and meaning of the life of God's people
 > Finally, brethren, pray for us, that the word of the Lord may have free course, and be glorified, even as it is with you: (2 Thess. 3:1, KJV)
 
-### (2) 2 Thess. 3:2, - the importance of God's people, the fulfillment of destiny (the problem of false believers and false brothers)
+### (2) 2 Thess. 3:2, - importance of God's people, fulfillment of destiny (the problem of false believers and false brethren)
 > And that we may be delivered from unreasonable and wicked men: for all men have not faith. (2 Thess. 3:2, KJV)
 
 ### (3) 2 Thess. 3:3, - the importance of trust and trust in God

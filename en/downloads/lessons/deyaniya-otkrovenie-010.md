@@ -5,7 +5,7 @@
 ### (1) Acts 15:1-5, - rejection of the Word of God, the Covenant, and Christ
 > And certain men which came down from Judæa taught the brethren, and said, Except ye be circumcised after the manner of Moses, ye cannot be saved. When therefore Paul and Barnabas had no small dissension and disputation with them, they determined that Paul and Barnabas, and certain other of them, should go up to Jerusalem unto the apostles and elders about this question. And being brought on their way by the church, they passed through Phenice and Samaria, declaring the conversion of the Gentiles: and they caused great joy unto all the brethren. And when they were come to Jerusalem, they were received of the church, and of the apostles and elders, and they declared all things that God had done with them. But there rose up certain of the sect of the Pharisees which believed, saying, That it was needful to circumcise them, and to command them to keep the law of Moses. (Acts 15:1-5, KJV)
 
-#### (a) Acts 15:1, - rejection and distortion of the Word of God, the Covenant, Christ, mixed gospel, false teachers and false teaching, the work of Satan Gen. 1:27; 2:7, 9, 16-17, - Gen. 3:1-7 (Rom. 5:12; 6:23,Eph. 2:2), -Gen. 3:15, 21, Matt. 16:16 (1 Tim. 3:16), John 19:30, - Rom. 10:9
+#### (a) Acts 15:1, - rejection and distortion of the Word of God, the Covenant, Christ, the mixed gospel, false teacher and false teaching, the work of Satan Gen. 1:27; 2:7, 9, 16-17, - Gen. 3:1-7 (Rom. 5:12; 6:23,Eph. 2:2), -Gen. 3:15, 21, Matt. 16:16 (1 Tim. 3:16), John 19:30, - Rom. 10:9
 > And certain men which came down from Judæa taught the brethren, and said, Except ye be circumcised after the manner of Moses, ye cannot be saved. (Acts 15:1, KJV)
 > So God created man in his own image, in the image of God created he him; male and female created he them. (Gen. 1:27, KJV)
 > And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul. (Gen. 2:7, KJV)
@@ -22,7 +22,7 @@
 > When Jesus therefore had received the vinegar, he said, It is finished: and he bowed his head, and gave up the ghost. (John 19:30, KJV)
 > That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved. (Rom. 10:9, KJV)
 
-#### (b) False disciples, false teaching (Pharisaic heresy) – religion, mixed gospel, circumcision as a condition for salvation, distortion of the Word of God, the Covenant, Christ Gal. 5:4
+#### (b) False martyrs, false teaching (Pharisaic heresy) – religion, mixed gospel, circumcision as a condition for salvation, distortion of the Word of God, the Covenant, Christ Gal. 5:4
 > Christ is become of no effect unto you, whosoever of you are justified by the law; ye are fallen from grace. (Gal. 5:4, KJV)
 
 #### (c) V.Z. Circumcision and Water Baptism have never been God's condition for human salvation, the importance of God's faith (Accepting Christ as God and accepting His Sacrifice)
@@ -30,7 +30,7 @@
 #### (d) The importance of understanding the change from V.Z. circumcision to N.Z. Circumcision – Water Baptism, God's Sovereignty and Control. Col. 2:11-13
 > In whom also ye are circumcised with the circumcision made without hands, in putting off the body of the sins of the flesh by the circumcision of Christ: Buried with him in baptism, wherein also ye are risen with him through the faith of the operation of God, who hath raised him from the dead. And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him, having forgiven you all trespasses; (Col. 2:11-13, KJV)
 
-#### (e) V.Z. Circumcision and Water Baptism are visible confirmation of entering into a Covenant with God through faith in Christ and His Sacrifice, confirmation of the forgiveness of all sins, justification and adoption, and lawful communion with the people of God
+#### (e) V.Z. Circumcision and Water Baptism are visible confirmations of entering into a Covenant with God through faith in Christ and His Sacrifice, affirmation of the forgiveness of all sins, justification and adoption, and lawful communion with the people of God
 
 ### (2) Central First Apostolic Churches
 
@@ -51,7 +51,7 @@
 > And being brought on their way by the church, they passed through Phenice and Samaria, declaring the conversion of the Gentiles: and they caused great joy unto all the brethren. And when they were come to Jerusalem, they were received of the church, and of the apostles and elders, and they declared all things that God had done with them. (Acts 15:3-4, KJV)
 > But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judæa, and in Samaria, and unto the uttermost part of the earth. (Acts 1:8, KJV)
 
-#### (c) Acts 15:5, - rejection of the Word of God, the Covenant, Christ, the mixed gospel (Pharisaic heresy), the false teaching of modernity
+#### (c) Acts 15:5, - rejection of the Word of God, the Covenant, Christ, the mixed gospel (Pharisaic heresy), the false teaching of modern times
 > But there rose up certain of the sect of the Pharisees which believed, saying, That it was needful to circumcise them, and to command them to keep the law of Moses. (Acts 15:5, KJV)
 
 ## 2) The importance of understanding the historical order of events
@@ -82,7 +82,7 @@
 ### (10) 48 A.D. – visit to the Ap. Peter of the Antiochian Church, the chastisement of Ap. By Paul in relation to the Gentiles (Gal. 2:11-14)
 > But when Peter was come to Antioch, I withstood him to the face, because he was to be blamed. For before that certain came from James, he did eat with the Gentiles: but when they were come, he withdrew and separated himself, fearing them which were of the circumcision. And the other Jews dissembled likewise with him; insomuch that Barnabas also was carried away with their dissimulation. But when I saw that they walked not uprightly according to the truth of the gospel, I said unto Peter before them all, If thou, being a Jew, livest after the manner of Gentiles, and not as do the Jews, why compellest thou the Gentiles to live as do the Jews? (Gal. 2:11-14, KJV)
 
-### (11) 48 A.D. – Epistle of Ap. St. Paul's Galatians, the affirmation of the Word of God, the Covenant, Christ, the importance of accepting the Sacrifice and Asceticism of Christ. (False teachers, affirmation of the "mixed gospel" in Galatian Churches, circumcision as a condition for salvation)
+### (11) 48 A.D. – Epistle of Ap. St. Paul's Galatians, the affirmation of the Word of God, the Covenant, Christ, the importance of accepting the Sacrifice and Asceticism of Christ. (False Teachers, affirmation of the "mixed gospel" in Galatian Churches, circumcision as a condition for salvation)
 
 ### (12) A.D. 50 – Apostolic Council in Jerusalem (Acts 15)
 

@@ -92,11 +92,11 @@
 
 ## 6) The importance of understanding Satan's actions
 
-### (1) Worldly false teachings – Mammon, philosophy (visible)
+### (1) Worldly False Teachings – Mammon, philosophy (visible)
 
 ### (2) World religions – human deeds and deeds
 
-### (3) Distortion of the Word of God, false teachings - the heresy of Arianism, the heresy of the mixed gospel, the heresy of partial salvation
+### (3) Distortion of the Word of God, false teachings – the heresy of Arianism, the heresy of the mixed gospel, the heresy of partial salvation
 
 ## Conclusion:
 

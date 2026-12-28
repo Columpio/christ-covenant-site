@@ -135,7 +135,7 @@
 ### (3) Matt. 23:14, is a religious deception of people, Mammon. (Taking away the finances and property of those in need for the sake of "good deeds")
 > Woe unto you, scribes and Pharisees, hypocrites! for ye devour widows’ houses, and for a pretence make long prayer: therefore ye shall receive the greater damnation. (Matt. 23:14, KJV)
 
-### (4) Matt. 23:15, - distortion of the Word of God, the Covenant, Christ, false disciples
+### (4) Matt. 23:15, - distortion of the Word of God, the Covenant, Christ, false martyrs
 > Woe unto you, scribes and Pharisees, hypocrites! for ye compass sea and land to make one proselyte, and when he is made, ye make him twofold more the child of hell than yourselves. (Matt. 23:15, KJV)
 
 ### (5) Matt. 23:16-22, - vows, promises under the guise of the name of God

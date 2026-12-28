@@ -122,7 +122,7 @@
 #### (a) Hag. 2:20-22, - the 2nd coming of Christ, the judgment of God, the rejection of the Word of God, the Covenant, Christ (pagan nations and kingdoms). Rev. 19
 > And again the word of the LORD came unto Haggai in the four and twentieth day of the month, saying, Speak to Zerubbabel, governor of Judah, saying, I will shake the heavens and the earth; And I will overthrow the throne of kingdoms, and I will destroy the strength of the kingdoms of the heathen; and I will overthrow the chariots, and those that ride in them; and the horses and their riders shall come down, every one by the sword of his brother. (Hag. 2:20-22, KJV)
 
-#### (b) Hag. 2:23, - the inevitable resurrection of Zerubbabel from the dead, the 2nd coming of Jesus Christ, the 1000th kingdom, the importance of fulfilling one’s destiny in earthly life. 1 Cor. 15:52
+#### (b) Hag. 2:23, - the inevitable resurrection of Zerubbabel from the dead, the 2nd coming of Jesus Christ, the 1000th kingdom, the importance of fulfilling one's destiny in earthly life. 1 Cor. 15:52
 > In that day, saith the LORD of hosts, will I take thee, O Zerubbabel, my servant, the son of Shealtiel, saith the LORD, and will make thee as a signet: for I have chosen thee, saith the LORD of hosts. (Hag. 2:23, KJV)
 > In a moment, in the twinkling of an eye, at the last trump: for the trumpet shall sound, and the dead shall be raised incorruptible, and we shall be changed. (1 Cor. 15:52, KJV)
 

@@ -31,7 +31,7 @@
 
 #### (a) The sins of God's people are remnants of sinful nature, the influence of the world, and the work of Satan
 
-#### (b) The importance of sanctification – knowledge and transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, disciples, fulfillment of destiny. John 8:31-32. (Changing worldview, ideology and value system)
+#### (b) The importance of sanctification – knowledge and transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, disciples, fulfillment of destiny. John 8:31-32. (Change of worldview, ideology and value system)
 > Then said Jesus to those Jews which believed on him, If ye continue in my word, then are ye my disciples indeed; And ye shall know the truth, and the truth shall make you free. (John 8:31-32, KJV)
 
 #### (c) The importance of understanding the Sacrifice of Christ, the forgiveness of all human sins – past, present and future. (Understanding the Holiness and Righteousness of God's people, de jure and de facto). Rev. 22:11

@@ -113,7 +113,7 @@
 
 #### (e) The importance of the local Church – epoch, time schedule
 
-#### (e) The importance of understanding the work of Satan – heresy, false teaching. (The heresy of the "mixed gospel" and "partial salvation")
+#### (f) The importance of understanding the work of Satan – heresy, false teaching. (The heresy of the "mixed gospel" and "partial salvation")
 
 ### (5) Understanding the Purpose of the Church and Worldwide Evangelization
 
@@ -135,7 +135,7 @@
 
 #### (d) Today's TS are participants in God's deeds
 
-## 4) The First Apostolic Church - the time of the Church during the life of the apostles, 1st century AD
+## 4) The First Apostolic Church – the time of the Church during the life of the Apostles, 1st century A.D.
 
 ### (1) The Apostles from the 12th century – the disciples who were with Jesus Christ
 

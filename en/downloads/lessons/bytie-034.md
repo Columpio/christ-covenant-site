@@ -21,7 +21,7 @@
 > Know ye therefore that they which are of faith, the same are the children of Abraham. (Gal. 3:7, KJV)
 > And if ye be Christ’s, then are ye Abraham’s seed, and heirs according to the promise. (Gal. 3:29, KJV)
 
-#### (b) Fleshly descendants of Abraham, earthly Israel – non-acceptance of the Divinity of Christ and the All-sufficiency of His Sacrifice John 8:44, - John 10:33,Rom. 9:30-33 (Matt. 23:13, 15, 33, - Rev. 2:9; 3:9). (The apparent success of the Jews is God's admission, the fulfillment of God's Word, the construction of the third false temple, and the reign of the Antichrist)
+#### (b) Fleshly descendants of Abraham, earthly Israel – non-acceptance of the Divinity of Christ and the All-sufficiency of His Sacrifice John 8:44, - John 10:33,Rom. 9:30-33 (Matt. 23:13, 15, 33, - Rev. 2:9; 3:9). (The visible success of the Jews is God's admission, the fulfillment of God's Word, the construction of the third false temple, and the reign of the Antichrist)
 > Ye are of your father the devil, and the lusts of your father ye will do. He was a murderer from the beginning, and abode not in the truth, because there is no truth in him. When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it. (John 8:44, KJV)
 > The Jews answered him, saying, For a good work we stone thee not; but for blasphemy; and because that thou, being a man, makest thyself God. (John 10:33, KJV)
 > What shall we say then? That the Gentiles, which followed not after righteousness, have attained to righteousness, even the righteousness which is of faith. But Israel, which followed after the law of righteousness, hath not attained to the law of righteousness. Wherefore? Because they sought it not by faith, but as it were by the works of the law. For they stumbled at that stumblingstone; As it is written, Behold, I lay in Sion a stumblingstone and rock of offence: and whosoever believeth on him shall not be ashamed. (Rom. 9:30-33, KJV)
@@ -72,7 +72,7 @@
 
 #### (c) The shedding of blood is the Sacrifice of Christ, the importance of understanding God's method of putting off the sinful body of the flesh, being born again and saving a person (God's action)
 
-#### (d) Circumcision on the 8th day (next after the 7th day) - an indication of the resurrection of Christ, God's solution to the spiritual problem of mankind
+#### (d) Circumcision on the 8th day (following the 7th day) is an indication of the resurrection of Christ, God's solution to the spiritual problem of mankind
 
 #### (e) The presence of parents, loved ones, and a priest is a promise to God to convey the Word of God, the Covenant, Christ, and the importance of understanding and fulfilling the destiny of God's people. (Knowledge and transmission of the Word of God, the Covenant, Christ, science, Worldwide Evangelization, the coming of Christ)
 

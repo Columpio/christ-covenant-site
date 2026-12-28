@@ -23,7 +23,7 @@
 
 ### (1) Self-will, remnants of the sinful nature of God's children
 
-### (2) The importance of communion with God, prayer, the desire to fulfill God's will, self-affirmation of circumstances (God's sovereignty)
+### (2) The importance of communion with God, prayer, the desire to fulfill God's will, confirmation by circumstances (God's sovereignty)
 
 ### (3) God's acceptance of Abraham's mistake is man's right to choose
 

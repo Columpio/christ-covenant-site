@@ -18,7 +18,7 @@
 > When Jesus therefore had received the vinegar, he said, It is finished: and he bowed his head, and gave up the ghost. (John 19:30, KJV)
 > That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved. (Rom. 10:9, KJV)
 
-#### (a) The importance of the right priorities, outlook and value system of God's people
+#### (a) The importance of the right priorities, worldview, and value system of God's people
 
 #### (b) The importance of understanding the future - resurrection, eternal life with God, continuation of creation
 

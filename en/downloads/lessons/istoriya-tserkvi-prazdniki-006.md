@@ -41,7 +41,7 @@
 
 ## 3) The Nicene Creed
 
-### (1) The 1st Ecumenical Council, A.D. 325, Nicaea
+### (1) 1st Ecumenical Council, A.D. 325, Nicaea
 - We believe in One God, the Father Almighty, Creator of all things Visible and invisible.
 - And in One Lord Jesus Christ, the Son of God, Begotten of the Father, the Only Begotten, that is, from the essence of the father, God from God, Light from Light, The True God is from the True God, begotten, uncreated, consubstantial with the Father, Through whom everything happened both in heaven and on earth
 - For the sake of men and our salvation, he descended and became Incarnate, became man, suffered and rose again on the third day, ascended into heaven and will come to judge the living and the dead.
@@ -124,7 +124,7 @@
 
 #### (b) Western and Eastern Theology – belief in human kingship in heaven (Mary), human primacy (Catholic Pope, Ecumenical Patriarch), human redemption and salvation, mediation or intercession (Mary, saints, angels, etc.)
 
-### (7) Correction of paragraph 8 of the Nicene-Constantinople Creed – a more precise explanation of the phrase "Who spoke through the prophets", it is better "Who spoke through the prophets in the Holy Scriptures of the Old and New Testaments", against the heresy of false prophets ("exhortation from the Holy Spirit" in complete contradiction with the Holy Scriptures) and the heresy of the apocrypha
+### (7) Correction of paragraph 8 of the Nicene-Constantinople Creed – a more precise explanation of the phrase "Who spoke through the prophets", it is better "Who spoke through the prophets in the Holy Scriptures of the Old and New Testaments", against the heresy of false prophets ("exhortation from the holy Spirit" in complete contradiction with the Holy Scriptures) and the heresy of the apocrypha
 
 ### (8) Correction of paragraph 9 of the Nicene-Constantinople Creed – a more precise explanation of the phrase "And into one, Holy, Universal and Apostolic Church", better "And in the one, Holy, Universal and Apostolic Church, the Head of which is the Lord Jesus Christ (against the heresy of "Catholic popes, ecumenical patriarchs," etc.), I believe in God's order of Worship of the Church of Jesus Christ – the teaching of the Apostles, communion, the breaking of bread, prayer" (against the wrong order of worship)
 

@@ -46,7 +46,7 @@
 
 ### (1) Divisions and focus on the person (the leaders) rather than on Jesus Christ, misunderstanding of purpose
 
-### (2) The importance of following Jesus Christ, and not for man, of understanding the purpose – the knowledge and transmission of the Word of God, the Covenant, Christ, the preparation and education of disciples, Worldwide Evangelization, the 2nd coming of Christ
+### (2) The importance of following Jesus Christ, and not for a person, understanding the purpose of knowing and transmitting the Word of God, the Covenant, Christ, preparing and educating disciples, Worldwide Evangelization, the 2nd coming of Christ
 
 ## 3) 1 Cor. 5, - the sinful essence of man (incest)
 
@@ -90,7 +90,7 @@
 
 ## 8) 1 Cor. 11, - inaccurate understanding of the Participle
 
-### (1) The importance of understanding Communion is to affirm participation in the Covenant with God through the Sacrifice and Asceticism of Jesus Christ
+### (1) The importance of understanding Communion is the confirmation of participation in the Covenant with God through the Sacrifice and Asceticism of Jesus Christ
 
 ### (2) The importance of reasoning about the Body and Blood of Jesus Christ, His Sacrifice – the certainty of forgiveness of all sins and salvation, the affirmation of the all-sufficiency of the Sacrifice of Jesus Christ and the solution of all human problems (the power of sin, death, curses)
 

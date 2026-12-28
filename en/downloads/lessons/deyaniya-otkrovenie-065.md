@@ -18,7 +18,7 @@
 > When Jesus therefore had received the vinegar, he said, It is finished: and he bowed his head, and gave up the ghost. (John 19:30, KJV)
 > That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved. (Rom. 10:9, KJV)
 
-### (2) 1 Cor. 11:2, - the importance of accurate transmission of the Word of God, the Covenant, Christ, the importance of purity of teaching, affirmation of the Word of God Gal. 1:6-9
+### (2) 1 Cor. 11:2, - the importance of accurate transmission of the Word of God, the Covenant, Christ, the importance of purity of teaching, confirmation of the Word of God Gal. 1:6-9
 > Now I praise you, brethren, that ye remember me in all things, and keep the ordinances, as I delivered them to you. (1 Cor. 11:2, KJV)
 > I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel: Which is not another; but there be some that trouble you, and would pervert the gospel of Christ. But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed. As we said before, so say I now again, If any man preach any other gospel unto you than that ye have received, let him be accursed. (Gal. 1:6-9, KJV)
 

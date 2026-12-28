@@ -150,7 +150,7 @@
 
 #### (e) The importance of communion with God – prayer, the importance of affirming God's will in the lives of God's people and humanity
 
-#### (f) The importance of performing the Sacraments of God – Water Baptism and Communion, the importance of affirming participation in the Holy Spirit.
+#### (f) The importance of performing the Sacraments of God – Water Baptism and Communion, the importance of confirming participation in the NHS
 
 ### (3) The importance of sanctification
 
@@ -170,7 +170,7 @@
 
 #### (b) The influence of the world – idols, image and meaning of life. Ps. 73. (Emphasis on the visible – family, finances, worries, etc.)
 
-#### (c) The influence of Satan and demons is idols, another word. (Proclaiming false teachings, tempting and deceiving God's people)
+#### (c) The influence of Satan and demons is idols, another word. (The proclamation of false teachings, the temptation and seduction of God's people)
 
 #### (d) The temptations of God's people – God's acceptance, understanding of the human right to choose, the importance of preserving the Word of God, the Covenant, and Christ until the separation of soul and body 2 Tim. 4:6-8, - Heb. 3:12-19 (14), 1 Cor. 15:1-2,Rom. 11:16-23, Gal. 1:8-9; 5:4,2 Pet. 3:17,Col. 1:21-23, - 1 John 5:21
 > For I am now ready to be offered, and the time of my departure is at hand. I have fought a good fight, I have finished my course, I have kept the faith: Henceforth there is laid up for me a crown of righteousness, which the Lord, the righteous judge, shall give me at that day: and not to me only, but unto all them also that love his appearing. (2 Tim. 4:6-8, KJV)

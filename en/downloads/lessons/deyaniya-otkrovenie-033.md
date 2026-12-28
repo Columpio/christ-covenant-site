@@ -36,7 +36,7 @@
 - The commandments of the Covenant are the acceptance of Christ (Emmanuel), the importance of knowing and transmitting the Word of God, the Covenant, Christ, and the 100% possibility of fulfillment for a person with the assistance of God's grace
 - The Commandments of the Law – the Decalogue, God's standards, the impossibility of 100% fulfillment for man, the process of sanctification
 
-### (5) 2 John 1:7, - rejection of the Word of God, the Covenant, Christ, and false teachings
+### (5) 2 John 1:7, - rejection of the Word of God, the Covenant, Christ, and false teaching
 > For many deceivers are entered into the world, who confess not that Jesus Christ is come in the flesh. This is a deceiver and an antichrist. (2 John 1:7, KJV)
 
 ### (6) 2 John 1:8-9, - rejection of the Word of God, the Covenant, Christ (loss of salvation)
@@ -56,7 +56,7 @@
 
 ### (3) The importance of God's love, the importance of fulfilling God's commandments
 
-### (4) The importance of understanding the actions of Satan, the false teacher, the false teaching
+### (4) The importance of understanding the work of Satan, the false Teacher, the false teaching
 
 ### (5) The importance of preserving the purity of the Word of God, the Covenant, and Christ
 
@@ -68,7 +68,7 @@
 ### (2) 3 John 1:5-8, - the importance of knowing and transmitting the Word of God, the Covenant, Christ, and the spiritual, spiritual, and physical participation of God's people. (Prayer, communication, finances, and personal involvement in Worldwide Evangelization)
 > Beloved, thou doest faithfully whatsoever thou doest to the brethren, and to strangers; Which have borne witness of thy charity before the church: whom if thou bring forward on their journey after a godly sort, thou shalt do well: Because that for his name’s sake they went forth, taking nothing of the Gentiles. We therefore ought to receive such, that we might be fellowhelpers to the truth. (3 John 1:5-8, KJV)
 
-### (3) 3 John 1:9-10, - non-acceptance of the Word of God, the Covenant, Christ, false minister, Diotrephes (false accusations of the children of God, opposition to the transmission of the Word of God, the Covenant, Christ, non-acceptance of strangers, expulsion from the assembly)
+### (3) 3 John 1:9-10, - non-acceptance of the Word of God, the Covenant, Christ, false servant, Diotrephes (false accusations of the children of God, opposition to the transmission of the Word of God, the Covenant, Christ, non-acceptance of strangers, expulsion from the assembly)
 > I wrote unto the church: but Diotrephes, who loveth to have the preeminence among them, receiveth us not. Wherefore, if I come, I will remember his deeds which he doeth, prating against us with malicious words: and not content therewith, neither doth he himself receive the brethren, and forbiddeth them that would, and casteth them out of the church. (3 John 1:9-10, KJV)
 
 ### (4) 3 John 1:11-12, - knowledge and transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, Demetrius, disciple of John, fulfillment of destiny
@@ -81,7 +81,7 @@
 
 ### (1) The importance of the people of God, the fulfillment of the mission – the knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization
 
-### (2) The importance of understanding false ministers and the true people of God (confession, the essence of teaching, the fruits of life)
+### (2) The importance of understanding false servants and the true people of God (confession, the essence of teaching, the fruits of life)
 - Conclusion (review of the Epistles of the Apostle John the Theologian)
 
 ### (1) The Importance of Understanding the Divinity of Jesus Christ
@@ -94,7 +94,7 @@
 
 ### (5) The importance of sanctification and spiritual growth (children, youth, fathers)
 
-### (6) The importance of understanding Satan's actions (false teachings, temptations)
+### (6) The importance of understanding the work of Satan (false teaching, temptation)
 
 ### (7) The importance of understanding the testimony of the Holy Spirit (anointing)
 

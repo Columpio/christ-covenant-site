@@ -43,7 +43,7 @@
 > Speak unto Aaron and to his sons, saying, This is the law of the sin offering: In the place where the burnt offering is killed shall the sin offering be killed before the LORD: it is most holy. The priest that offereth it for sin shall eat it: in the holy place shall it be eaten, in the court of the tabernacle of the congregation. Whatsoever shall touch the flesh thereof shall be holy: and when there is sprinkled of the blood thereof upon any garment, thou shalt wash that whereon it was sprinkled in the holy place. (Lev. 6:25-27, KJV)
 > And the flesh of the sacrifice of his peace offerings for thanksgiving shall be eaten the same day that it is offered; he shall not leave any of it until the morning. (Lev. 7:15, KJV)
 
-- (3rd Testament, V.Z. - from Moses to Christ, sacrifice, semantic image - the importance of the First Coming of Christ, the importance of the redemption of mankind)
+- (3rd Testament, V.Z. – from Moses to Christ, sacrifice, semantic image – the importance of the First Coming of Christ, the importance of the redemption of mankind)
 
 #### (a) Emmanuel (the destiny of man)
 
@@ -102,7 +102,7 @@
 ### (4) Children's Participation – explanation of the Word of God, the Covenant, Christ Matt. 19:14
 > But Jesus said, Suffer little children, and forbid them not, to come unto me: for of such is the kingdom of heaven. (Matt. 19:14, KJV)
 
-### (5) Washing of feet - not supported by Scripture. John 8:17 (8:17), -Matt. 26:26,Mark 14:22-24,Luke 22:19-20,1 Cor. 11:23-25
+### (5) Foot washing – there is no Scriptural confirmation. John 8:17 (8:17), -Matt. 26:26,Mark 14:22-24,Luke 22:19-20,1 Cor. 11:23-25
 > It is also written in your law, that the testimony of two men is true. (John 8:17, KJV)
 > And as they were eating, Jesus took bread, and blessed it, and brake it, and gave it to the disciples, and said, Take, eat; this is my body. (Matt. 26:26, KJV)
 > And as they did eat, Jesus took bread, and blessed, and brake it, and gave to them, and said, Take, eat: this is my body. And he took the cup, and when he had given thanks, he gave it to them: and they all drank of it. And he said unto them, This is my blood of the new testament, which is shed for many. (Mark 14:22-24, KJV)
@@ -155,7 +155,7 @@
 
 ### (2) God's supernatural action is helping to change a person's life (the entire trimeria and all spheres of life), the importance of God's faith and the importance of fulfilling his destiny
 
-## 6) Communion is a visible affirmation of acceptance of the Word of God, the Covenant, and Christ and participation in the Covenant with God.
+## 6) Communion is a visible confirmation of acceptance of the Word of God, the Covenant, Christ and participation in the Covenant with God.
 
 ### (1) Confession (knowledge, transmission of the Word of God, the Covenant, Christ) – constantly
 

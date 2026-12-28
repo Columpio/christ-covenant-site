@@ -61,18 +61,18 @@
 
 ## 4) The importance of understanding Ecumenical Councils
 - The Cathedral is a fraternal council (assembly) for the analysis and discussion of issues related to theology and Worship
-- The reason for the Councils is heresy, false teachings
+- The reason for holding Councils is heresy and false teaching
 - Heresy is a conscious deviation from the teachings of the Word of God, the Covenant, and Christ.
 
 ## 5) Councils recognized by the Protestant Church (Denunciation of heresies, full compliance with the Word of God)
 
 ### (1) The Apostolic Council (49, Jerusalem). Acts 15
 
-### (2) The 1st Ecumenical Council (325, 1st Nicene)
+### (2) 1st Ecumenical Council (325, 1st Nicene)
 
 ### (3) The 2nd Ecumenical Council (381, 1st Constantinople.)
 
-### (4) 3rd Ecumenical Council (431, Ephesus)
+### (4) The 3rd Ecumenical Council (431, Ephesus)
 
 ### (5) The 4th Ecumenical Council (451, Chalcedon)
 
@@ -131,7 +131,7 @@
 
 #### (e) Denial of the Trinity of the Holy, True God – faith not in the God of the Bible, i.e. faith in another god (impossibility of salvation)
 
-### (2) Monophylitism (6th Ecumenical Council) - denial of the human nature of Christ, absence of human will in Jesus Christ, only Divine will. Matt. 26:39, 42
+### (2) Monophyletism (6th Ecumenical Council) – the denial of the human nature of Christ, the absence of human will in Jesus Christ, only the Divine will. Matt. 26:39, 42
 > And he went a little further, and fell on his face, and prayed, saying, O my Father, if it be possible, let this cup pass from me: nevertheless not as I will, but as thou wilt. (Matt. 26:39, KJV)
 > He went away again the second time, and prayed, saying, O my Father, if this cup may not pass away from me, except I drink it, thy will be done. (Matt. 26:42, KJV)
 
@@ -141,7 +141,7 @@
 
 #### (c) Faith in another, non–biblical Christ (100% Human, and 100% God) is a sin leading to death, the impossibility of salvation
 
-### (3) Apollinarianism (2nd Ecumenical Council) – denial of the human nature of Jesus Christ. (Body is human nature, mind and spirit are Divine nature)
+### (3) Apollinarianism (2nd Ecumenical Council) - denial of the human nature of Jesus Christ. (Body is human nature, mind and spirit are Divine nature)
 
 #### (a) Fulfillment of the Word of God – Jesus Christ as God and Creator (the right to be responsible for his creation), and as a perfect, sinless Man in the likeness of sinful flesh (the right to accept suffering and death for all the sins of mankind)
 
@@ -167,7 +167,7 @@
 
 #### (c) Faith in another, non–biblical Christ (100% Human, and 100% God) is a sin leading to death, the impossibility of salvation
 
-### (6) The heresy of monoenergism (Patriarch Sergius of the 1.6th Ecumenical Council) is a single Divine–human act in Jesus Christ, a denial of the Divine and human nature of Jesus Christ. (The statement there are two natural actions in Jesus Christ – the divine and the human. Both actions in Christ are inseparably, unchangeably, inseparably, inextricably linked – 100% man and 100% God)
+### (6) The heresy of monoenergism (Patriarch Sergius of the 1.6th Ecumenical Council) is a single Divine–human act in Jesus Christ, a denial of the Divine and human nature of Jesus Christ. (The statement there are two natural actions in Jesus Christ – the divine and the human. Both actions in Christ are inseparably, unchangeably, inseparably, and inextricably linked – 100% man and 100% God)
 
 #### (a) Fulfillment of the Word of God – Jesus Christ as God and Creator (the right to be responsible for his creation), and as a perfect, sinless Man in the likeness of sinful flesh (the right to accept suffering and death for all the sins of mankind)
 

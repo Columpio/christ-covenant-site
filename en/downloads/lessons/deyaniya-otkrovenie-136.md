@@ -154,7 +154,7 @@
 
 ### (1) The constant work of Satan is the abrogation and distortion of the Word of God, the Covenant, and Christ
 
-### (2) False miracles, false signs, false healings – the abolition of the Word of God, the Covenant, Christ, false teachings, the destruction of man
+### (2) False miracles, false accusations, false healings – the abolition of the Word of God, the Covenant, Christ, false teaching, the destruction of man
 
 ### (3) The importance of verifying healing through the Word of God, the Covenant, and Christ (teaching)
 

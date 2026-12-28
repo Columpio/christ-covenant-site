@@ -74,5 +74,5 @@
 ### (3) The importance of understanding Satan's actions is another word. 2 Cor. 11:3
 > But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ. (2 Cor. 11:3, KJV)
 
-### (4) The importance of analyzing and understanding the ministry of modern false priests - the heresy of Arianism, the heresy of the mixed gospel, the heresy of partial salvation. Gal. 1:8-9
+### (4) The importance of analyzing and understanding the ministry of modern false priests – the heresy of Arianism, the heresy of the mixed gospel, the heresy of partial salvation. Gal. 1:8-9
 > But though we, or an angel from heaven, preach any other gospel unto you than that which we have preached unto you, let him be accursed. As we said before, so say I now again, If any man preach any other gospel unto you than that ye have received, let him be accursed. (Gal. 1:8-9, KJV)

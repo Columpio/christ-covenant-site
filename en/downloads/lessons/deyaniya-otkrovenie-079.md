@@ -2,7 +2,7 @@
 ## 2.1) Gal. 3:1-9, - the importance of accepting the Word of God, the Covenant, and Christ
 > O foolish Galatians, who hath bewitched you, that ye should not obey the truth, before whose eyes Jesus Christ hath been evidently set forth, crucified among you? This only would I learn of you, Received ye the Spirit by the works of the law, or by the hearing of faith? Are ye so foolish? having begun in the Spirit, are ye now made perfect by the flesh? Have ye suffered so many things in vain? if it be yet in vain. He therefore that ministereth to you the Spirit, and worketh miracles among you, doeth he it by the works of the law, or by the hearing of faith? Even as Abraham believed God, and it was accounted to him for righteousness. Know ye therefore that they which are of faith, the same are the children of Abraham. And the scripture, foreseeing that God would justify the heathen through faith, preached before the gospel unto Abraham, saying, In thee shall all nations be blessed. So then they which be of faith are blessed with faithful Abraham. (Gal. 3:1-9, KJV)
 
-### (1) Gal. 3:1-5, - the special importance of a correct understanding of the Word of God, the Covenant, and Christ for every person Gen. 1:27; 2:7, 9, 16-17, - Gen. 3:1-7 (Rom. 5:12; 6:23,Eph. 2:2), -Gen. 3:15, 21,Matt. 16:16 (1 Tim. 3:16), John 19:30, - Rom. 10:9. (Adopting another word – circumcision as a condition for salvation, the preaching of the false brethren of the Church of Jerusalem, false teachers, anathema - curse, sin to death, falling away from God). Gal. 5:4
+### (1) Gal. 3:1-5, - the special importance of a correct understanding of the Word of God, the Covenant, and Christ for every person Gen. 1:27; 2:7, 9, 16-17, - Gen. 3:1-7 (Rom. 5:12; 6:23,Eph. 2:2), -Gen. 3:15, 21,Matt. 16:16 (1 Tim. 3:16), John 19:30, - Rom. 10:9. (Adopting another word – circumcision as a condition for salvation, the preaching of the false brethren of the Church of Jerusalem, false teachers, anathema is a curse, sin to death, falling away from God). Gal. 5:4
 > O foolish Galatians, who hath bewitched you, that ye should not obey the truth, before whose eyes Jesus Christ hath been evidently set forth, crucified among you? This only would I learn of you, Received ye the Spirit by the works of the law, or by the hearing of faith? Are ye so foolish? having begun in the Spirit, are ye now made perfect by the flesh? Have ye suffered so many things in vain? if it be yet in vain. He therefore that ministereth to you the Spirit, and worketh miracles among you, doeth he it by the works of the law, or by the hearing of faith? (Gal. 3:1-5, KJV)
 > So God created man in his own image, in the image of God created he him; male and female created he them. (Gen. 1:27, KJV)
 > And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul. (Gen. 2:7, KJV)
@@ -146,7 +146,7 @@
 #### (c) The Law and Promise were given to mankind through the revelation of Jesus Christ, according to the will of God the Father – the importance of the Word of God for man
 
 #### (d) The importance of understanding God's authority to establish the terms of the Covenant for humanity, through the Word of God, i.e. through Jesus Christ
-- (1st Testament from Creation to the Fall, 2nd Testament from Adam to Moses, 3rd Testament from Moses to Christ, 4th Testament from Christ and forever, the importance of the Word of God, the Testament, Christ)
+- (The 1st Covenant from Creation to the Fall, the 2nd Covenant from Adam to Moses, the 3rd Covenant from Moses to Christ, the 4th Covenant from Christ and forever, the importance of the Word of God, the Covenant, Christ)
 
 ### (3) Gal. 3:21-22, - correct understanding of the Law
 > Is the law then against the promises of God? God forbid: for if there had been a law given which could have given life, verily righteousness should have been by the law. But the scripture hath concluded all under sin, that the promise by faith of Jesus Christ might be given to them that believe. (Gal. 3:21-22, KJV)
@@ -170,7 +170,7 @@
 ### (1) Gal. 3:26, - entry into the people of God is possible only through faith in Christ and His Sacrifice (forgiveness of all sins)
 > For ye are all the children of God by faith in Christ Jesus. (Gal. 3:26, KJV)
 
-### (2) Gal. 3:27, - the importance of Water Baptism, the confirmation of the Covenant with God through Jesus Christ ("endowment in Christ")
+### (2) Gal. 3:27, - the importance of Water Baptism, the confirmation of the Covenant with God through Jesus Christ ("the endowment of Christ")
 > For as many of you as have been baptized into Christ have put on Christ. (Gal. 3:27, KJV)
 
 #### (a) Water baptism is not a condition for salvation. (Mixed Gospel – faith in Christ plus human deeds)

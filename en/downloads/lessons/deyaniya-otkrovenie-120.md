@@ -171,7 +171,7 @@
 #### (a) The day and hour are unknown, but not the year. Amos 3:7
 > Surely the Lord GOD will do nothing, but he revealeth his secret unto his servants the prophets. (Amos 3:7, KJV)
 
-#### (b) The importance of understanding the signs of events (Jews, false temple)
+#### (b) The importance of understanding the signs of events (Jews, false Muslims)
 
 ### (4) Rev. 10:8-11, - Understanding God's sovereignty (God's Plan)
 > And the voice which I heard from heaven spake unto me again, and said, Go and take the little book which is open in the hand of the angel which standeth upon the sea and upon the earth. And I went unto the angel, and said unto him, Give me the little book. And he said unto me, Take it, and eat it up; and it shall make thy belly bitter, but it shall be in thy mouth sweet as honey. And I took the little book out of the angel’s hand, and ate it up; and it was in my mouth sweet as honey: and as soon as I had eaten it, my belly was bitter. And he said unto me, Thou must prophesy again before many peoples, and nations, and tongues, and kings. (Rev. 10:8-11, KJV)
@@ -190,7 +190,7 @@
 #### (a) The destruction of the Temple, 70 A.D. Matt. 24:1-2
 > And Jesus went out, and departed from the temple: and his disciples came to him for to shew him the buildings of the temple. And Jesus said unto them, See ye not all these things? verily I say unto you, There shall not be left here one stone upon another, that shall not be thrown down. (Matt. 24:1-2, KJV)
 
-#### (b) The restoration of the third false temple - the rejection of the Word of God, the Covenant, Christ, the coming of the Antichrist. Rev. 11:1,2 Thess. 2:1-5. (The Temple of God is the restoration of the temple of Solomon, God's action through the third false temple to save many Jews)
+#### (b) The restoration of the third false temple – the rejection of the Word of God, the Covenant, Christ, the coming of the Antichrist. Rev. 11:1,2 Thess. 2:1-5. (The Temple of God – the restoration of the temple of Solomon, God's action through the third false temple to save many Jews)
 > And there was given me a reed like unto a rod: and the angel stood, saying, Rise, and measure the temple of God, and the altar, and them that worship therein. (Rev. 11:1, KJV)
 > Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him, That ye be not soon shaken in mind, or be troubled, neither by spirit, nor by word, nor by letter as from us, as that the day of Christ is at hand. Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition; Who opposeth and exalteth himself above all that is called God, or that is worshipped; so that he as God sitteth in the temple of God, shewing himself that he is God. Remember ye not, that, when I was yet with you, I told you these things? (2 Thess. 2:1-5, KJV)
 
@@ -220,11 +220,11 @@
 > Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him, That ye be not soon shaken in mind, or be troubled, neither by spirit, nor by word, nor by letter as from us, as that the day of Christ is at hand. Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition; Who opposeth and exalteth himself above all that is called God, or that is worshipped; so that he as God sitteth in the temple of God, shewing himself that he is God. Remember ye not, that, when I was yet with you, I told you these things? (2 Thess. 2:1-5, KJV)
 > And speak unto him, saying, Thus speaketh the LORD of hosts, saying, Behold the man whose name is The BRANCH; and he shall grow up out of his place, and he shall build the temple of the LORD: Even he shall build the temple of the LORD; and he shall bear the glory, and shall sit and rule upon his throne; and he shall be a priest upon his throne: and the counsel of peace shall be between them both. (Zech. 6:12-13, KJV)
 
-### (4) The beginning of the ministry of two of God's prophets in Jerusalem, the testimony against the third false temple, the salvation of 144 thousand Jews from the twelve tribes of Israel
+### (4) The beginning of the ministry of two of God's prophets in Jerusalem, the testimony against the third false prophet, and the salvation of 144,000 Jews from the twelve tribes of Israel
 
-### (5) The importance of understanding God's judgments – seven seals, seven thunders and seven trumpets during 3.5 years (world collapse)
+### (5) The importance of understanding God's judgments – seven seals, seven thunders and seven trumpets for 3.5 years (world collapse)
 
-### (6) Accusation by the Antichrist of two of God’s prophets and all Christians of “the wrath of God” (resistance to the third false temple), persecution of Christians in different places
+### (6) The Antichrist's accusation of two of God's prophets and all Christians in the "wrath of God" (resisting the third false temple), the persecution of Christians in places
 
 ## Conclusion:
 

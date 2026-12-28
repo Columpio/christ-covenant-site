@@ -40,7 +40,7 @@
 
 #### (b) The uniqueness of God's faith for humanity. (Correct understanding, correct fulfillment of the Word of God, the Covenant, and Christ)
 
-#### (c) The uniqueness of God's institutions for mankind. (The importance of correctly affirming the Word of God, the Covenant, and Christ)
+#### (c) The uniqueness of God's institutions for mankind. (The importance of correctly confirming the Word of God, the Covenant, and Christ)
 
 ### (6) Eph. 4:6, - the importance of understanding the Word of God, the Covenant, and Christ
 > One God and Father of all, who is above all, and through all, and in you all. (Eph. 4:6, KJV)

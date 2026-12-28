@@ -72,7 +72,7 @@
 #### (c) The essence and meaning of the 2nd Testament is Christ, God's only and unchangeable method of communicating with man. John 5:39
 > Search the scriptures; for in them ye think ye have eternal life: and they are they which testify of me. (John 5:39, KJV)
 
-#### (d) General Worship - the seventh day, knowledge and transmission of the Word of God, the Covenant, Christ, personal communication with God, sacrifice and eating (confirmation of the Covenant with God). Ex. 12. (Easter)
+#### (d) General Worship – the seventh day, knowledge and transmission of the Word of God, the Covenant, Christ, personal communion with God, sacrifice and eating (confirmation of the Covenant with God). Ex. 12. (Easter)
 
 #### (e) Personal Worship – every day, knowledge and transmission of the Word of God, the Covenant, Christ, personal communication with God
 

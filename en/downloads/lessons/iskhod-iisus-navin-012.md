@@ -34,7 +34,7 @@
 
 #### (a) The importance of understanding the Trinity of God
 
-#### (b) The importance of understanding the functional priority of the work of the Triune God in Jesus Christ
+#### (b) The importance of understanding the functional priority of the Triune God's action in Jesus Christ
 
 #### (c) The Word became flesh – the importance of understanding the birth of Jesus Christ as the Only Begotten Son of God before all creatures and as the "seed of the woman" in the likeness of sinful flesh John 1:1-3, 14; 8:25, - Col. 1:15-16,Matt. 16:16
 > In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made by him; and without him was not any thing made that was made. (John 1:1-3, KJV)

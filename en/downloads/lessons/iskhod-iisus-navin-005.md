@@ -153,7 +153,7 @@
 > What say I then? that the idol is any thing, or that which is offered in sacrifice to idols is any thing? But I say, that the things which the Gentiles sacrifice, they sacrifice to devils, and not to God: and I would not that ye should have fellowship with devils. Ye cannot drink the cup of the Lord, and the cup of devils: ye cannot be partakers of the Lord’s table, and of the table of devils. Do we provoke the Lord to jealousy? are we stronger than he? All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not. Let no man seek his own, but every man another’s wealth. Whatsoever is sold in the shambles, that eat, asking no question for conscience sake: For the earth is the Lord’s, and the fulness thereof. If any of them that believe not bid you to a feast, and ye be disposed to go; whatsoever is set before you, eat, asking no question for conscience sake. But if any man say unto you, This is offered in sacrifice unto idols, eat not for his sake that shewed it, and for conscience sake: for the earth is the Lord’s, and the fulness thereof: (1 Cor. 10:19-28, KJV)
 > For it seemed good to the Holy Ghost, and to us, to lay upon you no greater burden than these necessary things; That ye abstain from meats offered to idols, and from blood, and from things strangled, and from fornication: from which if ye keep yourselves, ye shall do well. Fare ye well. (Acts 15:28-29, KJV)
 
-### (2) Acceptance and affirmation of heresies and false teachings
+### (2) Acceptance and affirmation of heresies and false doctrines
 
 #### (a) The heresy of "Arianism", the rejection of Jesus Christ as God who came in the flesh
 

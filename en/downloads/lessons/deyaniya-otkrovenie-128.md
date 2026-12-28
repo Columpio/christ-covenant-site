@@ -22,7 +22,7 @@
 
 ## 3) Rev. 4-5, - the importance of understanding spiritual reality
 
-### (1) Rev. 4, - the importance of understanding spiritual reality. (The Kingdom of Heaven, the Trinity of God, the Church, the Angels of God)
+### (1) Rev. 4, - the importance of understanding spiritual reality. (The Kingdom of Heaven, the Triune God, the Church, the Angels of God)
 
 ### (2) Rev. 5, - the importance of understanding God's sovereignty and control. (God's book is God's plan, the finisher is Jesus Christ)
 
@@ -34,14 +34,14 @@
 ### (2) The restoration of Jerusalem as the capital of Israel. Dan. 9:26
 > And after threescore and two weeks shall Messiah be cut off, but not for himself: and the people of the prince that shall come shall destroy the city and the sanctuary; and the end thereof shall be with a flood, and unto the end of the war desolations are determined. (Dan. 9:26, KJV)
 
-### (3) The emergence of the Antichrist as a world figure, the restoration of the third false temple. 2 Thess. 2:1-5 (Zech. 6:12-13)
+### (3) The appearance of the Antichrist as a world figure, the restoration of the third false temple. 2 Thess. 2:1-5 (Zech. 6:12-13)
 > Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him, That ye be not soon shaken in mind, or be troubled, neither by spirit, nor by word, nor by letter as from us, as that the day of Christ is at hand. Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition; Who opposeth and exalteth himself above all that is called God, or that is worshipped; so that he as God sitteth in the temple of God, shewing himself that he is God. Remember ye not, that, when I was yet with you, I told you these things? (2 Thess. 2:1-5, KJV)
 > And speak unto him, saying, Thus speaketh the LORD of hosts, saying, Behold the man whose name is The BRANCH; and he shall grow up out of his place, and he shall build the temple of the LORD: Even he shall build the temple of the LORD; and he shall bear the glory, and shall sit and rule upon his throne; and he shall be a priest upon his throne: and the counsel of peace shall be between them both. (Zech. 6:12-13, KJV)
 
-### (4) The beginning of the ministry of two of God's prophets in Jerusalem, the testimony against the third false temple, the salvation of 144 thousand Jews from the twelve tribes of Israel. Rev. 11:3-7
+### (4) The beginning of the ministry of two of God's prophets in Jerusalem, the testimony against the third false prophet, and the salvation of 144,000 Jews from the twelve tribes of Israel. Rev. 11:3-7
 > And I will give power unto my two witnesses, and they shall prophesy a thousand two hundred and threescore days, clothed in sackcloth. These are the two olive trees, and the two candlesticks standing before the God of the earth. And if any man will hurt them, fire proceedeth out of their mouth, and devoureth their enemies: and if any man will hurt them, he must in this manner be killed. These have power to shut heaven, that it rain not in the days of their prophecy: and have power over waters to turn them to blood, and to smite the earth with all plagues, as often as they will. And when they shall have finished their testimony, the beast that ascendeth out of the bottomless pit shall make war against them, and shall overcome them, and kill them. (Rev. 11:3-7, KJV)
 
-### (5) The importance of understanding God's judgments – seven seals, seven thunders and seven trumpets during 3.5 years (world collapse)
+### (5) The importance of understanding God's judgments – seven seals, seven thunders and seven trumpets for 3.5 years (world collapse)
 
 ### (6) The Antichrist's accusation of two of God's prophets and all Christians in the "wrath of God", opposition to the third temple
 
@@ -53,7 +53,7 @@
 
 ## 5) Rev. 13-19, - the second half of the last week (3.5 liters.)
 
-### (1) The ascension of the Antichrist, the cessation of service in the third false temple, and the Antichrist's claim to worship him as "God." (The right to choose a person, the tragedy of the majority of humanity)
+### (1) The reign of the Antichrist, the cessation of service in the third false temple, and the Antichrist's claim to worship him as "God." (The right to choose a person, the tragedy of the majority of humanity)
 
 ### (2) God's Judgment on Religion is the rejection of the Word of God, the Covenant, and Christ (All religions of the world are earning salvation, human deeds)
 
@@ -67,7 +67,7 @@
 
 ## 6) Rev. 20, - purification and rebirth of the earth, the 1000th Kingdom of Jesus Christ on earth, Judgment at the Great Throne
 
-### (1) Understanding the Purpose of God's people in the 1000th Kingdom
+### (1) Understanding the Purpose of God's People in the 1000th Kingdom
 
 #### (a) Serving, glorifying, and communing with Christ
 

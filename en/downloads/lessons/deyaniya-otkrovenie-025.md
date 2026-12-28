@@ -112,7 +112,7 @@
 
 #### (e) The importance of understanding God's love and care (cares for us)
 
-### (3) 1 Pet. 5:8-9, - understanding of Satan's actions, false teachings
+### (3) 1 Pet. 5:8-9, - understanding the work of Satan, false teaching
 > Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour: Whom resist stedfast in the faith, knowing that the same afflictions are accomplished in your brethren that are in the world. (1 Pet. 5:8-9, KJV)
 
 #### (a) To devour those who do not belong to him – to bring the children of God back into his power, abandoning the Word of God, the Covenant, Christ (sin to death)

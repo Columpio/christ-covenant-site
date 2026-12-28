@@ -31,7 +31,7 @@
 > And God said unto Abraham, Thou shalt keep my covenant therefore, thou, and thy seed after thee in their generations. This is my covenant, which ye shall keep, between me and you and thy seed after thee; Every man child among you shall be circumcised. And ye shall circumcise the flesh of your foreskin; and it shall be a token of the covenant betwixt me and you. And he that is eight days old shall be circumcised among you, every man child in your generations, he that is born in the house, or bought with money of any stranger, which is not of thy seed. He that is born in thy house, and he that is bought with thy money, must needs be circumcised: and my covenant shall be in your flesh for an everlasting covenant. And the uncircumcised man child whose flesh of his foreskin is not circumcised, that soul shall be cut off from his people; he hath broken my covenant. (Gen. 17:9-14, KJV)
 > And the LORD said unto Moses and Aaron, This is the ordinance of the passover: There shall no stranger eat thereof: But every man’s servant that is bought for money, when thou hast circumcised him, then shall he eat thereof. A foreigner and an hired servant shall not eat thereof. In one house shall it be eaten; thou shalt not carry forth ought of the flesh abroad out of the house; neither shall ye break a bone thereof. All the congregation of Israel shall keep it. And when a stranger shall sojourn with thee, and will keep the passover to the LORD, let all his males be circumcised, and then let him come near and keep it; and he shall be as one that is born in the land: for no uncircumcised person shall eat thereof. One law shall be to him that is homeborn, and unto the stranger that sojourneth among you. (Ex. 12:43-49, KJV)
 
-### (3) The visible affirmation of being in Covenant with God is Sacrifice (eating)
+### (3) Visible confirmation of being in Covenant with God is Sacrifice (eating)
 
 ### (4) The meaninglessness of circumcision and sacrifice without understanding and accepting the Word of God, the Covenant, and Christ (God's faith)
 
@@ -65,7 +65,7 @@
 
 #### (c) The shedding of blood is the Sacrifice of Christ, the importance of understanding God's method of putting off the sinful body of the flesh, being born again and saving a person (God's action)
 
-#### (d) Circumcision on the 8th day (next after the 7th day) - an indication of the resurrection of Christ, God's solution to the spiritual problem of mankind
+#### (d) Circumcision on the 8th day (following the 7th day) is an indication of the resurrection of Christ, God's solution to the spiritual problem of mankind
 
 #### (e) The presence of parents, loved ones, and a priest is a promise to God to convey the Word of God, the Covenant, Christ, and the importance of understanding and fulfilling the destiny of God's people. (Knowledge and transmission of the Word of God, the Covenant, Christ, science, Worldwide Evangelization, the coming of Christ)
 
@@ -157,7 +157,7 @@
 
 ### (5) Baptism in infancy or in other denominations
 
-#### (a) Infant baptism – the importance of receiving baptism at a conscious age with a correct understanding of the Word of God, the Covenant, and Christ, confirming the importance of fulfilling the Word of God (affirming the faith of parents)
+#### (a) Infant baptism – the importance of receiving baptism at a conscious age with a correct understanding of the Word of God, the Covenant, and Christ, confirming the importance of fulfilling the Word of God (confirming the faith of parents)
 
 #### (b) Baptism in other denominations – the importance of receiving baptism with a correct understanding of the Word of God, the Covenant, and Christ, confirming the importance of fulfilling the Word of God (understanding man)
 

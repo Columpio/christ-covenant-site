@@ -105,7 +105,7 @@
 > Now there are diversities of gifts, but the same Spirit. And there are differences of administrations, but the same Lord. And there are diversities of operations, but it is the same God which worketh all in all. But the manifestation of the Spirit is given to every man to profit withal. For to one is given by the Spirit the word of wisdom; to another the word of knowledge by the same Spirit; To another faith by the same Spirit; to another the gifts of healing by the same Spirit; To another the working of miracles; to another prophecy; to another discerning of spirits; to another divers kinds of tongues; to another the interpretation of tongues: But all these worketh that one and the selfsame Spirit, dividing to every man severally as he will. (1 Cor. 12:4-11, KJV)
 > And God hath set some in the church, first apostles, secondarily prophets, thirdly teachers, after that miracles, then gifts of healings, helps, governments, diversities of tongues. Are all apostles? are all prophets? are all teachers? are all workers of miracles? Have all the gifts of healing? do all speak with tongues? do all interpret? (1 Cor. 12:28-30, KJV)
 
-#### (b) The importance of understanding the work of Satan – he can perform miracles and signs, heal, set up false ministers, but he cannot give salvation and rebirth, he cannot teach about the Divinity of Christ and the All-sufficiency of His sacrifice Matt. 24:24,1 Pet. 5:8
+#### (b) The importance of understanding the work of Satan – he can perform miracles and signs, heal, set up false servants, but he cannot give salvation and rebirth, he cannot teach about the Divinity of Christ and the All-sufficiency of His sacrifice Matt. 24:24,1 Pet. 5:8
 > For there shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect. (Matt. 24:24, KJV)
 > Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour: (1 Pet. 5:8, KJV)
 
@@ -113,7 +113,7 @@
 > This only would I learn of you, Received ye the Spirit by the works of the law, or by the hearing of faith? (Gal. 3:2, KJV)
 > So then faith cometh by hearing, and hearing by the word of God. (Rom. 10:17, KJV)
 
-### (1) Regarding salvation, it is the acceptance of Jesus Christ as God and the acceptance of the All–sufficiency of His Sacrifice. (The result is salvation and rebirth, the forgiveness of all sins, justification, adoption and the Church of man). Rom. 10:9
+### (1) Regarding salvation, it is the acceptance of Jesus Christ as God and the acceptance of the All–sufficiency of His Sacrifice. (The result is salvation and rebirth, forgiveness of all sins, justification, adoption and the Church of man). Rom. 10:9
 > That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved. (Rom. 10:9, KJV)
 
 ### (2) With regard to the Baptism of the Holy Spirit, there is a desire to know and impart the Word of God, the Covenant, and Christ, and a desire to serve God and fulfill His will. (The result is the knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization, receiving power from God to fulfill his destiny, the effect of the gifts of power and the gifts of service in the lives of God's children) Luke 11:11-13

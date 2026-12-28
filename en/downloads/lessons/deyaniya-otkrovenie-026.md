@@ -106,4 +106,4 @@
 
 ### (2) The importance of sanctification and spiritual growth of man
 
-### (3) The importance of understanding the work of Satan (false teachers, false teachings)
+### (3) The importance of understanding the work of Satan (false teacher, false teaching)

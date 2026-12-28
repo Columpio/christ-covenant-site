@@ -46,7 +46,7 @@
 
 ### (2) The importance of accepting Jesus as the Messiah, Christ, accepting His Sacrifice, Paul's epiphany (understanding the Scriptures, the grace of God), salvation and rebirth, Paul's overflowing with the Holy Spirit
 
-### (3) The importance of Water Baptism, Paul's visible affirmation of entering into a Covenant with God, and the fulfillment of God's will
+### (3) The importance of Water Baptism, Paul's visible confirmation of entering into a Covenant with God, and the fulfillment of God's will
 
 ### (4) The importance of proclaiming the Word of God, the Covenant, Christ, and the beginning of the ministry of the Apostle Paul in Damascus (Syria)
 
@@ -59,7 +59,7 @@
 
 ### (1) Stop the transmission of the Word of God, the Covenant, Christ, Worldwide Evangelization, and human salvation
 
-### (2) False teachings and false disciples, opposition to the Word of God, the Covenant, and Christ
+### (2) False teachings and false martyrs, resisting the Word of God, the Covenant, and Christ
 
 ### (3) The attempted assassination of the Apostle Paul, escape, and arrival in Jerusalem (understanding God's sovereignty and control)
 

@@ -93,7 +93,7 @@
 ### (4) Resurrection from the dead, liberation of man from hell, judgment at the Great Throne, eternal life in the lake of fire. (Eternal life in the presence of God as a "consuming fire") Heb. 12:29
 > For our God is a consuming fire. (Heb. 12:29, KJV)
 
-### (5) False teachings about the afterlife – purgatory and ordeals, lack of Scriptural confirmation. Ps. 119:113
+### (5) False teachings about the afterlife – purgatory and ordeal, lack of Scriptural confirmation. Ps. 119:113
 > I hate vain thoughts: but thy law do I love. (Ps. 119:113, KJV)
 
 ## 6) Understanding the judgment of God, people who did not have the opportunity to hear the Word of God, the Covenant, Christ

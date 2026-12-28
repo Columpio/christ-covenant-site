@@ -140,4 +140,4 @@
 
 ### (4) The importance of properly understanding the Baptism of the Holy Spirit, the importance of understanding the working of the power of God
 
-### (5) The importance of understanding the 2nd Coming of Jesus Christ, the Resurrection of the Dead, and the 1000th kingdom of Christ on earth
+### (5) The importance of understanding the 2nd Coming of Jesus Christ, the Resurrection of the Dead, the 1000th kingdom of Christ on earth

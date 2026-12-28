@@ -33,7 +33,7 @@
 
 #### (e) The unresolved spiritual problem is the eternal suffering of the spouses and their offspring, the obligatory personal execution of the sentence of the Word of God
 
-### (3) Gen. 3:15, 21, - The Word of God, the Covenant, Christ,, the restoration of man
+### (3) Gen. 3:15, 21, - The Word of God, the Covenant, Christ, the restoration of man
 > And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel. (Gen. 3:15, KJV)
 > Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them. (Gen. 3:21, KJV)
 
@@ -109,7 +109,7 @@
 
 ### (5) Childlessness – prayer, doctors (understanding God's sovereignty)
 
-#### (a) The fulfillment of a person's destiny does not depend on children. (The absence of a spouse or children among God's people is God's actual affirmation in the Holy Scriptures)
+#### (a) The fulfillment of a person's destiny does not depend on children. (The absence of a spouse or children among God's people is God's factual confirmation in the Holy Scriptures)
 
 #### (b) The absence of a human family and the possibility of continuing the human race in eternal life with God – the importance of the family of God, God's sovereignty. Matt. 22:23-32
 > The same day came to him the Sadducees, which say that there is no resurrection, and asked him, Saying, Master, Moses said, If a man die, having no children, his brother shall marry his wife, and raise up seed unto his brother. Now there were with us seven brethren: and the first, when he had married a wife, deceased, and, having no issue, left his wife unto his brother: Likewise the second also, and the third, unto the seventh. And last of all the woman died also. Therefore in the resurrection whose wife shall she be of the seven? for they all had her. Jesus answered and said unto them, Ye do err, not knowing the scriptures, nor the power of God. For in the resurrection they neither marry, nor are given in marriage, but are as the angels of God in heaven. But as touching the resurrection of the dead, have ye not read that which was spoken unto you by God, saying, I am the God of Abraham, and the God of Isaac, and the God of Jacob? God is not the God of the dead, but of the living. (Matt. 22:23-32, KJV)

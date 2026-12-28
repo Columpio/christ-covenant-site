@@ -184,7 +184,7 @@
 ### (3) Prayer for the Baptism of the Holy Spirit is a 100% answer, faith. Luke 11:11-13. (Simplicity, not mysticism – a requirement of other languages, a violation of the Word of God)
 > If a son shall ask bread of any of you that is a father, will he give him a stone? or if he ask a fish, will he for a fish give him a serpent? Or if he shall ask an egg, will he offer him a scorpion? If ye then, being evil, know how to give good gifts unto your children: how much more shall your heavenly Father give the Holy Spirit to them that ask him? (Luke 11:11-13, KJV)
 
-### (4) The loss of the Baptism of the Holy Spirit is a rejection of the Word of God, the Covenant, Christ, and false teachings. (Loss of salvation, sin to death, no Emmanuel, death of man)
+### (4) The loss of the Baptism of the Holy Spirit is a rejection of the Word of God, the Covenant, Christ, and false teaching. (Loss of salvation, sin to death, no Emmanuel, death of man)
 
 ### (5) The quenching of the Holy Spirit is the abandonment of destiny, the loss of the power of the Holy Spirit
 
@@ -205,4 +205,4 @@
 
 ### (2) The importance of Understanding Salvation and the Baptism of the Holy Spirit
 
-### (3) The importance of understanding the work of Satan – false teachings, false gifts, false anointed ones (a statement of another word)
+### (3) The importance of understanding the work of Satan – false teachings, false doctors, false anointed ones (a statement of another word)

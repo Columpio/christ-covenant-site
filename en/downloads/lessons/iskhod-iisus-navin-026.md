@@ -53,7 +53,7 @@
 > Because that for his name’s sake they went forth, taking nothing of the Gentiles. (3 John 1:7, KJV)
 > What doth it profit, my brethren, though a man say he hath faith, and have not works? can faith save him? If a brother or sister be naked, and destitute of daily food, And one of you say unto them, Depart in peace, be ye warmed and filled; notwithstanding ye give them not those things which are needful to the body; what doth it profit? Even so faith, if it hath not works, is dead, being alone. (Jas. 2:14-17, KJV)
 
-- The purpose of tithing N.Z. is the maintenance of Church servants, the knowledge and transmission of the Word of God, the Covenant, Christ, the accomplishment of Worldwide Evangelization (Participation in the cause of God, the importance of fulfilling the purpose, glorification and thanksgiving of God, affirmation of participation in God's Covenant)
+- The purpose of tithing is the maintenance of Church servants, the knowledge and transmission of the Word of God, the Covenant, Christ, the accomplishment of Worldwide Evangelization (Participation in the cause of God, the importance of fulfilling the purpose, glorification and thanksgiving of God, confirmation of participation in God's Covenant)
 - The place of offering is a local Church
 
 ## 4) Human participation in World Evangelization

@@ -1,4 +1,4 @@
-# 7. Day 13, - 1st missionary journey of the Apostle Paul, 46 A.D. (Cyprus, Antioch, Iconium, Lystra, Derbe Galatia, modern Southern Turkey)
+# 7. Day 13, - The 1st missionary journey of the Apostle Paul, 46 A.D. (Cyprus, Antioch, Iconium, Lystra, Derbe-Galatia, modern Southern Turkey)
 
 ## 1) Acts 13:1-3, - the importance of disciples, the transmission of the Word of God, the Covenant, Christ Gen. 1:27; 2:7, 9, 16-17, - Gen. 3:1-7 (Rom. 5:12; 6:23,Eph. 2:2), -Gen. 3:15, 21,Matt. 16:16 (1 Tim. 3:16), John 19:30, - Rom. 10:9
 > Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul. As they ministered to the Lord, and fasted, the Holy Ghost said, Separate me Barnabas and Saul for the work whereunto I have called them. And when they had fasted and prayed, and laid their hands on them, they sent them away. (Acts 13:1-3, KJV)
@@ -47,9 +47,9 @@
 
 #### (a) God's sovereignty, the prepared disciples (Sergius Paulus)
 
-#### (b) False prophets, miracles, false teachings (Elim the Magus, child of the devil)
+#### (b) False Prophets – miracles, false teachings (Elim the Magus, child of the devil)
 
-#### (c) Blindness is an affirmation of the human condition. 2 Cor. 4:4. (Temporary blindness is God's love and mercy, the possibility of repentance, and God's punishment for human correction)
+#### (c) Blindness is a confirmation of a person's condition. 2 Cor. 4:4. (Temporary blindness is God's love and mercy, the possibility of repentance, and God's punishment for human correction)
 > In whom the god of this world hath blinded the minds of them which believe not, lest the light of the glorious gospel of Christ, who is the image of God, should shine unto them. (2 Cor. 4:4, KJV)
 
 ## 3) Acts 13:13-52, - transmission of the Word of God in Antioch of Pisidia

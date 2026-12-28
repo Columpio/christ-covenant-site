@@ -71,7 +71,7 @@
 ## 6) Matt. 16:24-28, - understanding and fulfilling the purpose
 > Then said Jesus unto his disciples, If any man will come after me, let him deny himself, and take up his cross, and follow me. For whosoever will save his life shall lose it: and whosoever will lose his life for my sake shall find it. For what is a man profited, if he shall gain the whole world, and lose his own soul? or what shall a man give in exchange for his soul? For the Son of man shall come in the glory of his Father with his angels; and then he shall reward every man according to his works. Verily I say unto you, There be some standing here, which shall not taste of death, till they see the Son of man coming in his kingdom. (Matt. 16:24-28, KJV)
 
-### (1) Reject yourself – changing ideology and worldview
+### (1) Reject Yourself – changing ideology and worldview
 
 ### (2) To take up and bear the cross – the acceptance of the Word of God, the Covenant, Christ (the death of the old), the fulfillment of the destiny of God's people
 

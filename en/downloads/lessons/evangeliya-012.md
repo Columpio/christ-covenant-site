@@ -87,7 +87,7 @@
 
 ### (2) The importance of treating people right is a spiritual issue
 
-## 8) Matt. 7:13-23, - rejection of the Word of God, the Covenant, Christ, and false teachings
+## 8) Matt. 7:13-23, - rejection of the Word of God, the Covenant, Christ, and false teaching
 > Enter ye in at the strait gate: for wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat: Because strait is the gate, and narrow is the way, which leadeth unto life, and few there be that find it. Beware of false prophets, which come to you in sheep’s clothing, but inwardly they are ravening wolves. Ye shall know them by their fruits. Do men gather grapes of thorns, or figs of thistles? Even so every good tree bringeth forth good fruit; but a corrupt tree bringeth forth evil fruit. A good tree cannot bring forth evil fruit, neither can a corrupt tree bring forth good fruit. Every tree that bringeth not forth good fruit is hewn down, and cast into the fire. Wherefore by their fruits ye shall know them. Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven. Many will say to me in that day, Lord, Lord, have we not prophesied in thy name? and in thy name have cast out devils? and in thy name done many wonderful works? And then will I profess unto them, I never knew you: depart from me, ye that work iniquity. (Matt. 7:13-23, KJV)
 
 ### (1) Matt. 7:13-14, - the importance of accepting the Word of God, the Covenant, and Christ
@@ -100,11 +100,11 @@
 ### (2) Matt. 7:15-23, - The importance of understanding Satan's actions
 > Beware of false prophets, which come to you in sheep’s clothing, but inwardly they are ravening wolves. Ye shall know them by their fruits. Do men gather grapes of thorns, or figs of thistles? Even so every good tree bringeth forth good fruit; but a corrupt tree bringeth forth evil fruit. A good tree cannot bring forth evil fruit, neither can a corrupt tree bring forth good fruit. Every tree that bringeth not forth good fruit is hewn down, and cast into the fire. Wherefore by their fruits ye shall know them. Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven. Many will say to me in that day, Lord, Lord, have we not prophesied in thy name? and in thy name have cast out devils? and in thy name done many wonderful works? And then will I profess unto them, I never knew you: depart from me, ye that work iniquity. (Matt. 7:15-23, KJV)
 
-#### (a) False prophets - false teachings, religion, salvation through deeds
+#### (a) False Prophets – false teachings, religion, salvation through deeds
 
 #### (b) The fruit is salvation, acceptance and transmission of the Word of God, the Covenant, Christ, and Worldwide Evangelization
 
-#### (c) The rejection of the Word of God, the Covenant, Christ, and false teaching is the judgment of God
+#### (c) The rejection of the Word of God, the Covenant, Christ, and false teaching is God's judgment
 
 #### (d) Satan's action is God's permission, man's right to choose
 
@@ -130,10 +130,10 @@
 
 ### (1) The importance of knowing and transmitting the Word of God, the Covenant, Christ, and Worldwide Evangelization is a true treasure in human life
 
-### (2) The importance of correct worldview and attitude towards people
+### (2) The importance of a correct worldview and attitude towards people
 
 ### (3) The importance of proper prayer and supplication
 
-### (4) The importance of understanding Satan's actions – false prophets, false Teachings
+### (4) The importance of understanding Satan's actions – false prophets, false teachings
 
 ### (5) The importance of the right foundation of faith and human life

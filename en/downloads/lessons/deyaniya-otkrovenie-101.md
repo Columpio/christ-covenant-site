@@ -86,7 +86,7 @@
 
 ### (2) The Importance of Understanding the Great Mystery of Piety
 
-### (3) The importance of understanding Satan's actions (false teachings)
+### (3) The importance of understanding the work of Satan (false teaching)
 
 ### (4) The importance of understanding the only way of salvation
 

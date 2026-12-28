@@ -9,7 +9,7 @@
 > Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up, Doth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil; Rejoiceth not in iniquity, but rejoiceth in the truth; Beareth all things, believeth all things, hopeth all things, endureth all things. (1 Cor. 13:4-7, KJV)
 > And we have known and believed the love that God hath to us. God is love; and he that dwelleth in love dwelleth in God, and God in him. (1 John 4:16, KJV)
 
-### (2) Gen. 5:1, - the likeness of God, the qualities of God (eternal triune creation – spirit, soul, body, free will and the right to choose a person) Gen. 2:7,1 Thess. 5:23
+### (2) Gen. 5:1, - the likeness of God, the qualities of God (the eternal triune creation – spirit, soul, body, free will and the right to choose a person) Gen. 2:7,1 Thess. 5:23
 > This is the book of the generations of Adam. In the day that God created man, in the likeness of God made he him; (Gen. 5:1, KJV)
 > And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul. (Gen. 2:7, KJV)
 > And the very God of peace sanctify you wholly; and I pray God your whole spirit and soul and body be preserved blameless unto the coming of our Lord Jesus Christ. (1 Thess. 5:23, KJV)

@@ -63,7 +63,7 @@
 
 #### (b) Suffering and death on the Cross, fulfilling the Word of God, solving all human problems, and the importance of accepting Jesus as the Christ
 
-#### (c) The importance of understanding the death of Christ – the fulfillment of the Word of God, the affirmation by the action of soldiers (non-believers)
+#### (c) The importance of understanding the death of Christ – the fulfillment of the Word of God, confirmation by the action of soldiers (non-believers)
 
 ### (5) Christ will be buried in the tomb of the rich man Isa. 53:9, - Matt. 27:57-60
 > And he made his grave with the wicked, and with the rich in his death; because he had done no violence, neither was any deceit in his mouth. (Isa. 53:9, KJV)
@@ -73,7 +73,7 @@
 
 #### (b) Suffering and death on the Cross, fulfilling the Word of God, solving all human problems, and the importance of accepting Jesus as the Christ. (Explaining the smallest details through the prophecy of the Word of God, the importance of accepting the Word of God, the Covenant, and Christ for every human being)
 
-#### (c) Evidence of Christ's death – burial place, guards, Pharisees (confirmation by the actions of unbelieving people)
+#### (c) Evidence of Christ's death – burial place, guards, Pharisees (confirmation by actions of unbelieving people)
 
 ### (6) Christ will be in the heart of the earth for three days and three nights
 - Jonah. 2:1, - Matt. 12:40
@@ -130,7 +130,7 @@
 
 #### (a) The importance of completing man's salvation – the resurrection from the dead in new and glorified bodies, the completion of man's return to his original form
 
-#### (b) The importance of God's kingdom, the reward of God's people (the importance of service and dedication of a person's entire life to God), the affirmation of Divine will and justice
+#### (b) The importance of the 1000th kingdom, the reward of the people of God (the importance of service and dedication of a person's entire life to God), the affirmation of Divine will and justice
 
 #### (c) The importance of judgment at the great white throne is the constant fulfillment of the Word of God, the Covenant, and Christ Ps. 138:2,Rom. 6:23
 > I will worship toward thy holy temple, and praise thy name for thy lovingkindness and for thy truth: for thou hast magnified thy word above all thy name. (Ps. 138:2, KJV)

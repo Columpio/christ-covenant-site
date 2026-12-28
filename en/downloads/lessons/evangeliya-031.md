@@ -56,7 +56,7 @@
 
 ### (2) Purification and Rebirth of the earth, the 1000th Kingdom of Christ
 
-### (3) Understanding the Purpose of God's people in the 1000th Kingdom
+### (3) Understanding the Purpose of God's People in the 1000th Kingdom
 
 #### (a) Serving, glorifying, and communing with Christ
 

@@ -69,7 +69,7 @@
 
 #### (c) Life is the only source and the primary cause of the life of all creation, the source of eternal life
 
-### (6) John 14:7-11, - God in the flesh, the revealed image of the True God, confirmed by works – the salvation of mankind, Emmanuel
+### (6) John 14:7-11, - God in the flesh, the revealed image of the True God, confirmed by deeds – the salvation of mankind, Emmanuel
 > If ye had known me, ye should have known my Father also: and from henceforth ye know him, and have seen him. Philip saith unto him, Lord, shew us the Father, and it sufficeth us. Jesus saith unto him, Have I been so long time with you, and yet hast thou not known me, Philip? he that hath seen me hath seen the Father; and how sayest thou then, Shew us the Father? Believest thou not that I am in the Father, and the Father in me? the words that I speak unto you I speak not of myself: but the Father that dwelleth in me, he doeth the works. Believe me that I am in the Father, and the Father in me: or else believe me for the very works’ sake. (John 14:7-11, KJV)
 
 ### (7) John 14:12, - knowledge and transmission of the Word of God, the Covenant, Christ, World Evangelization, salvation of mankind, Emmanuel (understanding the works of C.B.)

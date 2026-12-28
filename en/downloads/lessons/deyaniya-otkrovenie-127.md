@@ -67,7 +67,7 @@
 ### (5) Rev. 22:1, is the river of Life emanating from the throne of the Lamb, the prototype of the Word of God dissolved by the Holy Spirit, of primary and special importance to the people of God
 > And he shewed me a pure river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb. (Rev. 22:1, KJV)
 
-### (6) Rev. 22:2, - the tree of life, the prototype of Christ, the importance of eating, the affirmation of God's legitimate right to eternal life with God. Gen. 2:16-17,Rev. 2:7
+### (6) Rev. 22:2, is the tree of life, the prototype of Christ, the importance of eating, the confirmation of God's legitimate right to eternal life with God. Gen. 2:16-17,Rev. 2:7
 > In the midst of the street of it, and on either side of the river, was there the tree of life, which bare twelve manner of fruits, and yielded her fruit every month: and the leaves of the tree were for the healing of the nations. (Rev. 22:2, KJV)
 > And the LORD God commanded the man, saying, Of every tree of the garden thou mayest freely eat: But of the tree of the knowledge of good and evil, thou shalt not eat of it: for in the day that thou eatest thereof thou shalt surely die. (Gen. 2:16-17, KJV)
 > He that hath an ear, let him hear what the Spirit saith unto the churches; To him that overcometh will I give to eat of the tree of life, which is in the midst of the paradise of God. (Rev. 2:7, KJV)
@@ -109,7 +109,7 @@
 
 #### (a) The commission of unrighteousness, desecration, and conscious rejection of the Word of God, the Covenant, and Christ are human choices confirmed by life
 
-#### (b) The fulfillment of righteousness, sanctification, conscious acceptance of the Word of God, the Covenant, and Christ – a person's choice confirmed by life
+#### (b) The fulfillment of righteousness, sanctification, conscious acceptance of the Word of God, the Covenant, Christ – a person's choice confirmed by life
 
 ### (4) Rev. 22:12-15, - the importance of understanding God's judgment
 > And, behold, I come quickly; and my reward is with me, to give every man according as his work shall be. I am Alpha and Omega, the beginning and the end, the first and the last. Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city. For without are dogs, and sorcerers, and whoremongers, and murderers, and idolaters, and whosoever loveth and maketh a lie. (Rev. 22:12-15, KJV)

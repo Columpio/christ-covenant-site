@@ -52,7 +52,7 @@
 
 #### (a) The first half of the Great Tribulation (3.5 l.) – the existence of the Antichrist, the restoration and ministry of the third false temple, the judgments of God (seven seals, seven thunders and seven trumpets), the ministry of two of God's prophets in Jerusalem (testimony against the false third temple), the accusation by the Antichrist of two of God's prophets and all Christians in the "wrath of God" (judgments of God), local persecution, the murder of two of God's prophets, the resurrection of the dead and the ascension of the Church of Christ
 
-#### (b) The second half of the Great Tribulation (3.5 l.) – the cessation of service in the third false temple, the accession of the Antichrist and the declaration of himself as "king and God" (the stoppage of God's judgments - about three years of "peace and security"), God's Judgment on Religion, the continuation of the judgments of God (the seven bowls), the Battle of Armageddon, the Second Coming and the 1000th kingdom of Jesus Christ on earth, the Last Judgment, the new earth and the new heaven, the continuation of God's creation…
+#### (b) The second half of the Great Tribulation (3.5 l.) – the cessation of service in the third false temple, the accession of the Antichrist and the declaration of himself as "king and God" (the stoppage of God's judgments – about three years of "peace and security"), God's Judgment on Religion, the continuation of the judgments of God (the seven bowls), the Battle of Armageddon, the Second Coming and the 1000th kingdom of Jesus Christ on earth, the Last Judgment, the new earth and the new heaven, the continuation of God's creation…
 
 ## 4) Rev. 14, - affirmation of the Word of God, the Covenant, of Christ
 

@@ -53,7 +53,7 @@
 
 #### (a) Help in solving the problem of sin, the death of hell, Satan
 
-#### (b) Forgiveness and non–forgiveness of sins is a person's profession. (Understanding or misunderstanding of the Word of God, the Covenant, Christ – affirmation of forgiveness of sins and salvation, the "spiritual diagnosis" of a person)
+#### (b) Forgiveness and non–forgiveness of sins is a person's profession. (Understanding or misunderstanding of the Word of God, the Covenant, and Christ is a confirmation of the forgiveness of sins and salvation, a "spiritual diagnosis" of a person)
 
 #### (c) A person's profession is bound or permitted on earth. (Understanding or misunderstanding of the Word of God, the Covenant, Christ is the solution to a person's spiritual problem: the power of sin, death and hell, Satan, the spiritual diagnosis of a person, the keys of Ts.b. i.e. the entrance to Ts.b.)
 

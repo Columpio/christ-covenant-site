@@ -47,7 +47,7 @@
 > This parable spake Jesus unto them: but they understood not what things they were which he spake unto them. Then said Jesus unto them again, Verily, verily, I say unto you, I am the door of the sheep. All that ever came before me are thieves and robbers: but the sheep did not hear them. I am the door: by me if any man enter in, he shall be saved, and shall go in and out, and find pasture. (John 10:6-9, KJV)
 > And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth. (John 1:14, KJV)
 
-### (12) John 10:8, - the importance of understanding the work of Satan (False teachers and false prophets, another word, opposition to the Word of God)
+### (12) John 10:8, - the importance of understanding the work of Satan (False Teachers and false prophets, another word, opposition to the Word of God)
 > All that ever came before me are thieves and robbers: but the sheep did not hear them. (John 10:8, KJV)
 
 ### (13) John 10:9, - will enter (into salvation) and come out (into the field of God, fulfillment of destiny), will find pasture (all the answers)

@@ -56,13 +56,13 @@
 #### (d) 2 Pet. 2:9-11, - God's schedule of time, man's right to choose
 > The Lord knoweth how to deliver the godly out of temptations, and to reserve the unjust unto the day of judgment to be punished: But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, selfwilled, they are not afraid to speak evil of dignities. Whereas angels, which are greater in power and might, bring not railing accusation against them before the Lord. (2 Pet. 2:9-11, KJV)
 
-#### (e) 2 Pet. 2:12-14, - false teachers, non-acceptance of the Word of God, the Covenant, Christ
+#### (e) 2 Pet. 2:12-14, - false teacher, non-acceptance of the Word of God, the Covenant, Christ
 > But these, as natural brute beasts, made to be taken and destroyed, speak evil of the things that they understand not; and shall utterly perish in their own corruption; And shall receive the reward of unrighteousness, as they that count it pleasure to riot in the day time. Spots they are and blemishes, sporting themselves with their own deceivings while they feast with you; Having eyes full of adultery, and that cannot cease from sin; beguiling unstable souls: an heart they have exercised with covetous practices; cursed children: (2 Pet. 2:12-14, KJV)
 
 #### (e) 2 Pet. 2:15-16, - false teacher Balaam
 > Which have forsaken the right way, and are gone astray, following the way of Balaam the son of Bosor, who loved the wages of unrighteousness; But was rebuked for his iniquity: the dumb ass speaking with man’s voice forbad the madness of the prophet. (2 Pet. 2:15-16, KJV)
 
-#### (g) 2 Pet. 2:17-19, - false teachers, non-acceptance of the Word of God, the Covenant, Christ
+#### (g) 2 Pet. 2:17-19, - false teacher, non-acceptance of the Word of God, the Covenant, Christ
 > These are wells without water, clouds that are carried with a tempest; to whom the mist of darkness is reserved for ever. For when they speak great swelling words of vanity, they allure through the lusts of the flesh, through much wantonness, those that were clean escaped from them who live in error. While they promise them liberty, they themselves are the servants of corruption: for of whom a man is overcome, of the same is he brought in bondage. (2 Pet. 2:17-19, KJV)
 
 ### (5) 2 Pet. 2:20-22, - rejection of the Word of God, the Covenant, Christ, falling away from God
@@ -139,6 +139,6 @@
 
 ### (2) The importance of sanctification and spiritual growth of man
 
-### (3) The importance of understanding the work of Satan (false teachers, false teachings)
+### (3) The importance of understanding the work of Satan (false teacher, false teaching)
 
 ### (4) The importance of understanding the future, God's Plan

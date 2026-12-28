@@ -93,7 +93,7 @@
 
 ### (8) 70 A.D. the uprising of the Jews against the Roman Empire, the destruction of Jerusalem and the Temple, commander Titus
 
-## 5) The First Apostolic Church - the time of the Church during the life of the apostles, 1st century AD
+## 5) The First Apostolic Church – the time of the Church during the life of the Apostles, 1st century A.D.
 
 ### (1) The Apostles from the 12th century – the disciples who were with Jesus Christ
 
@@ -106,7 +106,7 @@
 
 ### (2) Fellowship is a joint discussion and explanation of the Word of God from the perspective of the Covenant, Christ, and the purpose of God's people.
 
-### (3) The breaking of bread is the Sacrament of Communion (the visible confirmation of the Covenant with God in Christ Jesus) and a meal together (the unity of God's people, family relationships)
+### (3) The breaking of bread is the Sacrament of Communion (visible confirmation of the Covenant with God in Christ Jesus) and a meal together (unity of the people of God, family relationships)
 
 ### (4) Prayers are a person's communication with God. (Thanksgiving, intercessory, unceasing – arguments)
 
@@ -152,7 +152,7 @@
 #### (c) Fasting and prayer – the solution in the Word of God Acts 13:1-5
 > Now there were in the church that was at Antioch certain prophets and teachers; as Barnabas, and Simeon that was called Niger, and Lucius of Cyrene, and Manaen, which had been brought up with Herod the tetrarch, and Saul. As they ministered to the Lord, and fasted, the Holy Ghost said, Separate me Barnabas and Saul for the work whereunto I have called them. And when they had fasted and prayed, and laid their hands on them, they sent them away. So they, being sent forth by the Holy Ghost, departed unto Seleucia; and from thence they sailed to Cyprus. And when they were at Salamis, they preached the word of God in the synagogues of the Jews: and they had also John to their minister. (Acts 13:1-5, KJV)
 
-## 8) Problems of the First Apostolic Church (false teaching)
+## 8) Problems of the First Apostolic Church (false Teaching)
 
 ### (1) The Jerusalem Church, 33 A.D. – Peter, James. (Inaccurate understanding of the Word of God, the Covenant, Christ – the Law, the Gentiles) Acts 15:1, 5; 21:17-26 (God's verdict – 70 A.D., Roman general Titus, the destruction of Jerusalem and the Temple)
 > And certain men which came down from Judæa taught the brethren, and said, Except ye be circumcised after the manner of Moses, ye cannot be saved. (Acts 15:1, KJV)

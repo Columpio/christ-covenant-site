@@ -100,7 +100,7 @@
 > Now when the congregation was broken up, many of the Jews and religious proselytes followed Paul and Barnabas: who, speaking to them, persuaded them to continue in the grace of God. (Acts 13:43, KJV)
 > Therefore we ought to give the more earnest heed to the things which we have heard, lest at any time we should let them slip. (Heb. 2:1, KJV)
 
-#### (d) Affirmation of God's foreknowledge, election, and destiny – a choice confirmed by human life (human responsibility)
+#### (d) Confirmation of God's foreknowledge, election, and destiny – a choice confirmed by human life (human responsibility)
 
 ### (6) Rom. 9:21-24, - The importance of understanding God's sovereignty
 > Hath not the potter power over the clay, of the same lump to make one vessel unto honour, and another unto dishonour? What if God, willing to shew his wrath, and to make his power known, endured with much longsuffering the vessels of wrath fitted to destruction: And that he might make known the riches of his glory on the vessels of mercy, which he had afore prepared unto glory, Even us, whom he hath called, not of the Jews only, but also of the Gentiles? (Rom. 9:21-24, KJV)

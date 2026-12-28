@@ -71,7 +71,7 @@
 ### (1) 1 John 2:18-19, - The importance of understanding Satan's actions
 > Little children, it is the last time: and as ye have heard that antichrist shall come, even now are there many antichrists; whereby we know that it is the last time. They went out from us, but they were not of us; for if they had been of us, they would no doubt have continued with us: but they went out, that they might be made manifest that they were not all of us. (1 John 2:18-19, KJV)
 
-#### (a) The action of Satan, the false teacher and the false teaching, opposing the Word of God, the Covenant, and Christ (the Divinity of Christ, the mixed gospel)
+#### (a) The action of Satan, the false teacher and false teachings, opposing the Word of God, the Covenant, and Christ (The Divinity of Christ, the mixed gospel)
 
 #### (b) Acceptance of false teachings, departure from the Word of God, the Covenant, Christ – man's choice, God's foreknowledge, God's sovereignty and control. John 8:47
 > He that is of God heareth God’s words: ye therefore hear them not, because ye are not of God. (John 8:47, KJV)

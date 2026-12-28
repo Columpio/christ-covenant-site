@@ -70,7 +70,7 @@
 ### (1) Matt. 18:15-17, - understanding God's order of chastisement of God's people
 > Moreover if thy brother shall trespass against thee, go and tell him his fault between thee and him alone: if he shall hear thee, thou hast gained thy brother. But if he will not hear thee, then take with thee one or two more, that in the mouth of two or three witnesses every word may be established. And if he shall neglect to hear them, tell it unto the church: but if he neglect to hear the church, let him be unto thee as an heathen man and a publican. (Matt. 18:15-17, KJV)
 
-#### (a) The 1st stage is personal admonition
+#### (a) Stage 1 – personal admonition
 
 #### (b) Stage 2 – exposure in front of two or three witnesses
 

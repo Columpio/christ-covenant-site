@@ -24,7 +24,7 @@
 ### (3) 1 Tim. 5:9-10, - true widows (husband's death), serving in the house of God, the care and care of the Church
 > Let not a widow be taken into the number under threescore years old, having been the wife of one man, Well reported of for good works; if she have brought up children, if she have lodged strangers, if she have washed the saints’ feet, if she have relieved the afflicted, if she have diligently followed every good work. (1 Tim. 5:9-10, KJV)
 
-### (4) 1 Tim. 5:11-13, - false widows, apostasy from faith, opposition to Christ, desire for marriage with non-believers, worldly lifestyle
+### (4) 1 Tim. 5:11-13, - false christians, departure from faith, opposition to Christ, desire for marriage with non-believers, worldly lifestyle
 > But the younger widows refuse: for when they have begun to wax wanton against Christ, they will marry; Having damnation, because they have cast off their first faith. And withal they learn to be idle, wandering about from house to house; and not only idle, but tattlers also and busybodies, speaking things which they ought not. (1 Tim. 5:11-13, KJV)
 
 ### (5) 1 Tim. 5:14-15, - the importance of remarriage for young widows, the birth of children, the fulfillment of destiny, the importance of the right example of life in God
@@ -61,7 +61,7 @@
 
 #### (a) Natural Healing – doctors, medicines, treatment
 
-#### (b) Supernatural healing is God's miracle
+#### (b) Supernatural healing is a miracle of God
 
 ### (13) 1 Tim. 5:24-25, - the importance of living a right life, the importance of understanding God's sovereignty and control, the importance of understanding the law of sowing and reaping. Gal. 6:7
 > Some men’s sins are open beforehand, going before to judgment; and some men they follow after. Likewise also the good works of some are manifest beforehand; and they that are otherwise can not be hid. (1 Tim. 5:24-25, KJV)

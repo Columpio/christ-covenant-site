@@ -86,7 +86,7 @@
 
 ### (2) The executive measure "remark" is a general punishment, i.e., suspension from performing ministry, admission to participate in the Sacrament of Communion (a sin not leading to death)
 
-### (3) Recognizing and confessing the problem in front of witnesses or the entire Church, confirming a conscious understanding of the problem and testing the time –removing the executive action of "admonition" and restoring the person to full participation in the life of the Church
+### (3) Recognizing and confessing the problem in front of witnesses or the entire Church, confirming a conscious understanding of the problem and testing over time –removing the executive action of "admonition" and restoring the person to full participation in the life of the Church
 
 ### (4) The measure of trust is the discretion and responsibility of the ministers
 
@@ -99,7 +99,7 @@
 
 ### (2) The executive measure "excommunication" is a spiritual punishment, i.e. suspension from ministry, deprivation of membership in a local Church, and admission to participate in the Sacrament of Communion
 
-### (3) The recognition and confession of the problem in front of witnesses or the entire Church, the confirmation of a conscious understanding of the problem and the test of time –the lifting of the executive measure "excommunication" and the restoration of a person to full participation in the life of the Church
+### (3) Recognition and confession of the problem in front of witnesses or the entire Church, confirmation of a conscious understanding of the problem and a test of time –lifting the executive measure of "excommunication" and restoring a person to full participation in the life of the Church
 
 ### (4) The measure of trust is the discretion and responsibility of the ministers
 - Exceptional measure
@@ -116,7 +116,7 @@
 
 ### (1) The exceptional measure "anathema" is not a criminal punishment, the understanding of the right of choice and responsibility of each person, the self-separation of man from Christ, loss of the legal right to salvation, participation in the Sacrament of Communion and Church life, while being allowed to attend Divine Services
 
-### (2) Recognition of the problem and repentance in front of witnesses or the entire Church, confirmation of a conscious understanding of the problem and the test of time – removing the exceptional measure of "anathema" and restoring a person to full participation in the life of the Church
+### (2) Recognition of the problem and repentance in front of witnesses or the entire Church, confirmation of a conscious understanding of the problem and a test of time – lifting the exceptional measure of "anathema" and restoring a person to full participation in the life of the Church
 
 ### (3) The measure of trust is the discretion and responsibility of the ministers
 
@@ -180,7 +180,7 @@
 ### (2) 1 Cor. 6:2-3, - understanding the Word of God, the Covenant, Christ, understanding the future
 > Do ye not know that the saints shall judge the world? and if the world shall be judged by you, are ye unworthy to judge the smallest matters? Know ye not that we shall judge angels? how much more things that pertain to this life? (1 Cor. 6:2-3, KJV)
 
-#### (a) Understanding the Last Judgment, the end of the 1000th century
+#### (a) Understanding the Last Judgment, the end of the 1000th Kingdom
 
 #### (b) The participation of God's people at the Last Judgment by God
 

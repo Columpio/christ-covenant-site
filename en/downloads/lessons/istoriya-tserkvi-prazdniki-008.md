@@ -95,7 +95,7 @@
 > For this is the will of God, even your sanctification, that ye should abstain from fornication: (1 Thess. 4:3, KJV)
 > He that is unjust, let him be unjust still: and he which is filthy, let him be filthy still: and he that is righteous, let him be righteous still: and he that is holy, let him be holy still. (Rev. 22:11, KJV)
 
-#### (d) Water Baptism and Communion as a condition for salvation. (Salvation through faith, and baptism as confirmation of faith)
+#### (d) Water Baptism and Communion as a condition for salvation. (Salvation is through faith, and baptism is a confirmation of faith)
 
 #### (e) Communion is the full or partial transfiguration of bread and wine. Heb. 10:14. (Rejection of Christ's One-time Sacrifice, Resurrection, and Intercessory ministry as the High Priest of God's people)
 > For by one offering he hath perfected for ever them that are sanctified. (Heb. 10:14, KJV)
@@ -129,7 +129,7 @@
 
 ## Conclusion:
 
-### (1) The importance of understanding Satan's actions – the abrogation and distortion of the Word of God, the Covenant, Christ, false teachings, and the desire for human destruction
+### (1) The importance of understanding Satan's actions – the abrogation and distortion of the Word of God, the Covenant, Christ, false teaching, and the desire for human destruction
 
 ### (2) Catholicism and Orthodoxy – rejection of the Word of God, the Covenant, Christ, religious organizations, but not the Church of Christ
 

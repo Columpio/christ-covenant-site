@@ -115,7 +115,7 @@
 
 #### (b) God's blessing on Eleazar's son Phinehas is God's covenant of peace, to him and his descendants the covenant of the eternal priesthood
 
-## 6) Num. 31:1-3, 7-8, 16,Rev. 2:14, - the guilt of Balaam, the sin of death. (Avarice, leading the people of God into idolatry, abetting false teachings, rejecting the Word of God, the Covenant, and Christ)
+## 6) Num. 31:1-3, 7-8, 16,Rev. 2:14, - the guilt of Balaam, the sin of death. (Avarice, leading the people of God into idolatry, abetting false teaching, rejecting the Word of God, the Covenant, and Christ)
 > And the LORD spake unto Moses, saying, Avenge the children of Israel of the Midianites: afterward shalt thou be gathered unto thy people. And Moses spake unto the people, saying, Arm some of yourselves unto the war, and let them go against the Midianites, and avenge the LORD of Midian. (Num. 31:1-3, KJV)
 > And they warred against the Midianites, as the LORD commanded Moses; and they slew all the males. And they slew the kings of Midian, beside the rest of them that were slain; namely, Evi, and Rekem, and Zur, and Hur, and Reba, five kings of Midian: Balaam also the son of Beor they slew with the sword. (Num. 31:7-8, KJV)
 > Behold, these caused the children of Israel, through the counsel of Balaam, to commit trespass against the LORD in the matter of Peor, and there was a plague among the congregation of the LORD. (Num. 31:16, KJV)

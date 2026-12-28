@@ -61,18 +61,18 @@
 
 ## 4) The importance of understanding Ecumenical Councils
 - The Cathedral is a fraternal council (assembly) for the analysis and discussion of issues related to theology and Worship
-- The reason for the Councils is heresy, false teachings
+- The reason for holding Councils is heresy and false teaching
 - Heresy is a conscious deviation from the teachings of the Word of God, the Covenant, and Christ.
 
 ## 5) Councils recognized by the Protestant Church (Denunciation of heresies, full compliance with the Word of God)
 
 ### (1) The Apostolic Council (49, Jerusalem). Acts 15
 
-### (2) The 1st Ecumenical Council (325, 1st Nicene)
+### (2) 1st Ecumenical Council (325, 1st Nicene)
 
 ### (3) The 2nd Ecumenical Council (381, 1st Constantinople.)
 
-### (4) 3rd Ecumenical Council (431, Ephesus)
+### (4) The 3rd Ecumenical Council (431, Ephesus)
 
 ### (5) The 4th Ecumenical Council (451, Chalcedon)
 

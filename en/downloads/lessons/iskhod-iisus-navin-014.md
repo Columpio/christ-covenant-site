@@ -70,7 +70,7 @@
 
 #### (e) Blesses the people of God
 
-### (3) Lev. 9:24, - God's fire, affirmation of the Word of God, the Covenant, Christ
+### (3) Lev. 9:24, - God's fire, confirmation of the Word of God, the Covenant, of Christ
 > And there came a fire out from before the LORD, and consumed upon the altar the burnt offering and the fat: which when all the people saw, they shouted, and fell on their faces. (Lev. 9:24, KJV)
 
 #### (a) Proper Worship, understanding of sacrifice – the coming Christ, fulfillment of the sentence of the Word of God, all the answers for man

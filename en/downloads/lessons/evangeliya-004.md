@@ -103,7 +103,7 @@
 #### (b) Who takes away the sin of the world - the atonement and forgiveness of all the sins of mankind. 1 Tim. 4:10
 > For therefore we both labour and suffer reproach, because we trust in the living God, who is the Saviour of all men, specially of those that believe. (1 Tim. 4:10, KJV)
 
-## 4) Matt. 3:13-17, - The Baptism of Jesus Christ, the confirmation of the Word of God, the Covenant, Christ, Emmanuel (the importance of fulfilling the will of God)
+## 4) Matt. 3:13-17, - The Baptism of Jesus Christ, the confirmation of the Word of God, the Covenant, Christ, Emmanuel (the importance of doing God's will)
 > Then cometh Jesus from Galilee to Jordan unto John, to be baptized of him. But John forbad him, saying, I have need to be baptized of thee, and comest thou to me? And Jesus answering said unto him, Suffer it to be so now: for thus it becometh us to fulfil all righteousness. Then he suffered him. And Jesus, when he was baptized, went up straightway out of the water: and, lo, the heavens were opened unto him, and he saw the Spirit of God descending like a dove, and lighting upon him: And lo a voice from heaven, saying, This is my beloved Son, in whom I am well pleased. (Matt. 3:13-17, KJV)
 
 ### (1) To die for sins and rise again for the justification of all men, salvation, Emmanuel (God and man together)
@@ -117,9 +117,9 @@
 > Thinkest thou that I cannot now pray to my Father, and he shall presently give me more than twelve legions of angels? (Matt. 26:53, KJV)
 > But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judæa, and in Samaria, and unto the uttermost part of the earth. (Acts 1:8, KJV)
 
-### (3) The understanding of Christ is the manifestation of the Holy, Triune God. (The triune God, the Father, the Word, the Holy Spirit in and outside of Jesus Christ, an example is a glass in a pool of water, water inside and outside)
+### (3) The understanding of Christ is the manifestation of the Holy, Triune God. (The Triune God, the Father, the Word, the Holy Spirit in and outside of Jesus Christ, an example is a glass in a pool of water, water inside and outside)
 
-### (4) The baptism of Jesus Christ is an example for believers (baptism in Jesus Christ, which equally means in the name of the Father, the Son, and the Holy Spirit), the confirmation of the Covenant with God, and the acceptance of the Heroic Deed and Sacrifice of Jesus Christ. 1 Pet. 3:21
+### (4) The baptism of Jesus Christ is an example for believers (baptism in Jesus Christ, which equally means in the name of the Father, Son, and Holy Spirit), confirmation of the Covenant with God, and acceptance of the Heroic Deed and Sacrifice of Jesus Christ. 1 Pet. 3:21
 > The like figure whereunto even baptism doth also now save us (not the putting away of the filth of the flesh, but the answer of a good conscience toward God,) by the resurrection of Jesus Christ: (1 Pet. 3:21, KJV)
 
 ### (5) The baptism of the disciples of Christ – the confirmation of the coming of Christ John 4:2

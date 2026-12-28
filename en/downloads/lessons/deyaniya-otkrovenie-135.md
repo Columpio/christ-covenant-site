@@ -100,7 +100,7 @@
 
 ## 4) Understanding Satan's actions
 
-### (1) Acceptance of the false doctrine of the curses of God's people - rejection of the Word of God, the Covenant, Christ, rejection of the Sacrifice of Christ, unbelief, sin to death, rejection of salvation. (The impossibility of curses for God's people) Rom. 8:2,Prov. 26:2
+### (1) Accepting the false doctrine of the curses of God's people – rejecting the Word of God, the Covenant, Christ, rejecting the Sacrifice of Christ, unbelief, sinning to death, refusing salvation. (The impossibility of curses for God's people) Rom. 8:2,Prov. 26:2
 > For the law of the Spirit of life in Christ Jesus hath made me free from the law of sin and death. (Rom. 8:2, KJV)
 > As the bird by wandering, as the swallow by flying, so the curse causeless shall not come. (Prov. 26:2, KJV)
 

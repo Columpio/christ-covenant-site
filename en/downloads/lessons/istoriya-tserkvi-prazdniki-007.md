@@ -4,7 +4,7 @@
 
 ## 1) I believe in One God, the Father Almighty, Creator of heaven and earth, of all things visible and invisible
 
-### (1) Faith in One God who is numerically one and in whom there are three eternal differences – the Personality of God the Father, the Personality of God the Word (Son), the Personality of God the Holy Spirit, each of whom is God and equal in Power and Glory, manifesting Himself simultaneously and jointly in three Hypostases, without the possibility of separation in Himself – the Holy and Indivisible Trinity, the Beginningless and Infinite Saint, the Triune God. (Three eternal differences in the human being – spirit, soul and body)
+### (1) Faith in One God who is numerically one and in whom there are three eternal differences – the Personality of God the Father, the Personality of God the Word (Son), the Personality of God the Holy Spirit, each of which is God and equal in Power and Glory, manifesting Themselves simultaneously and jointly in three Hypostases, without the possibility of separation in Themselves – the Holy and Indivisible Trinity, the Beginningless and Infinite Saint, the Triune God. (Three eternal differences in the human being – spirit, soul and body)
 
 ### (2) Faith in God the Father as the First Hypostasis of the Triune God
 
@@ -173,7 +173,7 @@
 #### (a) The Breaking of Bread is the affirmation of the Word of God, the Covenant, and Christ, and the complete denial of the transubstantiation. Heb. 10:14
 > For by one offering he hath perfected for ever them that are sanctified. (Heb. 10:14, KJV)
 
-#### (b) One Baptism is the acceptance of the Word of God, the Covenant, of Christ, the confirmation of being in the Covenant of God through the acceptance of the Divinity of Christ and the All–sufficiency of His Sacrifice
+#### (b) One Baptism is the acceptance of the Word of God, the Covenant, of Christ, and the confirmation of being in the Covenant of God through the acceptance of the Divinity of Christ and the All–sufficiency of His Sacrifice.
 
 ### (2) Faith in Jesus Christ as the Image of the Invisible God and the Fullness of the Divine Body – the Image of the Holy, True, Triune God (Father, Son or Word, Holy Spirit) 1 John 5:7
 > For there are three that bear record in heaven, the Father, the Word, and the Holy Ghost: and these three are one. (1 John 5:7, KJV)

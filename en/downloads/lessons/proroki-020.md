@@ -87,9 +87,9 @@
 
 #### (a) 1st stage – Zerubbabel, Zechariah, Haggai, Temple (538 BC)
 
-#### (b) Between the 1st and 2nd stage - Esther (478 BC)
+#### (b) Between the 1st and 2nd stages - Esther (478 BC)
 
-#### (b) 2nd stage – Ezra, canon V.Z. (458 BC)
+#### (b) 2nd stage – Ezra, Canon V.Z. (458 BC)
 
 #### (c) Stage 3 – Nehemiah, Malachi, Jerusalem (444 BC)
 

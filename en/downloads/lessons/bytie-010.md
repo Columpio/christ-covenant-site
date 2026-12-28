@@ -100,7 +100,7 @@
 ### (2) Christmas, Pentecost and a person's birthday – the importance of time control and analysis, the importance of fulfilling the purpose (acceptance, knowledge and transmission of the Word of God, the Covenant, Christ) Eph. 5:15-16
 > See then that ye walk circumspectly, not as fools, but as wise, Redeeming the time, because the days are evil. (Eph. 5:15-16, KJV)
 
-### (3) God's sovereignty and Time Control of human history – God's plan (1st and 2nd coming of Jesus Christ), the importance of understanding the prophecies of the Scriptures. Matt. 24:32-36
+### (3) God's sovereignty and Time Control of human history – God's plan (the 1st and 2nd coming of Jesus Christ), the importance of understanding the prophecies of the Scriptures. Matt. 24:32-36
 > Now learn a parable of the fig tree; When his branch is yet tender, and putteth forth leaves, ye know that summer is nigh: So likewise ye, when ye shall see all these things, know that it is near, even at the doors. Verily I say unto you, This generation shall not pass, till all these things be fulfilled. Heaven and earth shall pass away, but my words shall not pass away. But of that day and hour knoweth no man, no, not the angels of heaven, but my Father only. (Matt. 24:32-36, KJV)
 
 ## 5) Understanding Satan's actions in relation to time
@@ -108,7 +108,7 @@
 ### (1) Vanity, visible – non-acceptance of the Word of God, the Covenant, Christ, waste of time, meaninglessness of human life (visible). Matt. 16:26
 > For what is a man profited, if he shall gain the whole world, and lose his own soul? or what shall a man give in exchange for his soul? (Matt. 16:26, KJV)
 
-### (2) False teachings – various religions (salvation through human deeds)
+### (2) False Teachings – various religions (salvation through human deeds)
 
 #### (a) Reincarnation is an unlimited amount of time for a person
 

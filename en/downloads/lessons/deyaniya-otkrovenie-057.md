@@ -58,7 +58,7 @@
 ### (2) Secular society – forgiveness and the laws of the country. Rom. 13:1-5
 > Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God. Whosoever therefore resisteth the power, resisteth the ordinance of God: and they that resist shall receive to themselves damnation. For rulers are not a terror to good works, but to the evil. Wilt thou then not be afraid of the power? do that which is good, and thou shalt have praise of the same: For he is the minister of God to thee for good. But if thou do that which is evil, be afraid; for he beareth not the sword in vain: for he is the minister of God, a revenger to execute wrath upon him that doeth evil. Wherefore ye must needs be subject, not only for wrath, but also for conscience sake. (Rom. 13:1-5, KJV)
 
-## 6) Understanding the legitimate possibility of living outside conflict
+## 6) Understanding the legitimate possibility of living outside of conflict
 
 ### (1) God's will is the salvation of all people (peace with God and man)
 
@@ -76,7 +76,7 @@
 
 ### (1) To stop the knowledge and transmission of the Word of God, the Covenant, and Christ – to keep a person in conflict with God, his neighbor, and himself
 
-### (2) The affirmation of a different word in the life of mankind – there is no Emmanuel, a wrong worldview, visible pride. (Constant hostility and bitterness, wars and conflicts)
+### (2) The statement of a different word in the life of mankind – there is no Emmanuel, a wrong worldview, visible, pride. (Constant hostility and bitterness, wars and conflicts)
 
 ## Conclusion:
 

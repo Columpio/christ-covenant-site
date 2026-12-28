@@ -128,7 +128,7 @@
 > This only would I learn of you, Received ye the Spirit by the works of the law, or by the hearing of faith? (Gal. 3:2, KJV)
 > So then faith cometh by hearing, and hearing by the word of God. (Rom. 10:17, KJV)
 
-### (1) Regarding salvation, it is the acceptance of the Divinity of Jesus Christ and the acceptance of the All–sufficiency of His Sacrifice. (The result is salvation and rebirth, the forgiveness of all sins, justification, adoption and the Church of man). Rom. 10:9
+### (1) Regarding salvation, it is the acceptance of the Divinity of Jesus Christ and the acceptance of the All–sufficiency of His Sacrifice. (The result is salvation and rebirth, forgiveness of all sins, justification, adoption and the Church of man). Rom. 10:9
 > That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved. (Rom. 10:9, KJV)
 
 ### (2) With regard to the Baptism of the Holy Spirit, there is a desire to know and impart the Word of God, the Covenant, and Christ, and a desire to serve God and fulfill His will. (The result is the knowledge and transmission of the Word of God, the Covenant, Christ, the disciples, Worldwide Evangelization, receiving power from God to fulfill his destiny, the effect of the gifts of power and the gifts of service in the lives of God's children) Luke 11:11-13
